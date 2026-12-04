@@ -3,7 +3,7 @@ import React, { createContext, useContext, useEffect, useMemo, useState } from '
 const translations = {
   en: {
     language: { label: 'Language' },
-    nav: { home: 'Home', about: 'About Us', corporate: 'Corporate', products: 'Products', portfolio: 'Portfolio', contact: 'Contact', wedding: 'Wedding Printing' },
+    nav: { home: 'Home', about: 'About Us', corporate: 'Corporate Printing', products: 'Gifting Solutions', portfolio: 'Portfolio', contact: 'Contact', wedding: 'Wedding Printing' },
     actions: { quote: 'Request a Quote', shortQuote: 'Quote', navigation: 'Navigation Menu', customQuote: 'Request a Custom Quote', whatsapp: 'WhatsApp Studio', call: 'Call' }
   },
   hi: {
@@ -122,8 +122,8 @@ const textTranslations = {
     "WE DON'T JUST PRINT.": 'हम सिर्फ प्रिंट नहीं करते।',
     'WE CREATE': 'हम बनाते हैं',
     'IMPRESSIONS.': 'प्रभाव।',
-    'Architecting Tactile Brand Excellence Since 2011.': '2011 से स्पर्शनीय ब्रांड उत्कृष्टता का निर्माण।',
-    'Delivering Premium Print & Branding Since 2011.': '2011 से प्रीमियम प्रिंट और ब्रांडिंग समाधान।',
+    'Architecting Tactile Brand Excellence Since 2014.': '2014 से स्पर्शनीय ब्रांड उत्कृष्टता का निर्माण।',
+    'Delivering Premium Print & Branding Since 2014.': '2014 से प्रीमियम प्रिंट और ब्रांडिंग समाधान।',
     'Exact Pantone & brand color matching': 'सटीक पैंटोन और ब्रांड कलर मैचिंग',
     'High-resolution Japanese UV flatbed printers': 'हाई-रेज़ोल्यूशन जापानी UV फ्लैटबेड प्रिंटर्स',
     'Premium gold & metallic foil embossing': 'प्रीमियम गोल्ड और मेटैलिक फॉइल एम्बॉसिंग',

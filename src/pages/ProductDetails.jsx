@@ -191,7 +191,7 @@ export default function ProductDetails({ onOpenQuote }) {
                 </button>
 
                 <a
-                  href={`https://wa.me/919650044234?text=Hello%20Ganesha%20Enterprises%2C%20I%20want%20to%20inquire%20about%20${encodeURIComponent(product.name)}`}
+                  href={`https://wa.me/919220905006?text=Hello%20Ganesha%20Enterprises%2C%20I%20want%20to%20inquire%20about%20${encodeURIComponent(product.name)}`}
                   target="_blank"
                   rel="noreferrer"
                   className="py-4 px-6 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-sm transition-colors"

@@ -49,9 +49,9 @@ export default function Services({ onOpenQuote }) {
     <div>
       <PageHero
         badge="Printing & Production"
-        title="Comprehensive Printing &"
-        highlight="Brand Production Services"
-        subtitle="Complete corporate stationery, custom packaging, airline uniforms, large-format event branding, and precision laser printing."
+        title="Corporate Merchandise &"
+        highlight="Printing Station"
+        // subtitle="Complete corporate stationery, custom packaging, airline uniforms, large-format event branding, and precision laser printing."
         breadcrumbs={[{ name: 'Services' }]}
       />
 
@@ -91,21 +91,41 @@ export default function Services({ onOpenQuote }) {
             {steps.map((s, idx) => (
               <div 
                 key={idx}
-                className="relative p-6 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee] hover:border-[#1f66a8] transition-all group flex flex-col justify-between"
+                className="group relative overflow-hidden rounded-2xl border border-[#dbe4ee] bg-gradient-to-br from-white via-white to-[#f2f7fb] p-6 shadow-[0_14px_30px_-22px_rgba(15,42,74,0.7)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#15b498] hover:shadow-[0_20px_38px_-20px_rgba(15,42,74,0.55)] flex flex-col justify-between"
               >
+                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] opacity-70 transition-opacity group-hover:opacity-100" />
                 <div>
-                  <div className="font-serif text-3xl font-extrabold text-[#1f66a8]/40 group-hover:text-[#1f66a8] transition-colors mb-4">
+                  <div className="mb-5 inline-flex h-12 min-w-12 items-center justify-center rounded-xl bg-[#eaf3fb] px-3 font-serif text-2xl font-extrabold text-[#1f66a8] ring-1 ring-[#cfe1f1] transition-all group-hover:bg-[#15b498] group-hover:text-white group-hover:ring-[#15b498]">
                     {s.num}
                   </div>
-                  <h3 className="font-serif text-base font-bold text-[#0f2a4a] mb-2 leading-snug">
+                  <h3 className="font-serif text-base font-bold text-[#0f2a4a] mb-3 leading-snug transition-colors group-hover:text-[#1f66a8]">
                     {s.title}
                   </h3>
-                  <p className="text-xs text-[#56667a] leading-relaxed">
+                  <p className="text-sm text-[#56667a] leading-relaxed">
                     {s.desc}
                   </p>
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+
+      {/* Corporate Printing Showcase: directly below the workflow boxes */}
+      <section className="bg-white border-t border-[#dbe4ee]">
+        <div className="mx-auto w-full">
+          <div className="w-full overflow-hidden border-y border-[#dbe4ee] bg-[#0f2a4a]">
+            <video
+              className="block aspect-[2.6/1] w-full object-cover"
+              controls
+              playsInline
+              preload="metadata"
+              aria-label="Corporate printing showcase"
+            >
+              <source src="/videos/corporate-printing-showcase.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
           </div>
         </div>
       </section>
@@ -118,7 +138,7 @@ export default function Services({ onOpenQuote }) {
             24-Hour Emergency Production Protocol
           </div>
           <h2 className="font-serif text-3xl sm:text-4xl font-bold">
-            Do You Have an Urgent Event or Exhibition Deadline?
+            Need Quick Printing? Let&apos;s Get Started!
           </h2>
           <p className="text-sm text-white/70 max-w-2xl mx-auto">
             Our Naraina facility maintains dedicated rapid-response presses for urgent roll-up standees, exhibition collaterals, executive visiting cards, and summit name badges.
@@ -131,14 +151,15 @@ export default function Services({ onOpenQuote }) {
               Trigger Priority Run
             </button>
             <a
-              href="tel:9650044234"
+              href="tel:9220905006"
               className="px-8 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-xs uppercase tracking-wider border border-white/20 transition-all"
             >
-              Call Hotline (+91 96500 44234)
+              Call Hotline (+91 92209 05006)
             </a>
           </div>
         </div>
       </section>
+
     </div>
   );
 }

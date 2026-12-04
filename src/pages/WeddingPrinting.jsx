@@ -1,12 +1,12 @@
 import React from 'react';
-import { ArrowRight, CheckCircle2, Heart, MessageSquare } from 'lucide-react';
+import { ArrowRight, Heart, MessageSquare } from 'lucide-react';
 import PageHero from '../components/PageHero';
 
 const offerings = [
   { title: 'Invitations & RSVP Cards', description: 'Elegant wedding invitations, inserts, RSVP cards, and envelopes with coordinated finishes.' },
-  { title: 'Ceremony & Reception Signage', description: 'Welcome boards, seating charts, menus, table numbers, and directional signage.' },
-  { title: 'Wedding Favors & Keepsakes', description: 'Personalised tags, thank-you cards, gift boxes, and memorable guest keepsakes.' },
-  { title: 'Albums & Day-of Stationery', description: 'Premium photo albums, programs, vow cards, and day-of stationery for a polished celebration.' },
+  { title: 'Wedding Stationery & Signage', description: 'Welcome boards, seating charts, menus, table numbers, and directional signage.' },
+  { title: 'Wedding Gifts & Hampers', description: 'Personalised tags, thank-you cards, gift boxes, and memorable guest keepsakes.' },
+  { title: 'Day-of Stationery', description: 'Premium photo albums, programs, vow cards, and day-of stationery for a polished celebration.' },
 ];
 
 export default function WeddingPrinting({ onOpenQuote }) {
@@ -16,7 +16,7 @@ export default function WeddingPrinting({ onOpenQuote }) {
         badge="Wedding Printing"
         title="Print Every Moment"
         highlight="Beautifully"
-        subtitle="Thoughtful wedding stationery, signage, and keepsakes designed, printed, and finished as one cohesive celebration suite."
+        // subtitle="Thoughtful wedding stationery, signage, and keepsakes designed, printed, and finished as one cohesive celebration suite."
         breadcrumbs={[{ name: 'Wedding Printing' }]}
         image="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop"
       >
@@ -44,14 +44,22 @@ export default function WeddingPrinting({ onOpenQuote }) {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {offerings.map((item) => (
-              <article key={item.title} className="rounded-2xl bg-white border border-[#dbe4ee] p-5 shadow-subtle hover:-translate-y-1 hover:shadow-premium transition-all">
-                <div className="w-10 h-10 rounded-xl bg-[#edf3f9] flex items-center justify-center mb-4">
-                  <Heart className="w-5 h-5 text-[#1f66a8]" />
+            {offerings.map((item, index) => (
+              <article
+                key={item.title}
+                className={`group relative overflow-hidden rounded-2xl border p-5 shadow-[0_12px_30px_-18px_rgba(15,42,74,0.5)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_22px_45px_-18px_rgba(15,42,74,0.55)] ${[
+                  'border-[#b9d9ef] bg-gradient-to-br from-white via-white to-[#edf6fc]',
+                  'border-[#b8e4da] bg-gradient-to-br from-white via-white to-[#eefbf7]',
+                  'border-[#ead1b8] bg-gradient-to-br from-white via-white to-[#fff7ef]',
+                  'border-[#d6c8ef] bg-gradient-to-br from-white via-white to-[#f7f2ff]'
+                ][index]}`}
+              >
+                <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-white/60 transition-transform duration-500 group-hover:scale-150" />
+                <div className="relative mb-5 flex h-11 w-11 items-center justify-center rounded-2xl bg-white shadow-sm ring-1 ring-[#dbe4ee] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#15b498]">
+                  <Heart className="h-5 w-5 text-[#1f66a8] transition-colors group-hover:text-white" />
                 </div>
-                <h3 className="font-serif text-base font-bold text-[#0f2a4a] mb-2">{item.title}</h3>
-                <p className="text-xs text-[#56667a] leading-relaxed line-clamp-3">{item.description}</p>
-                <div className="mt-4 flex items-center gap-1.5 text-xs font-semibold text-[#0f2a4a]"><CheckCircle2 className="w-4 h-4 text-[#15b498]" /> Made to order</div>
+                <h3 className="relative font-serif text-lg font-bold leading-tight text-[#0f2a4a] transition-colors group-hover:text-[#1f66a8]">{item.title}</h3>
+                <p className="relative mt-3 text-sm leading-6 text-[#56667a]">{item.description}</p>
               </article>
             ))}
           </div>
@@ -67,6 +75,7 @@ export default function WeddingPrinting({ onOpenQuote }) {
           </button>
         </div>
       </section>
+
     </div>
   );
 }

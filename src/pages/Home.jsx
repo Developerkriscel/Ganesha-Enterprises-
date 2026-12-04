@@ -190,31 +190,27 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
   const heroShowcases = [
     {
       title: "Executive Welcome Kits",
-      tag: "Corporate Onboarding",
+      tag: "Corporate Welcome Kit",
       image: "https://ganeshaenterprises.in/assets/imgs/feature-5/Welcome_Kit.jpg",
       backupImage: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=1200&auto=format&fit=crop",
-      desc: "Debossed thermal diaries, matte vacuum flasks, metal pens and custom magnetic presentation boxes."
     },
     {
       title: "Luxury Cotton Visiting Cards",
       tag: "Executive Stationery",
-      image: "https://ganeshaenterprises.in/assets/imgs/prodact/IN_Standard-Visiting-Cards_Overview.jpeg",
-      backupImage: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop",
-      desc: "450 GSM French cotton boards with raised polymer spot gloss and metallic gold edge gilding."
+      image: "/images/luxury-cotton-visiting-cards.png",
+      backupImage: "/images/luxury-cotton-visiting-cards.png",
     },
     {
-      title: "Airline & Corporate Apparel",
-      tag: "Vistara & Enterprise",
+      title: "Printed T-Shirts and Caps",
+      tag: "Corporate Apparel",
       image: "https://ganeshaenterprises.in/assets/imgs/prodact/Men_s-Scott-Polo-T-Shirts_Category-page.jpeg",
       backupImage: "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1200&auto=format&fit=crop",
-      desc: "240 GSM bio-washed combed pique polo shirts with high-density Madeira German embroidery."
     },
     {
-      title: "Double-Wall Thermal Flasks",
-      tag: "VIP Merchandise",
-      image: "https://ganeshaenterprises.in/assets/imgs/feature-5/Vacuum_Flask_with_3%20Steel_Cup.jpg",
-      backupImage: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?q=80&w=1200&auto=format&fit=crop",
-      desc: "SUS 304 food-grade stainless steel with rotary 360-degree laser engraving and matching steel cups."
+      title: "Eco-Friendly Canvas Bags",
+      tag: "Eco-Friendly Merchandise",
+      image: "https://ganeshaenterprises.in/assets/imgs/prodact/Canvas_Deluxe_Cotton_Tote_Bags_14_x_13.jpeg",
+      backupImage: "https://images.unsplash.com/photo-1597484662317-9bd7bdda7780?q=80&w=1200&auto=format&fit=crop",
     }
   ];
 
@@ -318,9 +314,11 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 transition={{ duration: 0.8, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
                 className="space-y-2"
               >
-                <h1 className="font-serif text-2xl sm:text-2xl xl:text-[2.7rem] font-extrabold text-white tracking-tight leading-[1.12] drop-shadow-lg transition-transform duration-500 hover:scale-[1.02]">
-                  {tr("WE DON'T JUST PRINT.")} <br />
-                  <span className="brand-gradient-text italic font-normal drop-shadow-[0_0_16px_rgba(21,180,152,0.35)]">{tr('WE CREATE')}</span> {tr('IMPRESSIONS.')}
+                <h1 className="font-serif text-2xl sm:text-2xl xl:text-[2.7rem] font-extrabold text-white tracking-tight leading-[1.28] sm:leading-[1.2] drop-shadow-lg transition-transform duration-500 hover:scale-[1.02]">
+                  <span className="block">{tr("WE DON'T JUST PRINT.")}</span>
+                  <span className="block">
+                    <span className="brand-gradient-text italic font-normal drop-shadow-[0_0_16px_rgba(21,180,152,0.35)]">{tr('WE CREATE')}</span>{' '}{tr('IMPRESSIONS.')}
+                  </span>
                 </h1>
               </motion.div>
 
@@ -390,7 +388,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
 
               <div className="relative z-10" style={{ perspective: '1200px' }}>
                 {/* Stacked card deck with 3D tilt */}
-                <div className="relative w-[460px] max-w-[calc(100vw-2rem)] h-[420px] sm:h-[480px] lg:h-[550px] max-h-none lg:max-h-[68vh] mx-auto">
+                <div className="relative w-[322px] max-w-[calc(100vw-2rem)] h-[294px] sm:h-[336px] lg:h-[385px] max-h-none lg:max-h-[68vh] mx-auto">
                   {heroShowcases.map((item, idx) => {
                     const isActive = idx === heroTab;
                     const offset = idx - heroTab;
@@ -426,12 +424,9 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
 
                             {/* Bottom info — only on active card */}
                             <div className={`absolute bottom-0 left-0 right-0 p-4 sm:p-6 transition-all duration-500 ${isActive ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
-                              <h3 className="font-serif text-xl sm:text-3xl font-bold text-white leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
+                              <h3 className="font-serif text-base sm:text-xl font-bold text-white leading-tight whitespace-nowrap drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
                                 {item.title}
                               </h3>
-                              <p className="text-xs sm:text-sm text-white/80 mt-2 line-clamp-2 max-w-md drop-shadow-[0_1px_6px_rgba(0,0,0,0.8)]">
-                                {item.desc}
-                              </p>
                               <div className="flex items-center gap-3 mt-4">
                                 <button
                                   onClick={(e) => { e.stopPropagation(); onOpenQuote(item.title); }}
@@ -493,42 +488,78 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       <BrandStrip />
 
       {/* =========================================================
-          SECTION C: BRAND VALUE PROPOSITIONS & METRICS
+          SECTION F: OUR SERVICES (Comprehensive Printing Services)
           ========================================================= */}
-      <section className="scroll-mt-24 py-8 sm:py-8 bg-[#f7f9fc] relative">
-        <div className="w-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-6">
+      <section className="py-12 bg-[#f7f9fc] border-t border-[#dbe4ee]">
+        <div className="w-full px-3 sm:px-5 lg:px-8">
           <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: '-20px' }}
             variants={staggerContainer}
-            className="text-center max-w-5xl mx-auto mb-4 sm:mb-6 space-y-2"
+            className="text-center max-w-4xl mx-auto mb-10 space-y-3"
           >
-            <motion.h2 variants={fadeUp} className="mx-auto max-w-[22rem] sm:max-w-5xl px-2 font-serif text-xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight break-words">
-              Why Leading Enterprises <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Entrust Their Brand</span> to Us
+            <motion.h2 variants={fadeUp} className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
+              Complete Commercial & <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Corporate Printing Services</span>
             </motion.h2>
-            <div className="flex items-center justify-center gap-2.5 pt-0.5">
+            <div className="flex items-center justify-center gap-2.5 pt-1">
               <span className="h-px w-12 bg-gradient-to-r from-transparent to-[#15b498]/60"></span>
               <span className="w-1.5 h-1.5 rounded-full bg-[#15b498]"></span>
               <span className="h-px w-12 bg-gradient-to-l from-transparent to-[#15b498]/60"></span>
             </div>
           </motion.div>
 
-          <StandardsInfographic valueProps={company.valueProps} />
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: '-50px' }}
+            variants={staggerContainer}
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-7 w-full py-4"
+          >
+            {services.slice(0, 6).map((service, idx) => (
+              <motion.div
+                key={service.id}
+                custom={idx}
+                variants={fadeUp}
+                className="relative z-10 hover:z-30 transition-all"
+              >
+                <ServiceCard
+                  service={service}
+                  onQuoteRequest={onOpenQuote}
+                />
+              </motion.div>
+            ))}
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.3 }}
+            className="mt-12 text-center"
+          >
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-white border border-[#dbe4ee] text-[#0f2a4a] hover:border-[#1f66a8] hover:text-[#1f66a8] text-xs font-bold uppercase tracking-widest shadow-xs transition-all hover:scale-105 active:scale-95"
+            >
+              <span>Explore All Printing Services</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </motion.div>
         </div>
       </section>
 
       {/* =========================================================
           SECTION D: FEATURED PRODUCTS SHOWCASE (Editorial Grid)
           ========================================================= */}
-      <section className="py-12 bg-[#edf3f9]/60 border-y border-[#dbe4ee]">
+      <section className="py-6 bg-[#edf3f9]/60 border-y border-[#dbe4ee]">
         <div className="w-full px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: '-20px' }}
             variants={staggerContainer}
-            className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8"
+            className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-4"
           >
             <motion.div variants={fadeLeft} className="max-w-2xl space-y-2.5">
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
@@ -551,8 +582,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
             </motion.div>
           </motion.div>
 
-          {/* Editorial Asymmetric Grid */}
-          <Carousel>
+          <Carousel compact>
             {featuredProducts.slice(0, 8).map((product, idx) => (
               <ProductCard
                 key={product.id}
@@ -568,7 +598,68 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       {/* =========================================================
           SECTION E: ABOUT GANESHA ENTERPRISES (Visual Storytelling)
           ========================================================= */}
-      <section className="home-about-section py-6 sm:py-8 bg-white relative overflow-hidden">
+      <section className="home-about-section py-4 sm:py-6 bg-white relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-20px' }} variants={fadeLeft} className="lg:col-span-6 flex flex-col">
+              <div className="group relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-[#dbe4ee] hover:border-[#1f66a8] hover:shadow-2xl hover:scale-[1.02] hover:-translate-y-1 transition-all duration-500 ease-out bg-[#0f2a4a] h-full min-h-[310px] flex flex-col justify-between cursor-pointer">
+                <div className="absolute inset-0 pointer-events-none z-20 overflow-hidden"><div className="w-[120%] h-full bg-gradient-to-r from-transparent via-white/15 to-transparent -translate-x-[150%] skew-x-12 group-hover:translate-x-[200%] transition-transform duration-1000 ease-out"></div></div>
+                <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop" alt="Ganesha Enterprises Workshop" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0f2a4a]/90 via-[#0f2a4a]/20 to-transparent"></div>
+                <div className="relative z-20 p-4 sm:p-5"><div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#dbe4ee] shadow-md text-[11px] font-bold text-[#0f2a4a]"><span className="w-2 h-2 rounded-full bg-[#15b498]"></span><span>Since 2014 Â· Naraina, New Delhi</span></div></div>
+                <div className="relative z-20 p-5 sm:p-6 text-white"><h3 className="font-serif text-lg sm:text-xl font-bold leading-snug drop-shadow-sm group-hover:text-white transition-colors">Advanced Printing Technology with Precision Quality</h3></div>
+              </div>
+            </motion.div>
+
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-20px' }} variants={fadeUp} className="home-about-story lg:col-span-6 flex flex-col space-y-3 sm:space-y-3.5">
+              <div className="space-y-1.5">
+                <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0f2a4a] tracking-tight leading-tight">Delivering Premium <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Print & Branding</span> Since 2014.</h2>
+                <div className="flex items-center gap-2 pt-0.5"><span className="h-[2px] w-12 bg-gradient-to-r from-[#15b498] to-[#1f66a8] rounded-full"></span><span className="h-px w-6 bg-[#dbe4ee] rounded-full"></span></div>
+                {/* <p className="text-xs sm:text-[12.5px] text-[#56667a] leading-relaxed pt-0.5">At Ganesha Enterprises, we specialize in professional digital printing solutions that combine quality, speed, and creativity — all without stretching your budget. Whether you’re a high-growth startup, an airline pioneer, or a multinational enterprise, we deliver customized print solutions that bring your brand identity to life.</p> */}
+              </div>
+              <div className="hidden grid grid-cols-1 sm:grid-cols-2 gap-2">
+                {[{ title: 'PantoneÂ® Ink Calibration', desc: 'Exact Pantone & brand color matching', icon: Palette }, { title: 'High-DPI UV Flatbeds', desc: 'High-resolution Japanese UV flatbed printers', icon: Printer }, { title: 'Sculpted Foil Embossing', desc: 'Premium gold & metallic foil embossing', icon: Layers }, { title: 'Doorstep Pan-India Logistics', desc: 'Safe doorstep delivery across India', icon: ShieldCheck }].map((item, idx) => {
+                  const Icon = item.icon;
+                  return <div key={idx} className="group/item flex items-start gap-2.5 p-2 rounded-xl bg-white border border-[#dbe4ee] hover:border-[#15b498] hover:shadow-xs transition-all duration-300"><div className="w-7 h-7 rounded-lg bg-[#edf3f9] text-[#1f66a8] group-hover/item:bg-[#15b498] group-hover/item:text-white flex items-center justify-center shrink-0 transition-colors"><Icon className="w-3.5 h-3.5" /></div><div className="min-w-0"><div className="text-[11.5px] font-bold text-[#0f2a4a] group-hover/item:text-[#1f66a8] transition-colors line-clamp-1">{tr(item.title)}</div><div className="about-feature-desc text-[9.5px] text-[#7a8ba0] line-clamp-1">{tr(item.desc)}</div></div></div>;
+                })}
+              </div>
+              <div className="grid grid-cols-3 gap-3 py-2 border-y border-[#edf3f9]"><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">14+ <span className="text-[#15b498] text-xs">Yrs</span></div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Heritage</div></div><div className="text-center sm:text-left border-x border-[#edf3f9] px-2 sm:px-0"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">1,000+</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Enterprises</div></div><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">99.8%</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">On-Time SLA</div></div></div>
+              <div className="pt-0.5 flex items-center gap-3"><Link to="/about" className="px-5 py-2 rounded-full bg-gradient-to-r from-[#0f2a4a] to-[#1f66a8] hover:from-[#15b498] hover:to-[#0f2a4a] text-white text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm inline-flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"><span>{tr('View Details')}</span><ArrowRight className="w-3.5 h-3.5" /></Link><Link to="/contact" className="px-4 py-2 rounded-full border border-[#dbe4ee] hover:border-[#15b498] text-[11px] font-semibold text-[#0f2a4a] hover:text-[#1f66a8] hover:bg-[#edf3f9]/50 transition-all cursor-pointer">{tr('Schedule Plant Tour')}</Link></div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================
+          SECTION C: BRAND VALUE PROPOSITIONS & METRICS
+          ========================================================= */}
+      <section className="scroll-mt-24 py-8 sm:py-8 bg-[#f7f9fc] relative">
+        <div className="w-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-6">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: '-20px' }}
+            variants={staggerContainer}
+            className="text-center max-w-5xl mx-auto mb-4 sm:mb-6 space-y-2"
+          >
+            <motion.h2 variants={fadeUp} className="mx-auto max-w-[22rem] sm:max-w-5xl px-2 font-serif text-xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight break-words">
+              Trust Is <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Never an Issue</span>
+            </motion.h2>
+            <div className="flex items-center justify-center gap-2.5 pt-0.5">
+              <span className="h-px w-12 bg-gradient-to-r from-transparent to-[#15b498]/60"></span>
+              <span className="w-1.5 h-1.5 rounded-full bg-[#15b498]"></span>
+              <span className="h-px w-12 bg-gradient-to-l from-transparent to-[#15b498]/60"></span>
+            </div>
+          </motion.div>
+
+          <StandardsInfographic valueProps={company.valueProps} />
+        </div>
+      </section>
+
+      {/* =========================================================
+          SECTION E: ABOUT GANESHA ENTERPRISES (Visual Storytelling)
+          ========================================================= */}
+      <section className="hidden home-about-section py-6 sm:py-8 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
 
@@ -598,7 +689,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 <div className="relative z-20 p-4 sm:p-5">
                   <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#dbe4ee] shadow-md text-[11px] font-bold text-[#0f2a4a]">
                     <span className="w-2 h-2 rounded-full bg-[#15b498]"></span>
-                    <span>Since 2011 · Naraina, New Delhi</span>
+                    <span>Since 2014 · Naraina, New Delhi</span>
                   </div>
                 </div>
 
@@ -621,7 +712,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
             >
               <div className="space-y-1.5">
                 <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
-                  Delivering Premium <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Print & Branding</span> Since 2011.
+                  Delivering Premium <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Print & Branding</span> Since 2014.
                 </h2>
 
                 <div className="flex items-center gap-2 pt-0.5">
@@ -726,71 +817,9 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       </section>
 
       {/* =========================================================
-          SECTION F: OUR SERVICES (Comprehensive Printing Services)
-          ========================================================= */}
-      <section className="py-12 bg-[#f7f9fc] border-t border-[#dbe4ee]">
-        <div className="w-full px-3 sm:px-5 lg:px-8">
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: '-20px' }}
-            variants={staggerContainer}
-            className="text-center max-w-4xl mx-auto mb-10 space-y-3"
-          >
-            <motion.h2 variants={fadeUp} className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
-              Complete Commercial & <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Corporate Printing Services</span>
-            </motion.h2>
-            <div className="flex items-center justify-center gap-2.5 pt-1">
-              <span className="h-px w-12 bg-gradient-to-r from-transparent to-[#15b498]/60"></span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#15b498]"></span>
-              <span className="h-px w-12 bg-gradient-to-l from-transparent to-[#15b498]/60"></span>
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: '-50px' }}
-            variants={staggerContainer}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-7 w-full py-4"
-          >
-            {services.slice(0, 6).map((service, idx) => (
-              <motion.div
-                key={service.id}
-                custom={idx}
-                variants={fadeUp}
-                className="relative z-10 hover:z-30 transition-all"
-              >
-                <ServiceCard
-                  service={service}
-                  onQuoteRequest={onOpenQuote}
-                />
-              </motion.div>
-            ))}
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.3 }}
-            className="mt-12 text-center"
-          >
-            <Link
-              to="/services"
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-white border border-[#dbe4ee] text-[#0f2a4a] hover:border-[#1f66a8] hover:text-[#1f66a8] text-xs font-bold uppercase tracking-widest shadow-xs transition-all hover:scale-105 active:scale-95"
-            >
-              <span>Explore All Printing Services</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* =========================================================
           SECTION G: PRODUCT CATEGORIES (5 Steps Arrow Infographic)
           ========================================================= */}
-      <section className="py-10 sm:py-14 bg-[#f7f9fc] border-t border-[#dbe4ee]">
+      <section className="hidden py-10 sm:py-14 bg-[#f7f9fc] border-t border-[#dbe4ee]">
         <div className="w-full max-w-7xl mx-auto px-2 sm:px-4 lg:px-6">
           <motion.div
             initial="hidden"
@@ -799,7 +828,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
             variants={staggerContainer}
             className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12"
           >
-            <motion.div variants={fadeLeft} className="max-w-2xl space-y-2.5">
+            <motion.div variants={fadeLeft} className="category-heading-wrap max-w-2xl space-y-2.5">
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
                 Explore by <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Product Category</span>
               </h2>
@@ -1065,7 +1094,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                           required
                           value={quickContact.phone}
                           onChange={(e) => setQuickContact({ ...quickContact, phone: e.target.value })}
-                          placeholder="+91 96500 44234"
+                          placeholder="+91 92209 05006"
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none transition-colors"
                         />
                       </div>
@@ -1141,14 +1170,14 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       {/* =========================================================
           SECTION K: BLOGS & INSIGHTS (Editorial Journal)
           ========================================================= */}
-      <section className="py-24 bg-[#f7f9fc] border-t border-[#dbe4ee]">
+      <section className="blog-section py-24 bg-[#f7f9fc] border-t border-[#dbe4ee]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: '-20px' }}
             variants={staggerContainer}
-            className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16"
+            className="blog-heading flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16"
           >
             <motion.div variants={fadeLeft} className="max-w-2xl space-y-2.5">
               <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
@@ -1176,7 +1205,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
             whileInView="visible"
             viewport={{ once: true, margin: '-40px' }}
             variants={staggerContainer}
-            className="grid grid-cols-1 md:grid-cols-3 gap-8"
+            className="blog-grid grid grid-cols-1 md:grid-cols-3 gap-8"
           >
             {blogs.slice(0, 3).map((blog, idx) => (
               <motion.article
@@ -1184,9 +1213,9 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 custom={idx}
                 variants={fadeUp}
                 whileHover={{ y: -8, transition: { duration: 0.3 } }}
-                className="group flex flex-col justify-between bg-white rounded-3xl border border-[#dbe4ee] hover:border-[#1f66a8] overflow-hidden transition-all duration-300 hover:shadow-premium"
+                className="blog-card group flex flex-col justify-between bg-white rounded-3xl border border-[#dbe4ee] hover:border-[#1f66a8] overflow-hidden transition-all duration-300 hover:shadow-premium"
               >
-                <div className="relative aspect-[16/10] bg-[#0f2a4a] overflow-hidden">
+                <div className="blog-card-image relative aspect-[16/10] bg-[#0f2a4a] overflow-hidden">
                   <img
                     src={blog.image}
                     alt={blog.title}
@@ -1198,7 +1227,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                   </div>
                 </div>
 
-                <div className="p-6 flex flex-col flex-grow justify-between space-y-4">
+                <div className="blog-card-body p-6 flex flex-col flex-grow justify-between space-y-4">
                   <div className="space-y-2">
                     <span className="text-[11px] text-[#56667a]">
                       {blog.formattedDate} • {blog.readTime}

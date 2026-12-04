@@ -11,6 +11,7 @@ import React, { useRef, useState, useEffect, useCallback } from 'react';
 export default function Carousel({
   children,
   speed = 40, // Pixels per second for elegant luxury scroll
+  compact = false,
 }) {
   const trackRef = useRef(null);
   const [isHovered, setIsHovered] = useState(false);
@@ -163,7 +164,7 @@ export default function Carousel({
             e.preventDefault();
           }
         }}
-        className={`flex gap-6 overflow-x-auto py-8 px-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
+        className={`flex gap-6 overflow-x-auto ${compact ? 'py-2' : 'py-8'} px-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
           isDragging ? 'cursor-grabbing select-none' : 'cursor-grab'
         }`}
       >

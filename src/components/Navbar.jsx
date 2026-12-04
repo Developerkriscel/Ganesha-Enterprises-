@@ -12,26 +12,26 @@ import {
 import MegaMenu from './MegaMenu';
 import BrandLogo from './BrandLogo';
 import { company } from '../data/company';
-import { useLanguage, supportedLanguages } from '../context/LanguageContext';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function Navbar({ onOpenSearch, onOpenQuote }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [megaMenuOpen, setMegaMenuOpen] = useState(false);
-  const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
+  const [megaMenuType, setMegaMenuType] = useState(null);
   const headerRef = useRef(null);
   const megaCloseTimer = useRef(null);
   const location = useLocation();
-  const { language, setLanguage, t } = useLanguage();
-  const currentLanguageLabel = supportedLanguages.find(([code]) => code === language)?.[1] || 'English';
+  const { t } = useLanguage();
 
   const isHome = location.pathname === '/';
 
-  const handleMegaOpen = () => {
+  const handleMegaOpen = (type = 'products') => {
     if (megaCloseTimer.current) {
       clearTimeout(megaCloseTimer.current);
       megaCloseTimer.current = null;
     }
+    setMegaMenuType(type);
     setMegaMenuOpen(true);
   };
 
@@ -41,16 +41,24 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
     }
     megaCloseTimer.current = setTimeout(() => {
       setMegaMenuOpen(false);
+      setMegaMenuType(null);
     }, delay);
   };
 
-  const handleMegaToggle = (e) => {
+  const handleMegaToggle = (e, type = 'products') => {
     e.preventDefault();
     if (megaCloseTimer.current) {
       clearTimeout(megaCloseTimer.current);
       megaCloseTimer.current = null;
     }
-    setMegaMenuOpen((prev) => !prev);
+    setMegaMenuOpen((prev) => {
+      if (prev && megaMenuType === type) {
+        setMegaMenuType(null);
+        return false;
+      }
+      setMegaMenuType(type);
+      return true;
+    });
   };
 
   useEffect(() => {
@@ -65,6 +73,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
   useEffect(() => {
     setMobileMenuOpen(false);
     setMegaMenuOpen(false);
+    setMegaMenuType(null);
     if (megaCloseTimer.current) clearTimeout(megaCloseTimer.current);
   }, [location.pathname]);
 
@@ -73,13 +82,11 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
     const handleClickOutside = (e) => {
       if (headerRef.current && !headerRef.current.contains(e.target)) {
         setMegaMenuOpen(false);
-        setLanguageMenuOpen(false);
       }
     };
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') {
         setMegaMenuOpen(false);
-        setLanguageMenuOpen(false);
       }
     };
 
@@ -94,9 +101,9 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
 
   const navLinks = [
     { name: t('nav', 'home'), path: '/' },
-    { name: t('nav', 'corporate'), path: '/services' },
+    { name: t('nav', 'corporate'), path: '/services', hasMega: true, menuType: 'corporate' },
     { name: t('nav', 'wedding'), path: '/wedding-printing' },
-    { name: t('nav', 'products'), path: '/products', hasMega: true },
+    { name: t('nav', 'products'), path: '/products', hasMega: true, menuType: 'products' },
     { name: t('nav', 'portfolio'), path: '/portfolio' },
     { name: t('nav', 'contact'), path: '/contact' },
   ];
@@ -121,17 +128,18 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+            <nav className="hidden lg:flex items-center gap-1 xl:gap-1.5">
               {navLinks.map((link) => (
                 <div 
                   key={link.name} 
                   className="relative"
                   onMouseEnter={() => {
                     if (link.hasMega) {
-                      handleMegaOpen();
+                      handleMegaOpen(link.menuType);
                     } else {
                       if (megaCloseTimer.current) clearTimeout(megaCloseTimer.current);
-                      setMegaMenuOpen(false);
+                    setMegaMenuOpen(false);
+                    setMegaMenuType(null);
                     }
                   }}
                   onMouseLeave={() => {
@@ -142,10 +150,12 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
                 >
                   <NavLink
                     to={link.path}
-                    onClick={link.hasMega ? handleMegaToggle : undefined}
+                    onClick={link.hasMega && link.menuType !== 'corporate'
+                      ? (event) => handleMegaToggle(event, link.menuType)
+                      : undefined}
                     className={({ isActive }) =>
-                      `px-3.5 py-2 text-xs font-semibold whitespace-nowrap uppercase tracking-wider transition-all duration-200 inline-flex items-center gap-1 rounded-full cursor-pointer ${
-                        isActive || (link.hasMega && megaMenuOpen)
+                        `px-3 py-2 text-xs font-semibold whitespace-nowrap uppercase tracking-wider transition-all duration-200 inline-flex items-center gap-1 rounded-full cursor-pointer ${
+                        isActive || (link.hasMega && megaMenuOpen && megaMenuType === link.menuType)
                           ? 'text-[#15b498] bg-[#e8f4f2]'
                           : isTransparent
                             ? 'text-[#0f2a4a] hover:text-[#15b498] hover:bg-black/5'
@@ -155,7 +165,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
                   >
                     <span>{link.name}</span>
                     {link.hasMega && (
-                      <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${megaMenuOpen ? 'rotate-180' : ''}`} />
+                      <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${megaMenuOpen && megaMenuType === link.menuType ? 'rotate-180' : ''}`} />
                     )}
                   </NavLink>
                 </div>
@@ -164,26 +174,6 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
 
             {/* Desktop Action Buttons */}
             <div className="hidden lg:flex items-center gap-3">
-              <div className="relative">
-                <button
-                  type="button"
-                  onClick={() => setLanguageMenuOpen((open) => !open)}
-                  aria-haspopup="listbox"
-                  aria-expanded={languageMenuOpen}
-                  className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1.5 text-[11px] font-semibold ${isTransparent ? 'border-[#dbe4ee] text-[#0f2a4a]' : 'border-[#dbe4ee] text-[#0f2a4a]'}`}
-                >
-                  {currentLanguageLabel} <ChevronDown className="w-3 h-3" />
-                </button>
-                {languageMenuOpen && (
-                  <div role="listbox" className="absolute right-0 top-full mt-2 min-w-28 overflow-hidden rounded-xl border border-[#dbe4ee] bg-white p-1 shadow-xl">
-                    {supportedLanguages.map(([code, label]) => (
-                      <button key={code} type="button" role="option" aria-selected={language === code} onClick={() => { setLanguage(code); setLanguageMenuOpen(false); }} className={`block w-full rounded-lg px-3 py-2 text-left text-xs font-semibold ${language === code ? 'bg-[#edf3f9] text-[#1f66a8]' : 'text-[#0f2a4a] hover:bg-[#f7f9fc]'}`}>
-                        {label}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </div>
               {/* Search Trigger */}
               {/* <button
                 onClick={onOpenSearch}
@@ -200,7 +190,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
 
               {/* Direct Phone / WhatsApp Quick Pill */}
               <a
-                href="tel:9650044234"
+                href="tel:9220905006"
                 className={`hidden xl:inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
                   isTransparent
                     ? 'text-[#0f2a4a] bg-white border border-[#dbe4ee] hover:border-[#15b498]'
@@ -208,7 +198,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
                 }`}
               >
                 <Phone className="w-3.5 h-3.5 text-[#15b498]" />
-                <span>+91 96500 44234</span>
+                <span>+91 92209 05006</span>
               </a>
 
               {/* Request a Quote CTA */}
@@ -254,16 +244,17 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
         {/* Mega Menu Dropdown */}
         <MegaMenu 
           isOpen={megaMenuOpen} 
-          onClose={() => setMegaMenuOpen(false)}
-          onMouseEnter={handleMegaOpen}
+          menuType={megaMenuType}
+          onClose={() => { setMegaMenuOpen(false); setMegaMenuType(null); }}
+          onMouseEnter={() => handleMegaOpen(megaMenuType)}
           onMouseLeave={() => handleMegaClose(250)}
         />
       </header>
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="fixed inset-0 z-30 bg-[#f7f9fc] pt-24 pb-8 px-6 overflow-y-auto lg:hidden animate-fadeIn">
-          <div className="flex flex-col space-y-4">
+        <div className="mobile-drawer fixed inset-0 z-30 bg-[#f7f9fc] pt-16 pb-4 px-4 overflow-y-auto lg:hidden animate-fadeIn">
+          <div className="flex flex-col space-y-2">
             <span className="text-xs uppercase tracking-widest text-[#1f66a8] font-semibold border-b border-[#dbe4ee] pb-2">
               {t('actions', 'navigation')}
             </span>
@@ -274,7 +265,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
                 to={link.path}
                 onClick={() => setMobileMenuOpen(false)}
                 className={({ isActive }) =>
-                  `text-lg font-serif font-bold py-2 border-b border-[#e6edf5] flex items-center justify-between ${
+                `text-base font-serif font-bold py-1.5 border-b border-[#e6edf5] flex items-center justify-between ${
                     isActive ? 'text-[#1f66a8]' : 'text-[#0f2a4a]'
                   }`
                 }
@@ -284,44 +275,28 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
               </NavLink>
             ))}
 
-            <div className="pt-6 space-y-3">
-              <button
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onOpenQuote();
-                }}
-                className="w-full py-3.5 rounded-2xl bg-[#0f2a4a] text-white font-semibold text-sm uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg"
-              >
-                {t('actions', 'customQuote')}
-              </button>
-
+            <div className="pt-3 space-y-2">
               <a
                 href={company.contact.whatsappLink}
                 target="_blank"
                 rel="noreferrer"
-                className="w-full py-3 rounded-2xl bg-[#25D366] text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-md"
+                className="w-full py-2.5 rounded-xl bg-[#25D366] text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-md"
               >
                 <MessageSquare className="w-4 h-4" />
-                {t('actions', 'whatsapp')} (+91 96500 44234)
+                WhatsApp Us
               </a>
 
               <a
                 href={`tel:${company.contact.phone.replace(/[^0-9]/g, '')}`}
-                className="w-full py-3 rounded-2xl bg-white border border-[#dbe4ee] text-[#0f2a4a] font-semibold text-sm flex items-center justify-center gap-2"
+                className="w-full py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-[#0f2a4a] font-semibold text-xs flex items-center justify-center gap-2"
               >
                 <Phone className="w-4 h-4 text-[#1f66a8]" />
-                {t('actions', 'call')} +91 96500 44234
+                Call Now
               </a>
 
-              <label className="flex items-center justify-between py-3 text-sm font-semibold text-[#0f2a4a] border-b border-[#e6edf5]">
-                <span>{t('language', 'label')}</span>
-                <select value={language} onChange={(e) => setLanguage(e.target.value)} aria-label={t('language', 'label')} className="rounded-lg border border-[#dbe4ee] bg-white px-3 py-1.5 outline-none">
-                  {supportedLanguages.map(([code, label]) => <option key={code} value={code}>{label}</option>)}
-                </select>
-              </label>
             </div>
 
-            <div className="pt-6 text-xs text-[#56667a] space-y-1">
+            <div className="pt-3 text-[10px] text-[#56667a] space-y-0.5">
               <p className="font-semibold text-[#0f2a4a]">{company.name}</p>
               <p>{company.contact.address.line1}, {company.contact.address.city}</p>
               <p>{company.contact.email}</p>

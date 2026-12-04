@@ -122,7 +122,7 @@ export default function PageHero({
                 <span>Plant Facility • Naraina Studio</span>
               </div>
               <div className="absolute bottom-3.5 right-5 text-[10px] font-semibold tracking-wider text-white/60">
-                Est. 2011 • New Delhi
+                Est. 2014 • New Delhi
               </div>
             </div>
 
@@ -161,7 +161,7 @@ export default function PageHero({
                 <div className="p-3.5 rounded-2xl bg-[#f7f9fc] border border-[#e6edf5] space-y-1 group/box hover:border-[#15b498]/40 transition-colors">
                   <div className="flex items-center gap-1.5 text-[#1f66a8]">
                     <Palette className="w-4 h-4" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider">Color Fidelity</span>
+                    <span className="text-[10px] font-bold uppercase tracking-wider">Latest Machine</span>
                   </div>
                   <div className="text-xs font-bold text-[#0f2a4a]">Swiss Calibration</div>
                   <div className="text-[10px] text-[#56667a]">Pantone® Matching</div>
@@ -190,7 +190,7 @@ export default function PageHero({
                     <Award className="w-4 h-4" />
                     <span className="text-[10px] font-bold uppercase tracking-wider">Production</span>
                   </div>
-                  <div className="text-xs font-bold text-[#0f2a4a]">Est. 2011 • Delhi</div>
+                  <div className="text-xs font-bold text-[#0f2a4a]">Est. 2014 • Delhi</div>
                   <div className="text-[10px] text-[#56667a]">1,000+ Verified Clients</div>
                 </div>
               </div>

@@ -3,7 +3,7 @@ import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { company } from '../data/company';
 
-export default function BrandStrip({ title = "Trusted by Over 1,000+ Corporate, Aviation & Enterprise Leaders", badge = "Enterprise Portfolio" }) {
+export default function BrandStrip({ title = "Trusted by Over 1,000+ Corporate & Institutional Leaders", badge = "Enterprise Portfolio" }) {
   const { tr } = useLanguage();
   // Double the logos for seamless marquee loop
   const logos = [...company.clientLogos, ...company.clientLogos];
@@ -15,7 +15,7 @@ export default function BrandStrip({ title = "Trusted by Over 1,000+ Corporate, 
         <h3 className="font-serif text-lg sm:text-xl md:text-2xl font-bold tracking-tight text-[#0f2a4a] leading-tight max-w-full mx-auto md:whitespace-nowrap">
           {translatedTitle.includes('1,000+') ? (
             <>
-              Trusted by Over <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">1,000+ Corporate, Aviation</span> & Enterprise Leaders
+              Trusted by Over <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">1,000+ Corporate & Institutional</span> Leaders
             </>
           ) : (
             <span className="heading-gradient-dark">{translatedTitle}</span>
@@ -30,7 +30,7 @@ export default function BrandStrip({ title = "Trusted by Over 1,000+ Corporate, 
       </div>
 
       {/* Infinite Horizontal Marquee */}
-      <div className="relative w-full overflow-hidden mask-gradient-x py-2">
+      <div className="relative w-full overflow-hidden mask-gradient1-x py-2">
         <div className="flex w-max items-center gap-14 sm:gap-18 animate-marquee hover:[animation-play-state:paused] py-2">
           {logos.map((client, index) => (
             <div

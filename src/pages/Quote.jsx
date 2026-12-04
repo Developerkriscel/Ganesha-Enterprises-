@@ -97,7 +97,7 @@ export default function Quote() {
     const text = encodeURIComponent(
       `Hello Ganesha Enterprises,\nI am requesting a formal quote from your quote calculator:\n• Client: ${formData.fullName}\n• Company: ${formData.companyName || 'Corporate Client'}\n• Service: ${formData.service}\n• Substrate: ${formData.paperGSM} (${formData.finish})\n• Quantity: ${formData.quantity}\n• Notes: ${formData.message}`
     );
-    window.open(`https://wa.me/919650044234?text=${text}`, '_blank');
+    window.open(`https://wa.me/919220905006?text=${text}`, '_blank');
   };
 
   const handleFileChange = (e) => {
@@ -241,7 +241,7 @@ export default function Quote() {
                           type="tel"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          placeholder="96500 44234"
+                          placeholder="92209 05006"
                           className={`w-full pl-12 pr-4 py-2.5 rounded-xl bg-[#f7f9fc] border text-xs text-[#0f2a4a] focus:outline-none ${
                             errors.phone ? 'border-red-400' : 'border-[#dbe4ee] focus:border-[#1f66a8]'
                           }`}

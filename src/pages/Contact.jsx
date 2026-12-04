@@ -46,7 +46,7 @@ export default function Contact() {
     } else {
       const cleanPhone = formData.phone.replace(/[^0-9]/g, '');
       if (cleanPhone.length < 10 || !/^[6-9]\d{9}$/.test(cleanPhone.slice(-10))) {
-        errs.phone = 'Please enter a valid 10-digit Indian mobile number (e.g. 9650044234).';
+        errs.phone = 'Please enter a valid 10-digit Indian mobile number (e.g. 9220905006).';
       }
     }
     if (!formData.message.trim()) {
@@ -93,7 +93,7 @@ export default function Contact() {
     const text = encodeURIComponent(
       `Hello Ganesha Enterprises,\nI am writing from your website contact page.\n• Name: ${formData.fullName || 'Client'}\n• Service: ${formData.service}\n• Phone: ${formData.phone || ''}\n• Requirements: ${formData.message || 'Custom printing quote inquiry'}`
     );
-    window.open(`https://wa.me/919650044234?text=${text}`, '_blank');
+    window.open(`https://wa.me/919220905006?text=${text}`, '_blank');
   };
 
   return (
@@ -102,7 +102,7 @@ export default function Contact() {
         badge="Contact Us"
         title="Get in Touch with"
         highlight="Our Printing Team"
-        subtitle="Schedule a factory visit, request paper & product sample kits, or discuss bulk corporate orders with our team."
+        // subtitle="Schedule a factory visit, request paper & product sample kits, or discuss bulk corporate orders with our team."
         breadcrumbs={[{ name: 'Contact' }]}
       />
 
@@ -114,15 +114,15 @@ export default function Contact() {
             <div className="lg:col-span-5 space-y-8">
               <div className="space-y-3">
                 <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
-                  Ganesha <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Enterprises Head Office & Plant</span>
+                  Ganesha <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Enterprises</span>
                 </h2>
                 <div className="flex items-center gap-2 pt-0.5">
                   <span className="h-[2px] w-12 bg-[#15b498] rounded-full"></span>
                   <span className="h-px w-6 bg-[#dbe4ee] rounded-full"></span>
                 </div>
-                <p className="text-sm text-[#56667a] leading-relaxed">
+                {/* <p className="text-sm text-[#56667a] leading-relaxed">
                   Situated in the premier industrial manufacturing zone of West Delhi with direct metro connectivity and high-capacity dispatch docks.
-                </p>
+                </p> */}
               </div>
 
               {/* Verified Contact Details Cards */}
@@ -130,7 +130,7 @@ export default function Contact() {
                 <div className="p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee] space-y-2">
                   <div className="flex items-center gap-2 text-[#1f66a8] font-bold uppercase tracking-wider">
                     <MapPin className="w-4 h-4" />
-                  <span>{tr('Physical Workshop & Studio')}</span>
+                  <span>{tr('Head Office')}</span>
                   </div>
                   <p className="text-[#0f2a4a] font-medium text-sm leading-relaxed">
                     {company.contact.address.full}
@@ -140,7 +140,7 @@ export default function Contact() {
                 <div className="p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee] space-y-2">
                   <div className="flex items-center gap-2 text-[#1f66a8] font-bold uppercase tracking-wider">
                     <Phone className="w-4 h-4" />
-                    <span>{tr('Direct Hotline & WhatsApp')}</span>
+                    <span>{tr('CALL AND WhatsApp')}</span>
                   </div>
                   <p className="text-[#0f2a4a] font-bold text-base">
                     <a href={`tel:${company.contact.phone.replace(/[^0-9]/g, '')}`} className="hover:text-[#1f66a8] transition-colors">
@@ -153,7 +153,7 @@ export default function Contact() {
                 <div className="p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee] space-y-2">
                   <div className="flex items-center gap-2 text-[#1f66a8] font-bold uppercase tracking-wider">
                     <Mail className="w-4 h-4" />
-                    <span>{tr('Official Quotations & Pre-Press Files')}</span>
+                    <span>{tr('Mail Us At')}</span>
                   </div>
                   <p className="text-[#0f2a4a] font-bold text-sm">
                     <a href={`mailto:${company.contact.email}`} className="hover:text-[#1f66a8] transition-colors">
@@ -165,7 +165,7 @@ export default function Contact() {
                 <div className="p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee] space-y-2">
                   <div className="flex items-center gap-2 text-[#1f66a8] font-bold uppercase tracking-wider">
                     <Clock className="w-4 h-4" />
-                    <span>{tr('Operating Shifts')}</span>
+                    <span>{tr('We Are Here to Serve You')}</span>
                   </div>
                   <p className="text-[#0f2a4a] font-medium text-xs">
                     {company.contact.hours}
@@ -181,7 +181,7 @@ export default function Contact() {
                   className="w-full py-4 rounded-full bg-[#25D366] text-white font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-md hover:bg-[#20ba5a] transition-all"
                 >
                   <MessageSquare className="w-4 h-4" />
-                  <span>{tr('Start WhatsApp Chat with Plant Manager')}</span>
+                  <span>WhatsApp Us</span>
                 </button>
               </div>
             </div>
@@ -292,7 +292,7 @@ export default function Contact() {
                             type="tel"
                             value={formData.phone}
                             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                            placeholder="96500 44234"
+                            placeholder="92209 05006"
                             className={`w-full pl-12 pr-4 py-2.5 rounded-xl bg-white border text-xs text-[#0f2a4a] focus:outline-none ${
                               errors.phone ? 'border-red-400 focus:border-red-500' : 'border-[#dbe4ee] focus:border-[#1f66a8]'
                             }`}
@@ -377,16 +377,7 @@ export default function Contact() {
                       {errors.message && <p className="text-[11px] text-red-500 mt-1 flex items-center gap-1"><AlertCircle className="w-3 h-3" />{errors.message}</p>}
                     </div>
 
-                    <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-[#dbe4ee]">
-                      <button
-                        type="button"
-                        onClick={handleWhatsApp}
-                        className="w-full sm:w-auto text-xs font-semibold text-[#128C7E] hover:underline flex items-center gap-1.5"
-                      >
-                        <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                        <span>Inquire via WhatsApp instead</span>
-                      </button>
-
+                    <div className="pt-2 flex flex-col sm:flex-row items-center justify-end gap-4 border-t border-[#dbe4ee]">
                       <button
                         type="submit"
                         disabled={isSubmitting}

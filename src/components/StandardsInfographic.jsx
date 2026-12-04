@@ -76,7 +76,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
     {
       step: '01',
       title: valueProps[0]?.title || 'Customizable for Any Brand',
-      desc: valueProps[0]?.description || 'Custom die-cuts, exact Pantone color matching, 3D embossing, and premium paper textures designed to match your brand requirements.',
+      desc: '',
       themeColor: '#f59e0b',
       themeGradient: 'from-amber-500 to-amber-600',
       bgGradient: 'bg-gradient-to-br from-white via-white to-amber-500/[0.04]',
@@ -85,7 +85,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
       iconBg: 'bg-amber-50 border border-amber-200/70',
       hoverBorder: 'hover:border-amber-400',
       hoverShadow: 'hover:shadow-[0_28px_60px_-10px_rgba(245,158,11,0.35),0_0_30px_rgba(245,158,11,0.2)]',
-      chips: ['Custom Die-Cuts', 'Exact Color Matching', 'Gold & Silver Foiling'],
+      chips: ['Custom Die-Cuts', 'UV and Lamination', 'Gold & Silver Foiling'],
       icon: <Palette className="w-4 h-4 sm:w-5 sm:h-5 text-amber-600" />,
       cornerClass: 'md:rounded-br-[3.5rem] lg:rounded-br-[4.5rem]',
       headerPadding: '',
@@ -97,7 +97,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
     {
       step: '02',
       title: valueProps[1]?.title || 'Value for Money',
-      desc: valueProps[1]?.description || 'Clear estimates, efficient production, and durable finishes that deliver dependable quality at a practical cost.',
+      desc: '',
       themeColor: '#f97316',
       themeGradient: 'from-orange-500 to-orange-600',
       bgGradient: 'bg-gradient-to-br from-white via-white to-orange-500/[0.04]',
@@ -106,7 +106,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
       iconBg: 'bg-orange-50 border border-orange-200/70',
       hoverBorder: 'hover:border-orange-400',
       hoverShadow: 'hover:shadow-[0_28px_60px_-10px_rgba(249,115,22,0.35),0_0_30px_rgba(249,115,22,0.2)]',
-      chips: ['Transparent Rate Cards', 'Bulk Run Efficiency', 'Zero Hidden Fees'],
+      chips: ['Transparent Rate Cards', 'Perfect Printing'],
       icon: <ShieldCheck className="w-4 h-4 sm:w-5 sm:h-5 text-orange-600" />,
       cornerClass: 'md:rounded-bl-[3.5rem] lg:rounded-bl-[4.5rem]',
       headerPadding: '',
@@ -118,7 +118,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
     {
       step: '03',
       title: valueProps[2]?.title || 'Unmatched Print Quality',
-      desc: valueProps[2]?.description || 'State-of-the-art Japanese UV flatbed, Heidelberg offset, and high-DPI digital presses ensure sharp, consistent results.',
+      desc: '',
       themeColor: '#d946ef',
       themeGradient: 'from-fuchsia-500 to-fuchsia-600',
       bgGradient: 'bg-gradient-to-br from-white via-white to-fuchsia-500/[0.04]',
@@ -127,7 +127,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
       iconBg: 'bg-fuchsia-50 border border-fuchsia-200/70',
       hoverBorder: 'hover:border-fuchsia-400',
       hoverShadow: 'hover:shadow-[0_28px_60px_-10px_rgba(217,70,239,0.35),0_0_30px_rgba(217,70,239,0.2)]',
-      chips: ['Heidelberg Multi-Color', '2400 DPI UV Flatbed', 'Material Quality Check'],
+      chips: ['Material Quality Check', 'Perfect Printing'],
       icon: <Award className="w-4 h-4 sm:w-5 sm:h-5 text-fuchsia-600" />,
       cornerClass: 'md:rounded-tl-[3.5rem] lg:rounded-tl-[4.5rem]',
       headerPadding: 'md:pl-18',
@@ -139,7 +139,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
     {
       step: '04',
       title: valueProps[3]?.title || 'On-Time, Every Time',
-      desc: valueProps[3]?.description || 'Rigorous quality check at every finishing station, insured industrial packing, and door-to-desk logistics throughout India.',
+      desc: '',
       themeColor: '#06b6d4',
       themeGradient: 'from-cyan-500 to-cyan-600',
       bgGradient: 'bg-gradient-to-br from-white via-white to-cyan-500/[0.04]',
@@ -148,7 +148,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
       iconBg: 'bg-cyan-50 border border-cyan-200/70',
       hoverBorder: 'hover:border-cyan-400',
       hoverShadow: 'hover:shadow-[0_28px_60px_-10px_rgba(6,182,212,0.35),0_0_30px_rgba(6,182,212,0.2)]',
-      chips: ['Guaranteed SLA Dispatch', 'Pan-India Freight', 'Insured Packing'],
+      chips: ['Worldwide Delivery', 'Safe Packing'],
       icon: <Clock className="w-4 h-4 sm:w-5 sm:h-5 text-cyan-600" />,
       cornerClass: 'md:rounded-tr-[3.5rem] lg:rounded-tr-[4.5rem]',
       headerPadding: '',
@@ -178,7 +178,9 @@ export default function StandardsInfographic({ valueProps = [] }) {
             <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#15b498]">Production Standards</span>
             <span className="mt-1 font-serif text-3xl font-bold drop-shadow-sm animate-[pulse_2.4s_ease-in-out_infinite]" style={{ color: standardsData[selectedMobileStandard].themeColor }}>{standardsData[selectedMobileStandard].step}</span>
             <h3 className="mt-1 text-[13px] font-bold leading-tight text-[#0f2a4a]">{tr(standardsData[selectedMobileStandard].title)}</h3>
-            <p className="mt-2 line-clamp-4 text-[10px] leading-snug text-[#64748b]">{tr(standardsData[selectedMobileStandard].desc)}</p>
+            {standardsData[selectedMobileStandard].desc && (
+              <p className="mt-2 line-clamp-4 text-[10px] leading-snug text-[#64748b]">{tr(standardsData[selectedMobileStandard].desc)}</p>
+            )}
           </div>
           {standardsData.map((item, idx) => {
             const positions = [
@@ -274,9 +276,11 @@ export default function StandardsInfographic({ valueProps = [] }) {
               </h3>
 
               {/* Description */}
-              <p className="text-[11px] text-[#56667a] leading-snug mb-2">
-                {item.desc}
-              </p>
+              {item.desc && (
+                <p className="text-[11px] text-[#56667a] leading-snug mb-2">
+                  {item.desc}
+                </p>
+              )}
 
               {/* Feature Chips */}
               <div className="flex items-center gap-1.5 flex-wrap">
@@ -439,7 +443,9 @@ export default function StandardsInfographic({ valueProps = [] }) {
                 <X className="h-5 w-5" />
               </button>
             </div>
-            <p className="mt-4 text-sm leading-relaxed text-[#56667a]">{tr(selectedStandard.desc)}</p>
+            {selectedStandard.desc && (
+              <p className="mt-4 text-sm leading-relaxed text-[#56667a]">{tr(selectedStandard.desc)}</p>
+            )}
             <div className="mt-5 flex flex-wrap gap-2">
               {selectedStandard.chips.map((chip) => (
                 <span key={chip} className="rounded-full border border-[#dbe4ee] bg-[#f7f9fc] px-3 py-1 text-xs text-[#0f2a4a]">{tr(chip)}</span>

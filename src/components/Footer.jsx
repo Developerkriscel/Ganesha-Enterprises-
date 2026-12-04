@@ -39,7 +39,7 @@ export default function Footer({ onOpenQuote }) {
         <div className="pb-6 mb-6 border-b border-white/10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4">
           <div className="space-y-2">
             <h2 className="font-serif text-lg sm:text-2xl lg:text-3xl xl:text-4xl font-bold text-white tracking-tight whitespace-normal md:whitespace-nowrap">
-              Let’s Engineer Your Next <span className="bg-gradient-to-r from-[#15b498] via-[#5eead4] to-[#15b498] bg-clip-text text-transparent">High-Impact Print Run.</span>
+              You Can Think, <span className="bg-gradient-to-r from-[#15b498] via-[#5eead4] to-[#15b498] bg-clip-text text-transparent">We Can Ink.</span>
             </h2>
             <div className="flex items-center gap-2 pt-0.5">
               <span className="h-[2px] w-12 bg-[#15b498] rounded-full"></span>
@@ -139,14 +139,30 @@ export default function Footer({ onOpenQuote }) {
                 </li>
               ))}
               <li>
-                <Link to="/portfolio" className="hover:text-[#15b498] transition-colors inline-block hover:translate-x-1 duration-200">
-                  Client Case Studies
+                <Link
+                  to="/products?category=clothing-caps-bags"
+                  className="hover:text-[#15b498] transition-colors inline-block hover:translate-x-1 duration-200"
+                >
+                  Customized Badges
                 </Link>
               </li>
               <li>
-                <Link to="/blogs" className="hover:text-[#15b498] transition-colors inline-block hover:translate-x-1 duration-200">
-                  Printing Insights & Journal
+                <Link
+                  to="/products?category=home-and-gifts"
+                  className="hover:text-[#15b498] transition-colors inline-block hover:translate-x-1 duration-200"
+                >
+                  Mugs, Notepads, Pens &amp; Slippers
                 </Link>
+              </li>
+              <li>
+                <a
+                  href="https://bni-faridabad.in/en-IN/index"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-[#15b498] transition-colors inline-block hover:translate-x-1 duration-200"
+                >
+                  BNI Stationery — Faridabad
+                </a>
               </li>
             </ul>
           </div>

@@ -55,12 +55,7 @@ export default function ServiceCard({ service, onQuoteRequest }) {
       </div>
 
       {/* Content - Compact Sizing */}
-      <div className="p-4 sm:p-4.5 flex flex-col flex-grow justify-between space-y-2 bg-gradient-to-b from-white to-[#fafcff]">
-        <div>
-          <p className="text-[11px] text-[#56667a] leading-snug line-clamp-1">
-            {tr(service.description)}
-          </p>
-        </div>
+      <div className="p-4 sm:p-4.5 flex flex-col flex-grow justify-end bg-gradient-to-b from-white to-[#fafcff]">
 
         {/* Footer Actions */}
         <div className="pt-2.5 border-t border-[#edf3f9] flex items-center justify-between">
@@ -100,7 +95,6 @@ export default function ServiceCard({ service, onQuoteRequest }) {
               <div>
                 <span className="text-[10px] uppercase tracking-widest font-semibold text-[#1f66a8]">{tr(service.category)}</span>
                 <h3 className="mt-1 font-serif text-2xl font-bold text-[#0f2a4a]">{tr(service.title)}</h3>
-                <p className="mt-1 text-xs text-[#56667a]">Turnaround: {service.turnaround}</p>
               </div>
               <button type="button" onClick={() => setDetailsOpen(false)} aria-label="Close details" className="p-2 rounded-full text-[#56667a] hover:bg-[#edf3f9] cursor-pointer">
                 <X className="w-5 h-5" />
@@ -109,24 +103,13 @@ export default function ServiceCard({ service, onQuoteRequest }) {
 
             <p className="mt-6 text-sm leading-relaxed text-[#56667a]">{tr(service.description)}</p>
 
-            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="mt-6">
               <div>
                 <h4 className="text-xs font-semibold uppercase tracking-wider text-[#0f2a4a]">{tr('Core Deliverables')}</h4>
                 <ul className="mt-3 space-y-2">
                   {service.deliverables.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-sm text-[#56667a]">
                       <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-[#1f66a8]" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div>
-                <h4 className="text-xs font-semibold uppercase tracking-wider text-[#0f2a4a]">{tr('Capabilities')}</h4>
-                <ul className="mt-3 space-y-2">
-                  {service.capabilities?.map((item) => (
-                    <li key={item} className="flex items-start gap-2 text-sm text-[#56667a]">
-                      <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-[#15b498]" />
                       <span>{item}</span>
                     </li>
                   ))}

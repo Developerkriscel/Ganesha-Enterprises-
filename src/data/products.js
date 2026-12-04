@@ -77,8 +77,8 @@ export const products = [
     badge: "Corporate Choice",
     shortDesc: "Double-walled 304 food-grade stainless steel thermal flask with 3 matching steel cups in a presentation gift carry box.",
     description: "Engineered for executive gifting and field professionals. Keeps beverages steaming hot for 12 hours or refreshingly chilled for 24 hours. The set includes a 500ml matte-coated vacuum flask accompanied by three detachable insulated drinking cups. Custom laser-etched with your corporate crest for lifelong durability.",
-    image: "https://ganeshaenterprises.in/assets/imgs/feature-5/Vacuum_Flask_with_3%20Steel_Cup.jpg",
-    backupImage: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/vacuum-flask-steel-cups-set.png",
+    backupImage: "/images/vacuum-flask-steel-cups-set.png",
     moq: "50 Units",
     turnaround: "3 – 5 Days",
     specs: {
@@ -100,8 +100,8 @@ export const products = [
     badge: "Signature",
     shortDesc: "Heavyweight 450 GSM imported cotton pulp business cards with optional raised metallic foil and velvet touch.",
     description: "A business card is your handshake when you are no longer in the room. Printed on pure natural-white or deep charcoal French cotton boards, our visiting cards feature crisp micro-typography, raised polymer spot gloss, and radiant metallic edge-gilding.",
-    image: "https://ganeshaenterprises.in/assets/imgs/prodact/IN_Standard-Visiting-Cards_Overview.jpeg",
-    backupImage: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/luxury-cotton-visiting-cards.png",
+    backupImage: "/images/luxury-cotton-visiting-cards.png",
     moq: "100 Cards",
     turnaround: "24 – 48 Hours",
     specs: {
@@ -123,8 +123,8 @@ export const products = [
     badge: "Editorial",
     shortDesc: "Italian thermal PU hardbound notebook with 80 GSM natural shade acid-free paper, bookmark ribbon, and custom debossed cover.",
     description: "Crafted for directors, strategists, and thinkers. Each diary is bound in imported thermal PU leatherette that debosses with high-contrast darkening under heat. Complete with 192 rule-lined archival pages, expandable rear gusset pocket, elastic closure band, and custom tipped-in full-color corporate insert pages.",
-    image: "https://ganeshaenterprises.in/assets/imgs/prodact/IN_Mypaperclip-Medium-Cost-Diary_Overview.jpeg",
-    backupImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/executive-hardbound-diary.png",
+    backupImage: "/images/executive-hardbound-diary.png",
     moq: "50 Units",
     turnaround: "3 – 5 Days",
     specs: {
@@ -215,8 +215,8 @@ export const products = [
     badge: "Recognition",
     shortDesc: "Faceted K9 optical crystal and laser-polished acrylic trophies with sub-surface 3D engraving and metallic brass plaques.",
     description: "Honor extraordinary milestones with trophies that carry genuine physical weight and prestige. Crafted from high-purity K9 optical crystal or crystal-clear cast acrylic, laser-cut into geometric silhouettes and polished by hand to a brilliant shine.",
-    image: "https://ganeshaenterprises.in/assets/imgs/prodact/Awards_Photo-gifts_Category-image_1x1.jpeg",
-    backupImage: "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1000&auto=format&fit=crop",
+    image: "/images/prestige-crystal-acrylic-awards.png",
+    backupImage: "/images/prestige-crystal-acrylic-awards.png",
     moq: "5 Units",
     turnaround: "4 – 6 Business Days",
     specs: {

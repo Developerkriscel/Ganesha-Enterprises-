@@ -58,7 +58,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     } else {
       const cleanPhone = formData.phone.replace(/[^0-9]/g, '');
       if (cleanPhone.length < 10 || !/^[6-9]\d{9}$/.test(cleanPhone.slice(-10))) {
-        newErrors.phone = 'Please enter a valid 10-digit Indian mobile number (e.g., 9650044234).';
+        newErrors.phone = 'Please enter a valid 10-digit Indian mobile number (e.g., 9220905006).';
       }
     }
     if (!formData.message.trim()) {
@@ -107,7 +107,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     const text = encodeURIComponent(
       `Hello Ganesha Enterprises,\nI am requesting a quote for:\n• Name: ${formData.fullName || 'Client'}\n• Category: ${formData.category}\n• Service: ${formData.service}\n• Quantity: ${formData.quantity}\n• Details: ${formData.message || 'Custom printing query'}`
     );
-    window.open(`https://wa.me/919650044234?text=${text}`, '_blank');
+    window.open(`https://wa.me/919220905006?text=${text}`, '_blank');
   };
 
   return (
@@ -172,7 +172,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold text-sm hover:bg-[#20ba5a] transition-all shadow-md"
               >
                 <MessageSquare className="w-4 h-4" />
-                Fast-Track on WhatsApp (+91 96500 44234)
+                Fast-Track on WhatsApp (+91 92209 05006)
               </button>
               <button
                 type="button"
@@ -230,7 +230,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                     type="tel"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="96500 44234"
+                placeholder="92209 05006"
                     className={`w-full pl-12 pr-4 py-2.5 rounded-xl bg-white border text-sm text-[#0f2a4a] focus:outline-none transition-colors ${
                       errors.phone ? 'border-red-400 focus:border-red-500' : 'border-[#dbe4ee] focus:border-[#1f66a8]'
                     }`}
@@ -328,7 +328,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 className="flex-1 min-w-0 inline-flex items-center justify-center gap-1 px-2 py-2 rounded-xl border border-[#25D366]/40 text-[#128C7E] bg-white hover:bg-[#25D366]/10 text-[10px] sm:text-xs font-semibold transition-all"
               >
                 <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                <span>WhatsApp Inquiry</span><span className="hidden sm:inline"> (+91 96500 44234)</span>
+                <span>WhatsApp Inquiry</span><span className="hidden sm:inline"> (+91 92209 05006)</span>
               </button>
 
               <button

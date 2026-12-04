@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, MessageSquare, X, Clock, Sparkles } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, MessageSquare, X, Sparkles } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function ProductCard({ product, onQuoteRequest, priority = false }) {
@@ -32,15 +32,15 @@ export default function ProductCard({ product, onQuoteRequest, priority = false 
       {/* Top subtle ambient glowing line on hover */}
       <div className="absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-transparent via-[#15b498]/0 to-transparent group-hover:via-[#15b498] transition-all duration-500 z-30"></div>
 
-      {/* Image Area - Clean & Unobstructed */}
+      {/* Product Image */}
       <Link to={`/products/${product.slug}`} className="relative aspect-[4/3] bg-gradient-to-br from-[#edf3f9] to-[#e2eaf2] overflow-hidden block cursor-pointer">
         <img
           src={imgSrc}
           alt={product.name}
-          loading={priority ? "eager" : "lazy"}
+          loading={priority ? 'eager' : 'lazy'}
           draggable={false}
           onError={() => setImgSrc(product.backupImage)}
-          className="w-full h-full object-cover object-center group-hover:scale-115 transition-transform duration-500 ease-out select-none pointer-events-none"
+          className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out select-none pointer-events-none"
         />
       </Link>
 
@@ -52,10 +52,6 @@ export default function ProductCard({ product, onQuoteRequest, priority = false 
               <span className="w-1.5 h-1.5 rounded-full bg-[#15b498]"></span>
               {tr(product.categoryName)}
             </span>
-            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#edf3f9] text-[#1f66a8] text-[9.5px] font-semibold border border-[#dbe4ee]/60">
-              <Clock className="w-2.5 h-2.5 text-[#1f66a8]" />
-              {product.turnaround}
-            </span>
           </div>
 
           <Link to={`/products/${product.slug}`} className="block">
@@ -65,21 +61,8 @@ export default function ProductCard({ product, onQuoteRequest, priority = false 
           </Link>
         </div>
 
-        {/* Finishes Pills & Bottom Actions */}
+        {/* Bottom Actions */}
         <div className="pt-2.5 mt-2.5 border-t border-[#edf3f9] space-y-2.5">
-          {product.finishes && (
-            <div className="flex flex-wrap gap-1">
-              {product.finishes.slice(0, 3).map((f, i) => (
-                <span
-                  key={i}
-                  className="px-2 py-0.5 rounded-md bg-[#f7f9fc] hover:bg-[#edf3f9] border border-[#dbe4ee]/70 hover:border-[#15b498]/40 text-[9.5px] text-[#17375e] font-medium transition-colors"
-                >
-                  {f}
-                </span>
-              ))}
-            </div>
-          )}
-
           <div className="flex items-center justify-between pt-1 relative z-30">
             <button
               type="button"
@@ -109,13 +92,13 @@ export default function ProductCard({ product, onQuoteRequest, priority = false 
 
       {detailsOpen && typeof document !== 'undefined' && createPortal(
         <div
-          className="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/70 backdrop-blur-md"
+          className="product-detail-overlay fixed inset-0 z-[9999] flex items-center justify-center p-2 sm:p-4 bg-black/70 backdrop-blur-md"
           role="dialog"
           aria-modal="true"
           aria-label={`${product.name} details`}
           onClick={() => setDetailsOpen(false)}
         >
-          <div className="w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-white shadow-2xl border border-[#dbe4ee] p-6 sm:p-8 relative" onClick={(event) => event.stopPropagation()}>
+          <div className="product-detail-modal w-[calc(100vw-1.5rem)] max-w-2xl max-h-[calc(100dvh-1rem)] sm:w-full sm:max-h-[90vh] overflow-y-auto rounded-3xl bg-white shadow-2xl border border-[#dbe4ee] p-4 sm:p-8 relative" onClick={(event) => event.stopPropagation()}>
             <div className="flex items-start justify-between gap-4 border-b border-[#edf3f9] pb-5">
               <div>
                 <span className="text-[10px] uppercase tracking-widest font-semibold text-[#1f66a8]">{tr(product.categoryName)}</span>

@@ -26,7 +26,7 @@ export default function About({ onOpenQuote }) {
         badge="About Ganesha Enterprises"
         title="Quality Commercial Printing &"
         highlight="Corporate Branding."
-        subtitle="Delivering reliable, high-precision digital printing and customized corporate merchandise since 2011 from Naraina Industrial Area, New Delhi."
+        subtitle="Delivering reliable, high-precision digital printing and customized corporate merchandise since 2014 from Naraina Industrial Area, New Delhi."
         breadcrumbs={[{ name: 'About Us' }]}
       />
 

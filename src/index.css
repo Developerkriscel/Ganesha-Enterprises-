@@ -243,19 +243,24 @@ body {
     padding-bottom: 1.25rem !important;
   }
 
+  .home-about-section .group.relative {
+    min-height: 13.5rem !important;
+    height: 13.5rem;
+  }
+
   .home-about-story {
     gap: 0.65rem !important;
   }
 
   .home-about-story h2 {
-    font-size: 1.35rem;
+    font-size: 1.15rem;
   }
 
   .home-about-story > div:first-child p {
-    font-size: 0.68rem;
-    line-height: 1.4;
+    font-size: 0.6rem;
+    line-height: 1.35;
     display: -webkit-box;
-    -webkit-line-clamp: 5;
+    -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     overflow: hidden;
   }
@@ -265,17 +270,17 @@ body {
   }
 
   .home-about-story .group\/item {
-    padding: 0.4rem;
-    gap: 0.5rem;
+    padding: 0.3rem;
+    gap: 0.4rem;
   }
 
   .home-about-story .group\/item > div:first-child {
-    width: 1.65rem;
-    height: 1.65rem;
+    width: 1.45rem;
+    height: 1.45rem;
   }
 
   .home-about-story .about-feature-desc {
-    font-size: 0.55rem;
+    display: none;
   }
 
   .home-about-story .grid-cols-3 {
@@ -293,8 +298,8 @@ body {
   }
 
   .home-contact-section {
-    padding-top: 2.25rem !important;
-    padding-bottom: 2.25rem !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
   }
 
   .home-contact-copy {
@@ -302,12 +307,16 @@ body {
   }
 
   .home-contact-copy h2 {
-    font-size: 1.45rem;
+    font-size: 1.2rem;
   }
 
   .home-contact-copy > p {
-    font-size: 0.7rem;
-    line-height: 1.45;
+    font-size: 0.62rem;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
   .home-contact-copy .space-y-4 {
@@ -317,8 +326,14 @@ body {
 
   .home-contact-copy .space-y-4 > div,
   .home-contact-copy .grid > div {
-    padding: 0.65rem;
+    padding: 0.5rem;
     border-radius: 0.9rem;
+  }
+
+  .home-contact-copy .space-y-4 > div > p,
+  .home-contact-copy .grid > div > a {
+    font-size: 0.58rem;
+    line-height: 1.2;
   }
 
   .home-contact-copy .text-\[10px\] {
@@ -326,8 +341,8 @@ body {
   }
 
   .home-contact-copy .pt-2 a {
-    padding: 0.6rem 1rem;
-    font-size: 0.58rem;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.52rem;
   }
 
   .home-quick-quote-card {
@@ -541,6 +556,106 @@ body {
     padding-top: 0.55rem;
     padding-bottom: 0.55rem;
     font-size: 0.6rem;
+  }
+
+  .category-heading-wrap {
+    padding-left: 0.5rem;
+  }
+
+  .product-detail-modal {
+    zoom: 0.9;
+    padding: 0.85rem !important;
+    border-radius: 1.25rem !important;
+  }
+
+  .product-detail-modal h3 {
+    font-size: 1.35rem;
+    line-height: 1.15;
+  }
+
+  .product-detail-modal > p {
+    margin-top: 0.85rem;
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+
+  .product-detail-modal .grid {
+    margin-top: 0.85rem;
+    gap: 0.45rem;
+  }
+
+  .product-detail-modal .grid > div {
+    padding: 0.65rem;
+  }
+
+  .product-detail-modal > div:last-child {
+    margin-top: 0.9rem;
+    padding-top: 0.7rem;
+    gap: 0.45rem;
+  }
+
+  .product-detail-modal > div:last-child button,
+  .product-detail-modal > div:last-child a {
+    flex: 1 1 0;
+    justify-content: center;
+    padding: 0.6rem 0.65rem;
+    font-size: 0.58rem;
+    white-space: nowrap;
+  }
+
+  .blog-section {
+    padding-top: 2.25rem !important;
+    padding-bottom: 2.25rem !important;
+  }
+
+  .blog-heading {
+    gap: 0.8rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .blog-heading h2 {
+    font-size: 1.05rem !important;
+  }
+
+  .blog-heading a {
+    font-size: 0.6rem;
+  }
+
+  .blog-grid {
+    gap: 1rem !important;
+  }
+
+  .blog-card {
+    border-radius: 1.25rem !important;
+  }
+
+  .blog-card-image {
+    aspect-ratio: 16 / 8;
+  }
+
+  .blog-card-image > div {
+    top: 0.65rem;
+    left: 0.65rem;
+    padding: 0.25rem 0.55rem;
+    font-size: 0.5rem;
+  }
+
+  .blog-card-body {
+    padding: 0.85rem !important;
+    gap: 0.65rem !important;
+  }
+
+  .blog-card-body h3 {
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+
+  .blog-card-body p {
+    display: none;
+  }
+
+  .blog-card-body > div:last-child {
+    padding-top: 0.65rem;
   }
 }
 

@@ -4,14 +4,14 @@ export const company = {
   tagline: "We Don't Just Print. We Create Impressions.",
   subTagline: "Premium printing, custom merchandise and branding solutions that bring corporate identities and creative visions to life.",
   description: "At Ganesha Enterprises, we provide complete digital printing, custom corporate gifts & merchandise, premium packaging, and large-format signage. Based in Naraina Industrial Area, New Delhi, we combine high-precision color accuracy, advanced UV & offset printing machines, and premium finishing for corporate companies and growing brands across India.",
-  establishedYear: 2011,
+  establishedYear: 2014,
   
   contact: {
-    phone: "+91-9650044234",
-    phoneDisplay: "+91 96500 44234",
+    phone: "+91-9220905006",
+    phoneDisplay: "+91 92209 05006",
     email: "vineet@ganeshaenterprises.in",
-    whatsapp: "+919650044234",
-    whatsappLink: "https://wa.me/919650044234?text=Hello%20Ganesha%20Enterprises%2C%20I%20would%20like%20to%20inquire%20about%20your%20premium%20printing%20and%20branding%20services.",
+    whatsapp: "+919220905006",
+    whatsappLink: "https://wa.me/919220905006?text=Hello%20Ganesha%20Enterprises%2C%20I%20would%20like%20to%20inquire%20about%20your%20premium%20printing%20and%20branding%20services.",
     address: {
       line1: "Ground Floor, B191, Industrial Area Phase I",
       line2: "Block C, Naraina Industrial Area Phase 1",

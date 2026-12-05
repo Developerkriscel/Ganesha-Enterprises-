@@ -207,7 +207,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       backupImage: "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1200&auto=format&fit=crop",
     },
     {
-      title: "Eco-Friendly Canvas Bags",
+      title: "Canvas Bags",
       tag: "Eco-Friendly Merchandise",
       image: "https://ganeshaenterprises.in/assets/imgs/prodact/Canvas_Deluxe_Cotton_Tote_Bags_14_x_13.jpeg",
       backupImage: "https://images.unsplash.com/photo-1597484662317-9bd7bdda7780?q=80&w=1200&auto=format&fit=crop",
@@ -268,7 +268,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
           ========================================================= */}
       <section className="relative min-h-[82vh] lg:min-h-[90vh] flex items-center justify-center pt-24 pb-10 overflow-hidden">
         {/* Fullscreen Background Video */}
-        <div className="absolute inset-x-0 top-[44px] bottom-0 lg:top-[48px] z-0">
+        <div className="absolute inset-x-0 top-0 bottom-0 z-0">
           <video
             autoPlay
             loop
@@ -624,7 +624,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 })}
               </div>
               <div className="grid grid-cols-3 gap-3 py-2 border-y border-[#edf3f9]"><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">14+ <span className="text-[#15b498] text-xs">Yrs</span></div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Heritage</div></div><div className="text-center sm:text-left border-x border-[#edf3f9] px-2 sm:px-0"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">1,000+</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Enterprises</div></div><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">99.8%</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">On-Time SLA</div></div></div>
-              <div className="pt-0.5 flex items-center gap-3"><Link to="/about" className="px-5 py-2 rounded-full bg-gradient-to-r from-[#0f2a4a] to-[#1f66a8] hover:from-[#15b498] hover:to-[#0f2a4a] text-white text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm inline-flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"><span>{tr('View Details')}</span><ArrowRight className="w-3.5 h-3.5" /></Link><Link to="/contact" className="px-4 py-2 rounded-full border border-[#dbe4ee] hover:border-[#15b498] text-[11px] font-semibold text-[#0f2a4a] hover:text-[#1f66a8] hover:bg-[#edf3f9]/50 transition-all cursor-pointer">{tr('Schedule Plant Tour')}</Link></div>
+              <div className="pt-0.5 flex items-center gap-3"><Link to="/about" className="px-5 py-2 rounded-full bg-gradient-to-r from-[#0f2a4a] to-[#1f66a8] hover:from-[#15b498] hover:to-[#0f2a4a] text-white text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm inline-flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"><span>{tr('View Details')}</span><ArrowRight className="w-3.5 h-3.5" /></Link></div>
             </motion.div>
           </div>
         </div>
@@ -803,12 +803,6 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                   <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
 
-                <Link
-                  to="/contact"
-                  className="px-4 py-2 rounded-full border border-[#dbe4ee] hover:border-[#15b498] text-[11px] font-semibold text-[#0f2a4a] hover:text-[#1f66a8] hover:bg-[#edf3f9]/50 transition-all cursor-pointer"
-                >
-                  {tr('Schedule Plant Tour')}
-                </Link>
               </div>
             </motion.div>
 

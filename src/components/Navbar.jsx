@@ -114,7 +114,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
     <>
       <header
         ref={headerRef}
-        className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
+        className={`fixed top-10 left-0 right-0 z-40 transition-all duration-300 ${
           isTransparent
             ? 'bg-[#f7f9fc]/95 backdrop-blur-md text-[#0f2a4a] py-3 border-b border-[#dbe4ee]'
             : 'bg-[#f7f9fc]/95 backdrop-blur-md text-[#0f2a4a] py-2.5 shadow-sm border-b border-[#dbe4ee]'

@@ -69,6 +69,30 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
+.product-ticker-track {
+  animation: product-ticker-scroll 38s linear infinite;
+}
+
+.product-ticker:hover .product-ticker-track,
+.product-ticker:focus-within .product-ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes product-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-ticker-track {
+    animation: none;
+  }
+}
+
 /* Luxury Heading Accent & Pill Utilities */
 .heading-gradient-dark {
   background: linear-gradient(135deg, #081a30 0%, #0f2a4a 45%, #1f66a8 100%);

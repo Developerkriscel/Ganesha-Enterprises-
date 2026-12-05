@@ -9,7 +9,7 @@ export const company = {
   contact: {
     phone: "+91-9220905006",
     phoneDisplay: "+91 92209 05006",
-    email: "vineet@ganeshaenterprises.in",
+    email: "info@ganeshaprinting.com",
     whatsapp: "+919220905006",
     whatsappLink: "https://wa.me/919220905006?text=Hello%20Ganesha%20Enterprises%2C%20I%20would%20like%20to%20inquire%20about%20your%20premium%20printing%20and%20branding%20services.",
     address: {

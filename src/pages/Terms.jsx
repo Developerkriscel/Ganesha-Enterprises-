@@ -45,7 +45,7 @@ export default function Terms() {
 
           <div className="pt-6 border-t border-[#dbe4ee] text-xs text-[#56667a]">
             <p>Ganesha Enterprises • Naraina Industrial Area Phase 1, New Delhi</p>
-            <p>Hotline: +91 92209 05006 • vineet@ganeshaenterprises.in</p>
+            <p>Hotline: +91 92209 05006 • info@ganeshaprinting.com</p>
           </div>
         </div>
       </section>

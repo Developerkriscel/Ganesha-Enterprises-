@@ -5,6 +5,7 @@ import Footer from './components/Footer';
 import QuoteModal from './components/QuoteModal';
 import SearchModal from './components/SearchModal';
 import LightboxModal from './components/LightboxModal';
+import ProductTicker from './components/ProductTicker';
 
 // Pages
 import Home from './pages/Home';
@@ -68,6 +69,9 @@ export default function App() {
     <LanguageProvider>
       <div className="min-h-screen flex flex-col bg-[#f7f9fc] text-[#0f2a4a] selection:bg-[#0f2a4a] selection:text-[#f7f9fc]">
       <ScrollRestoration />
+
+      {/* Product ticker stays above the fixed navigation */}
+      <ProductTicker />
 
       {/* Global Navigation */}
       <Navbar

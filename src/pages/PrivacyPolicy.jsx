@@ -44,7 +44,7 @@ export default function PrivacyPolicy() {
           </div>
 
           <div className="pt-6 border-t border-[#dbe4ee] text-xs text-[#56667a]">
-            <p>Ganesha Enterprises • Compliance Officer: Vineet Sharma • Email: vineet@ganeshaenterprises.in</p>
+            <p>Ganesha Enterprises • Compliance Officer: Vineet Sharma • Email: info@ganeshaprinting.com</p>
             <p>Ground Floor, B191, Industrial Area Phase I, Block C, Naraina Industrial Area Phase 1, New Delhi - 110028</p>
           </div>
         </div>

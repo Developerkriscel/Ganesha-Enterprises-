@@ -263,8 +263,8 @@ export const services = [
       "Foil Finishing in Gold, Rose Gold, Silver & Copper",
       "Sculpted Embossing and Debossing",
       "High-Build Raised Polymer Spot UV Varnishing",
-      "Intricate Laser-Die Cutting for Lace & Geometric Patterns",
-      "Soft-Touch Velvet & Thermal Anti-Scratch Lamination"
+      "Laser-Die Cutting",
+      "Soft-Touch Velvet & Thermal Lamination"
     ],
     features: [
       "German-made brass embossing dies for micro-fine hairline details",

@@ -78,7 +78,7 @@ export default function Services({ onOpenQuote }) {
       </section>
 
       {/* Production Workflow: The 5-Step Precision Protocol */}
-      <section className="py-24 bg-white border-y border-[#dbe4ee]">
+      <section className="pt-16 pb-8 bg-white border-y border-[#dbe4ee]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
             <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight">
@@ -127,10 +127,10 @@ export default function Services({ onOpenQuote }) {
 
       {/* Corporate Printing Showcase: directly below the workflow boxes */}
       <section className="bg-white border-t border-[#dbe4ee]">
-        <div className="mx-auto w-full">
-          <div className="w-full overflow-hidden border-y border-[#dbe4ee] bg-[#0f2a4a]">
+        <div className="mx-auto w-full max-w-6xl px-4 py-4 sm:px-6">
+          <div className="w-full overflow-hidden rounded-2xl border border-[#dbe4ee] bg-[#0f2a4a] shadow-[0_16px_32px_-24px_rgba(15,42,74,0.65)]">
             <video
-              className="block aspect-[2.6/1] w-full object-cover"
+              className="block h-auto w-full object-contain"
               controls
               playsInline
               preload="metadata"

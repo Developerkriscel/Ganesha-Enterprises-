@@ -601,7 +601,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       <section className="home-about-section py-4 sm:py-6 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
-            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-20px' }} variants={fadeLeft} className="lg:col-span-6 flex flex-col">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-20px' }} variants={fadeLeft} className="w-full max-w-[360px] mx-auto lg:max-w-none lg:mx-0 lg:col-span-6 flex flex-col">
               <div className="group relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-md border border-[#dbe4ee] hover:border-[#1f66a8] hover:shadow-2xl hover:scale-[1.02] hover:-translate-y-1 transition-all duration-500 ease-out bg-[#0f2a4a] h-full min-h-[310px] flex flex-col justify-between cursor-pointer">
                 <div className="absolute inset-0 pointer-events-none z-20 overflow-hidden"><div className="w-[120%] h-full bg-gradient-to-r from-transparent via-white/15 to-transparent -translate-x-[150%] skew-x-12 group-hover:translate-x-[200%] transition-transform duration-1000 ease-out"></div></div>
                 <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop" alt="Ganesha Enterprises Workshop" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
@@ -611,10 +611,10 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
               </div>
             </motion.div>
 
-            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-20px' }} variants={fadeUp} className="home-about-story lg:col-span-6 flex flex-col space-y-3 sm:space-y-3.5">
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-20px' }} variants={fadeUp} className="home-about-story w-full max-w-[360px] mx-auto text-center lg:max-w-none lg:mx-0 lg:text-left lg:col-span-6 flex flex-col space-y-3 sm:space-y-3.5">
               <div className="space-y-1.5">
                 <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0f2a4a] tracking-tight leading-tight">Delivering Premium <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Print & Branding</span> Since 2014.</h2>
-                <div className="flex items-center gap-2 pt-0.5"><span className="h-[2px] w-12 bg-gradient-to-r from-[#15b498] to-[#1f66a8] rounded-full"></span><span className="h-px w-6 bg-[#dbe4ee] rounded-full"></span></div>
+                <div className="flex items-center justify-center lg:justify-start gap-2 pt-0.5"><span className="h-[2px] w-12 bg-gradient-to-r from-[#15b498] to-[#1f66a8] rounded-full"></span><span className="h-px w-6 bg-[#dbe4ee] rounded-full"></span></div>
                 {/* <p className="text-xs sm:text-[12.5px] text-[#56667a] leading-relaxed pt-0.5">At Ganesha Enterprises, we specialize in professional digital printing solutions that combine quality, speed, and creativity — all without stretching your budget. Whether you’re a high-growth startup, an airline pioneer, or a multinational enterprise, we deliver customized print solutions that bring your brand identity to life.</p> */}
               </div>
               <div className="hidden grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -624,7 +624,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 })}
               </div>
               <div className="grid grid-cols-3 gap-3 py-2 border-y border-[#edf3f9]"><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">14+ <span className="text-[#15b498] text-xs">Yrs</span></div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Heritage</div></div><div className="text-center sm:text-left border-x border-[#edf3f9] px-2 sm:px-0"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">1,000+</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Enterprises</div></div><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">99.8%</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">On-Time SLA</div></div></div>
-              <div className="pt-0.5 flex items-center gap-3"><Link to="/about" className="px-5 py-2 rounded-full bg-gradient-to-r from-[#0f2a4a] to-[#1f66a8] hover:from-[#15b498] hover:to-[#0f2a4a] text-white text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm inline-flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"><span>{tr('View Details')}</span><ArrowRight className="w-3.5 h-3.5" /></Link></div>
+              <div className="pt-0.5 flex items-center justify-center lg:justify-start gap-3"><Link to="/about" className="px-5 py-2 rounded-full bg-gradient-to-r from-[#0f2a4a] to-[#1f66a8] hover:from-[#15b498] hover:to-[#0f2a4a] text-white text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm inline-flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"><span>{tr('View Details')}</span><ArrowRight className="w-3.5 h-3.5" /></Link></div>
             </motion.div>
           </div>
         </div>

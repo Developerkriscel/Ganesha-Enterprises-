@@ -128,7 +128,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden xl:flex items-center gap-1 xl:gap-1.5">
+            <nav className="hidden 2xl:flex items-center gap-1 2xl:gap-1.5">
               {navLinks.map((link) => (
                 <div 
                   key={link.name} 
@@ -173,7 +173,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
             </nav>
 
             {/* Desktop Action Buttons */}
-            <div className="hidden xl:flex items-center gap-3">
+            <div className="hidden 2xl:flex items-center gap-3">
               {/* Search Trigger */}
               {/* <button
                 onClick={onOpenSearch}
@@ -191,7 +191,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
               {/* Direct Phone / WhatsApp Quick Pill */}
               <a
                 href="tel:9220905006"
-                className={`hidden xl:inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                className={`hidden 2xl:inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
                   isTransparent
                     ? 'text-[#0f2a4a] bg-white border border-[#dbe4ee] hover:border-[#15b498]'
                     : 'text-[#0f2a4a] bg-white border border-[#dbe4ee] hover:border-[#1f66a8]'
@@ -211,7 +211,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
             </div>
 
             {/* Mobile Actions & Hamburger */}
-            <div className="flex items-center gap-2 xl:hidden">
+            <div className="flex items-center gap-2 2xl:hidden">
               {/* <button
                 onClick={onOpenSearch}
                 aria-label="Search"
@@ -253,7 +253,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="mobile-drawer fixed inset-0 z-30 bg-[#f7f9fc] pt-16 pb-4 px-4 overflow-y-auto xl:hidden animate-fadeIn">
+        <div className="mobile-drawer fixed inset-0 z-30 bg-[#f7f9fc] pt-16 pb-4 px-4 overflow-y-auto 2xl:hidden animate-fadeIn">
           <div className="flex flex-col space-y-2">
             <span className="text-xs uppercase tracking-widest text-[#1f66a8] font-semibold border-b border-[#dbe4ee] pb-2">
               {t('actions', 'navigation')}

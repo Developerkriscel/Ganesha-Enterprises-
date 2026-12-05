@@ -44,6 +44,13 @@ export default function Services({ onOpenQuote }) {
       desc: "Moisture-proof safe packaging and reliable express courier delivery to your doorstep across India."
     }
   ];
+  const stepStyles = [
+    { card: 'from-[#eff7ff] via-white to-white', accent: 'from-[#1f66a8] to-[#52b7d8]', badge: 'bg-[#e5f2ff] text-[#1f66a8] ring-[#c8e1f5]' },
+    { card: 'from-[#effcf9] via-white to-white', accent: 'from-[#15b498] to-[#69c9bd]', badge: 'bg-[#dff8f3] text-[#0b9d8a] ring-[#b9e9df]' },
+    { card: 'from-[#fff8ed] via-white to-white', accent: 'from-[#e6a11b] to-[#f2c75c]', badge: 'bg-[#fff1d2] text-[#bd7910] ring-[#f2dba7]' },
+    { card: 'from-[#fff1f8] via-white to-white', accent: 'from-[#b64bc2] to-[#e276d4]', badge: 'bg-[#fae6f7] text-[#a43ab2] ring-[#efc9e9]' },
+    { card: 'from-[#f0f4ff] via-white to-white', accent: 'from-[#536fc4] to-[#7d98e8]', badge: 'bg-[#e8edff] text-[#405eae] ring-[#cbd7fa]' },
+  ];
 
   return (
     <div>
@@ -87,23 +94,29 @@ export default function Services({ onOpenQuote }) {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-5">
             {steps.map((s, idx) => (
               <div 
                 key={idx}
-                className="group relative overflow-hidden rounded-2xl border border-[#dbe4ee] bg-gradient-to-br from-white via-white to-[#f2f7fb] p-6 shadow-[0_14px_30px_-22px_rgba(15,42,74,0.7)] transition-all duration-300 hover:-translate-y-1.5 hover:border-[#15b498] hover:shadow-[0_20px_38px_-20px_rgba(15,42,74,0.55)] flex flex-col justify-between"
+                className={`group relative flex min-h-[250px] flex-col justify-between overflow-hidden rounded-2xl border border-white/80 bg-gradient-to-br ${stepStyles[idx].card} p-4 shadow-[0_16px_32px_-24px_rgba(15,42,74,0.7)] ring-1 ring-[#dbe4ee] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_22px_40px_-22px_rgba(15,42,74,0.55)]`}
               >
-                <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] opacity-70 transition-opacity group-hover:opacity-100" />
+                <div className={`absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r ${stepStyles[idx].accent} opacity-80 transition-opacity group-hover:opacity-100`} />
+                <div className="absolute -right-12 -top-12 h-32 w-32 rounded-full bg-white/70 blur-2xl transition-transform duration-500 group-hover:scale-150" />
                 <div>
-                  <div className="mb-5 inline-flex h-12 min-w-12 items-center justify-center rounded-xl bg-[#eaf3fb] px-3 font-serif text-2xl font-extrabold text-[#1f66a8] ring-1 ring-[#cfe1f1] transition-all group-hover:bg-[#15b498] group-hover:text-white group-hover:ring-[#15b498]">
+                  <div className={`relative mb-4 inline-flex h-11 min-w-11 items-center justify-center rounded-xl px-2.5 font-serif text-xl font-extrabold ring-1 transition-all duration-300 group-hover:scale-105 group-hover:shadow-lg ${stepStyles[idx].badge}`}>
                     {s.num}
                   </div>
-                  <h3 className="font-serif text-base font-bold text-[#0f2a4a] mb-3 leading-snug transition-colors group-hover:text-[#1f66a8]">
+                  <div className="mb-1 text-[9px] font-bold uppercase tracking-[0.18em] text-[#7b8ca1]">Production stage</div>
+                  <h3 className="font-serif text-base font-bold leading-snug text-[#0f2a4a] transition-colors group-hover:text-[#1f66a8]">
                     {s.title}
                   </h3>
-                  <p className="text-sm text-[#56667a] leading-relaxed">
+                  <p className="mt-2 text-xs leading-5 text-[#56667a]">
                     {s.desc}
                   </p>
+                </div>
+                <div className="relative mt-3 flex items-center gap-1.5 border-t border-[#dbe4ee]/80 pt-3 text-[9px] font-bold uppercase tracking-[0.14em] text-[#1f66a8]">
+                  <CheckCircle2 className="h-3.5 w-3.5 text-[#15b498]" />
+                  Quality checkpoint
                 </div>
               </div>
             ))}

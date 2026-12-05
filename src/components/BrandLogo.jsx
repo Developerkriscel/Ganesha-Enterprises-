@@ -6,7 +6,7 @@ export default function BrandLogo({ className = '', compact = false }) {
       <img
         src="/logo.png"
         alt="Ganesha Printing & Gifting"
-        className={`w-auto object-contain object-left ${compact ? 'h-11 max-w-[15rem]' : 'h-16 max-w-[20rem]'}`}
+        className={`w-auto object-contain object-left ${compact ? 'h-14 max-w-[17rem]' : 'h-20 max-w-[24rem]'}`}
       />
     </span>
   );

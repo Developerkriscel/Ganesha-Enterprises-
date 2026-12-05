@@ -1025,7 +1025,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold text-xs uppercase tracking-wider hover:bg-[#20ba5a] transition-all shadow-md hover:scale-105 active:scale-95"
                 >
                   <MessageSquare className="w-4 h-4" />
-                  <span>Chat Immediately on WhatsApp</span>
+                  <span>WhatsApp Us</span>
                 </a>
               </motion.div>
             </motion.div>
@@ -1040,9 +1040,6 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
             >
               <div className="home-quick-quote-card bg-[#f7f9fc] text-[#0f2a4a] p-4 sm:p-8 lg:p-10 rounded-2xl sm:rounded-3xl shadow-2xl border border-[#dbe4ee]">
                 <div className="home-quick-form-heading space-y-2 mb-6">
-                  <span className="text-xs uppercase tracking-widest font-semibold text-[#1f66a8]">
-                    Fast Turnaround Quote
-                  </span>
                   <h3 className="font-serif text-2xl font-bold text-[#0f2a4a]">
                     Request a Custom Project Estimate
                   </h3>
@@ -1144,16 +1141,8 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
 
                     <div className="pt-2 flex flex-col sm:flex-row gap-3 items-center justify-between">
                       <button
-                        type="button"
-                        onClick={() => onOpenQuote()}
-                        className="text-xs font-semibold text-[#1f66a8] hover:text-[#0f2a4a] transition-colors"
-                      >
-                        Open Detailed Modal Form
-                      </button>
-
-                      <button
                         type="submit"
-                        className="w-full sm:w-auto px-8 py-3 rounded-xl bg-[#0f2a4a] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#15b498] transition-all shadow-md hover:scale-105 active:scale-95"
+                        className="w-full sm:w-auto sm:ml-auto px-8 py-3 rounded-xl bg-[#0f2a4a] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#15b498] transition-all shadow-md hover:scale-105 active:scale-95"
                       >
                         Submit Inquiry
                       </button>

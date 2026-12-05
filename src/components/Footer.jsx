@@ -48,13 +48,6 @@ export default function Footer({ onOpenQuote }) {
           </div>
 
           <div className="flex items-center flex-wrap gap-2.5 sm:gap-3 shrink-0">
-            <button
-              onClick={() => onOpenQuote()}
-              className="px-4.5 py-2 sm:px-5 sm:py-2.5 rounded-full bg-[#15b498] hover:bg-[#129a82] text-[#0f2a4a] font-bold text-[11px] sm:text-xs uppercase tracking-wider transition-all duration-300 shadow-md hover:shadow-lg hover:scale-105 active:scale-95 flex items-center gap-1.5 whitespace-nowrap cursor-pointer"
-            >
-              <span>{tr('Request a Quote')}</span>
-            </button>
-
             <a
               href={company.contact.whatsappLink}
               target="_blank"

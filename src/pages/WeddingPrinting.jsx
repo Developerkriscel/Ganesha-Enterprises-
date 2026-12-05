@@ -45,11 +45,11 @@ export default function WeddingPrinting({ onOpenQuote }) {
             <p className="text-sm text-[#56667a] max-w-md sm:text-right">One studio for the details guests touch, read, and remember.</p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 items-start gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {offerings.map((item, index) => (
               <article
                 key={item.title}
-                className={`group relative overflow-hidden rounded-2xl border p-5 shadow-[0_12px_30px_-18px_rgba(15,42,74,0.5)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_22px_45px_-18px_rgba(15,42,74,0.55)] ${[
+                className={`group relative h-fit self-start overflow-hidden rounded-2xl border p-5 shadow-[0_12px_30px_-18px_rgba(15,42,74,0.5)] transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_22px_45px_-18px_rgba(15,42,74,0.55)] ${[
                   'border-[#b9d9ef] bg-gradient-to-br from-white via-white to-[#edf6fc]',
                   'border-[#b8e4da] bg-gradient-to-br from-white via-white to-[#eefbf7]',
                   'border-[#ead1b8] bg-gradient-to-br from-white via-white to-[#fff7ef]',
@@ -57,11 +57,11 @@ export default function WeddingPrinting({ onOpenQuote }) {
                 ][index]}`}
               >
                 <div className="absolute -right-8 -top-8 h-24 w-24 rounded-full bg-white/60 transition-transform duration-500 group-hover:scale-150" />
-                <h3 className="relative font-serif text-lg font-bold leading-tight text-[#0f2a4a] transition-colors group-hover:text-[#1f66a8]">{item.title}</h3>
                 {item.image && (
-                  <div className="relative -mx-5 mt-4 mb-4 h-64 overflow-hidden sm:h-72 lg:h-80">
+                  <div className="relative -mx-5 mt-[-1.25rem] mb-4 h-64 overflow-hidden sm:h-72 lg:h-80">
                     <img src={item.image} alt={`${item.title} wedding printing`} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0f2a4a]/25 to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#0f2a4a]/85 via-[#0f2a4a]/15 to-transparent" />
+                    <h3 className="absolute inset-x-5 bottom-5 font-serif text-xl font-bold leading-tight text-white drop-shadow-md transition-transform duration-300 group-hover:-translate-y-1">{item.title}</h3>
                   </div>
                 )}
                 <button

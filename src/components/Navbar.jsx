@@ -121,14 +121,14 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between gap-4">
+          <div className="flex items-center justify-between gap-2">
             {/* Logo */}
             <Link to="/" className="flex items-center shrink-0 hover:scale-105 active:scale-95 transition-transform duration-300" aria-label="Ganesha Enterprises home">
               <BrandLogo compact />
             </Link>
 
             {/* Desktop Navigation Links */}
-            <nav className="hidden 2xl:flex items-center gap-1 2xl:gap-1.5">
+            <nav className="hidden xl:flex items-center gap-0.5">
               {navLinks.map((link) => (
                 <div 
                   key={link.name} 
@@ -154,7 +154,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
                       ? (event) => handleMegaToggle(event, link.menuType)
                       : undefined}
                     className={({ isActive }) =>
-                        `px-3 py-2 text-xs font-semibold whitespace-nowrap uppercase tracking-wider transition-all duration-200 inline-flex items-center gap-1 rounded-full cursor-pointer ${
+                        `px-2 py-2 text-[11px] font-semibold whitespace-nowrap uppercase tracking-[0.08em] transition-all duration-200 inline-flex items-center gap-1 rounded-full cursor-pointer ${
                         isActive || (link.hasMega && megaMenuOpen && megaMenuType === link.menuType)
                           ? 'text-[#15b498] bg-[#e8f4f2]'
                           : isTransparent
@@ -173,7 +173,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
             </nav>
 
             {/* Desktop Action Buttons */}
-            <div className="hidden 2xl:flex items-center gap-3">
+            <div className="hidden xl:flex items-center gap-1.5">
               {/* Search Trigger */}
               {/* <button
                 onClick={onOpenSearch}
@@ -191,7 +191,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
               {/* Direct Phone / WhatsApp Quick Pill */}
               <a
                 href="tel:9220905006"
-                className={`hidden 2xl:inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 px-3 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                className={`hidden xl:inline-flex items-center gap-1 whitespace-nowrap shrink-0 px-2.5 py-1.5 rounded-full text-[11px] font-semibold transition-all ${
                   isTransparent
                     ? 'text-[#0f2a4a] bg-white border border-[#dbe4ee] hover:border-[#15b498]'
                     : 'text-[#0f2a4a] bg-white border border-[#dbe4ee] hover:border-[#1f66a8]'
@@ -204,14 +204,14 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
               {/* Request a Quote CTA */}
               <button
                 onClick={() => onOpenQuote()}
-                className="px-4 py-2 whitespace-nowrap shrink-0 rounded-full bg-[#1f66a8] text-white text-xs font-semibold uppercase tracking-wider hover:bg-[#19558f] transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 flex items-center gap-1.5"
+                className="px-3 py-2 whitespace-nowrap shrink-0 rounded-full bg-[#1f66a8] text-white text-[11px] font-semibold uppercase tracking-[0.08em] hover:bg-[#19558f] transition-all duration-300 shadow-md hover:shadow-lg active:scale-95 flex items-center gap-1"
               >
                 <span>{t('actions', 'quote')}</span>
               </button>
             </div>
 
             {/* Mobile Actions & Hamburger */}
-            <div className="flex items-center gap-2 2xl:hidden">
+            <div className="flex items-center gap-2 xl:hidden">
               {/* <button
                 onClick={onOpenSearch}
                 aria-label="Search"
@@ -253,7 +253,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="mobile-drawer fixed inset-0 z-30 bg-[#f7f9fc] pt-16 pb-4 px-4 overflow-y-auto 2xl:hidden animate-fadeIn">
+        <div className="mobile-drawer fixed inset-0 z-30 bg-[#f7f9fc] pt-16 pb-4 px-4 overflow-y-auto xl:hidden animate-fadeIn">
           <div className="flex flex-col space-y-2">
             <span className="text-xs uppercase tracking-widest text-[#1f66a8] font-semibold border-b border-[#dbe4ee] pb-2">
               {t('actions', 'navigation')}

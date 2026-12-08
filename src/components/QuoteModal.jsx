@@ -172,7 +172,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold text-sm hover:bg-[#20ba5a] transition-all shadow-md"
               >
                 <MessageSquare className="w-4 h-4" />
-                Fast-Track on WhatsApp (+91 92209 05006)
+                WhatsApp Us
               </button>
               <button
                 type="button"
@@ -328,7 +328,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 className="flex-1 min-w-0 inline-flex items-center justify-center gap-1 px-2 py-2 rounded-xl border border-[#25D366]/40 text-[#128C7E] bg-white hover:bg-[#25D366]/10 text-[10px] sm:text-xs font-semibold transition-all"
               >
                 <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                <span>WhatsApp Inquiry</span><span className="hidden sm:inline"> (+91 92209 05006)</span>
+                <span>WhatsApp Us</span>
               </button>
 
               <button

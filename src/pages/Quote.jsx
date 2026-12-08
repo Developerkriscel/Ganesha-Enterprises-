@@ -167,7 +167,7 @@ export default function Quote() {
                     className="px-8 py-3.5 rounded-full bg-[#25D366] text-white font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-[#20ba5a] transition-all"
                   >
                     <MessageSquare className="w-4 h-4" />
-                    <span>{tr('Inquire via WhatsApp')}</span>
+                    <span>WhatsApp Us</span>
                   </button>
                   <button
                     onClick={() => setSubmittedId(null)}
@@ -391,7 +391,7 @@ export default function Quote() {
                       className="flex-1 sm:flex-none px-5 py-3.5 rounded-xl bg-white border border-[#25D366] text-[#128C7E] font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-[#25D366]/10 transition-colors"
                     >
                       <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                      <span>WhatsApp RFQ</span>
+                      <span>WhatsApp Us</span>
                     </button>
 
                     <button

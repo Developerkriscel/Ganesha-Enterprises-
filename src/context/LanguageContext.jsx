@@ -4,7 +4,7 @@ const translations = {
   en: {
     language: { label: 'Language' },
     nav: { home: 'Home', about: 'About Us', corporate: 'Corporate Printing', products: 'Gifting Solutions', portfolio: 'Portfolio', contact: 'Contact', wedding: 'Wedding Printing' },
-    actions: { quote: 'Request a Quote', shortQuote: 'Quote', navigation: 'Navigation Menu', customQuote: 'Request a Custom Quote', whatsapp: 'WhatsApp Studio', call: 'Call' }
+    actions: { quote: 'Request a Quote', shortQuote: 'Quote', navigation: 'Navigation Menu', customQuote: 'Request a Custom Quote', whatsapp: 'WhatsApp Us', call: 'Call' }
   },
   hi: {
     language: { label: 'भाषा' },

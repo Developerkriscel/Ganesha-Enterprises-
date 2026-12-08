@@ -978,16 +978,12 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
               className="home-contact-copy lg:col-span-5 space-y-4 sm:space-y-6"
             >
               <motion.h2 variants={fadeUp} className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white leading-tight">
-                Give Us a Printing Deal for <span className="bg-gradient-to-r from-[#15b498] via-[#5eead4] to-[#15b498] bg-clip-text text-transparent">Your Enterprise.</span>
+                Ready to Print? Let&apos;s Get Started!
               </motion.h2>
               <div className="flex items-center gap-2 pt-0.5">
                 <span className="h-[2px] w-12 bg-[#15b498] rounded-full"></span>
                 <span className="h-px w-6 bg-white/20 rounded-full"></span>
               </div>
-
-              <motion.p variants={fadeUp} className="text-sm text-white/70 leading-relaxed">
-                Connect directly with our production team at the Naraina Industrial Area plant. We provide paper sample kits, quick color proofs, and reliable on-time delivery across India.
-              </motion.p>
 
               <motion.div variants={fadeUp} className="space-y-4 pt-4 border-t border-white/10 text-xs text-white/80">
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1 hover:border-[#15b498]/40 transition-colors">

@@ -55,7 +55,7 @@ export default function Footer({ onOpenQuote }) {
               className="px-4 py-2 sm:px-4.5 sm:py-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-[11px] sm:text-xs uppercase tracking-wider border border-white/15 transition-all flex items-center gap-1.5 whitespace-nowrap hover:scale-105 active:scale-95 cursor-pointer"
             >
               <MessageSquare className="w-3.5 h-3.5 text-[#25D366]" />
-              <span>{tr('WhatsApp Direct')}</span>
+              <span>WhatsApp Us</span>
             </a>
           </div>
         </div>

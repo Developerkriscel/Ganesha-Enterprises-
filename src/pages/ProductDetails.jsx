@@ -197,7 +197,7 @@ export default function ProductDetails({ onOpenQuote }) {
                   className="py-4 px-6 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-sm transition-colors"
                 >
                   <MessageSquare className="w-4 h-4" />
-                  <span>WhatsApp Query</span>
+                  <span>WhatsApp Us</span>
                 </a>
               </div>
             </div>

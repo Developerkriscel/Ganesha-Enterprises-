@@ -155,7 +155,7 @@ export default function ServiceDetails({ onOpenQuote }) {
                   className="w-full py-3.5 rounded-full bg-[#25D366] text-white text-xs font-semibold flex items-center justify-center gap-2 shadow-xs hover:bg-[#20ba5a] transition-colors"
                 >
                   <MessageSquare className="w-4 h-4" />
-                  <span>Fast-Track on WhatsApp</span>
+                  <span>WhatsApp Us</span>
                 </a>
               </div>
             </div>

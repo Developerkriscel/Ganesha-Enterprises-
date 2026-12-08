@@ -234,7 +234,7 @@ export default function Contact() {
                         onClick={handleWhatsApp}
                         className="px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold text-xs hover:bg-[#20ba5a] transition-colors"
                       >
-                        Fast-Track on WhatsApp
+                  WhatsApp Us
                       </button>
                       <button
                         type="button"

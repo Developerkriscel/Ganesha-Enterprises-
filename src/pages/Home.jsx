@@ -266,7 +266,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       {/* =========================================================
           SECTION B: CINEMATIC HERO SECTION
           ========================================================= */}
-      <section className="relative min-h-[82vh] lg:min-h-[90vh] flex items-center justify-center pt-24 pb-10 overflow-hidden">
+      <section className="relative min-h-[82vh] lg:min-h-[90vh] flex items-center justify-center pt-24 pb-0 sm:pb-10 overflow-hidden">
         {/* Fullscreen Background Video */}
         <div className="absolute inset-x-0 top-0 bottom-0 z-0">
           <video
@@ -293,7 +293,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
 
             {/* Left Column: Editorial Headline & Narrative */}
-            <div className="lg:col-span-7 lg:justify-self-center lg:-translate-x-4 -translate-y-2 lg:-translate-y-4 space-y-4 sm:space-y-5 text-left">
+            <div className="lg:col-span-7 lg:justify-self-center lg:-translate-x-4 -translate-y-24 sm:-translate-y-14 lg:-translate-y-4 space-y-4 sm:space-y-5 text-left">
               {/* Prestige Studio Badge */}
               <motion.div
                 initial={{ opacity: 0, y: 20, scale: 0.9 }}
@@ -314,7 +314,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 transition={{ duration: 0.8, delay: 0.4, ease: [0.25, 0.46, 0.45, 0.94] }}
                 className="space-y-2"
               >
-                <h1 className="font-serif text-2xl sm:text-2xl xl:text-[2.7rem] font-extrabold text-white tracking-tight leading-[1.28] sm:leading-[1.2] drop-shadow-lg transition-transform duration-500 hover:scale-[1.02]">
+                <h1 className="font-serif text-xl sm:text-2xl xl:text-[2.7rem] font-extrabold text-white tracking-tight leading-[1.2] sm:leading-[1.2] drop-shadow-lg transition-transform duration-500 hover:scale-[1.02]">
                   <span className="block">{tr("WE DON'T JUST PRINT.")}</span>
                   <span className="block">
                     <span className="brand-gradient-text italic font-normal drop-shadow-[0_0_16px_rgba(21,180,152,0.35)]">{tr('WE CREATE')}</span>{' '}{tr('IMPRESSIONS.')}
@@ -337,7 +337,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.8 }}
-                className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-4 pt-2 w-full"
+                className="hidden sm:flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-4 pt-2 w-full"
               >
                 <Link
                   to="/products"
@@ -378,7 +378,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
             </div>
 
             {/* Right Column: Immersive 3D Rotating Showcase */}
-            <div className="lg:col-span-5 relative lg:justify-self-center lg:-translate-x-10 lg:translate-y-8">
+            <div className="lg:col-span-5 relative translate-y-20 sm:translate-y-12 lg:justify-self-center lg:-translate-x-10 lg:translate-y-8">
               {/* Ambient golden orb glow behind the card stack */}
               <div className="absolute -inset-8 pointer-events-none z-0">
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[420px] h-[420px] rounded-full bg-[#15b498]/10 blur-[80px] animate-pulse"></div>
@@ -388,7 +388,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
 
               <div className="relative z-10" style={{ perspective: '1200px' }}>
                 {/* Stacked card deck with 3D tilt */}
-                <div className="relative w-[322px] max-w-[calc(100vw-2rem)] h-[294px] sm:h-[336px] lg:h-[385px] max-h-none lg:max-h-[68vh] mx-auto">
+                <div className="relative w-[322px] max-w-[calc(100vw-2rem)] h-[260px] sm:h-[310px] lg:h-[385px] max-h-none lg:max-h-[68vh] mx-auto">
                   {heroShowcases.map((item, idx) => {
                     const isActive = idx === heroTab;
                     const offset = idx - heroTab;
@@ -454,7 +454,9 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 {/* Playback control + dot indicators */}
                 <div className="mt-6 flex items-center justify-center gap-6">
                   {/* Auto-play toggle */}
-                  <HeroAutoPlay heroTab={heroTab} setHeroTab={setHeroTab} total={heroShowcases.length} />
+                  <div className="hidden sm:block">
+                    <HeroAutoPlay heroTab={heroTab} setHeroTab={setHeroTab} total={heroShowcases.length} />
+                  </div>
 
                   {/* Dot navigation */}
                   <div className="flex items-center gap-2">

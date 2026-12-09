@@ -73,9 +73,10 @@ body {
   animation: product-ticker-scroll 38s linear infinite;
 }
 
-.product-ticker:hover .product-ticker-track,
-.product-ticker:focus-within .product-ticker-track {
-  animation-play-state: paused;
+@media (hover: hover) and (pointer: fine) {
+  .product-ticker:hover .product-ticker-track {
+    animation-play-state: paused;
+  }
 }
 
 @keyframes product-ticker-scroll {

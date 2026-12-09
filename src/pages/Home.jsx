@@ -266,7 +266,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       {/* =========================================================
           SECTION B: CINEMATIC HERO SECTION
           ========================================================= */}
-      <section className="relative min-h-[82vh] lg:min-h-[90vh] flex items-center justify-center pt-24 pb-0 sm:pb-10 overflow-hidden">
+      <section className="relative min-h-[calc(82vh+120px)] sm:min-h-[82vh] lg:min-h-[90vh] flex items-center justify-center pt-24 pb-0 sm:pb-10 overflow-hidden">
         {/* Fullscreen Background Video */}
         <div className="absolute inset-x-0 top-0 bottom-0 z-0">
           <video

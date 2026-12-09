@@ -293,7 +293,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
 
             {/* Left Column: Editorial Headline & Narrative */}
-            <div className="lg:col-span-7 lg:justify-self-center lg:-translate-x-4 -translate-y-24 sm:-translate-y-14 lg:-translate-y-4 space-y-4 sm:space-y-5 text-left">
+            <div className="lg:col-span-7 lg:justify-self-center lg:-translate-x-4 -translate-y-40 sm:-translate-y-28 lg:-translate-y-4 space-y-4 sm:space-y-5 text-left">
               {/* Prestige Studio Badge */}
               <motion.div
                 initial={{ opacity: 0, y: 20, scale: 0.9 }}

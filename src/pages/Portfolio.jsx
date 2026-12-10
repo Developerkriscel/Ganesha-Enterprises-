@@ -76,18 +76,11 @@ export default function Portfolio({ onOpenLightbox, onOpenQuote }) {
                     {tr(item.category)}
                   </div>
 
-                  <div className="absolute bottom-3 right-3 z-10 px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-md text-[9.5px] font-bold text-[#0f2a4a]">
-                    {item.year}
-                  </div>
                 </div>
 
                 {/* Details Area */}
                 <div className="p-4 sm:p-4.5 space-y-1.5 flex-grow flex flex-col justify-between bg-gradient-to-b from-white to-[#fafcff]">
                   <div className="space-y-1">
-                    <span className="text-[11px] uppercase tracking-wider font-semibold text-[#1f66a8] block">
-                      {tr('Client')}: {tr(item.client)}
-                    </span>
-
                     <h3 
                       onClick={() => onOpenLightbox(item)}
                       className="font-serif text-[15px] sm:text-base font-bold text-[#0f2a4a] group-hover:text-[#1f66a8] transition-colors cursor-pointer line-clamp-1 leading-snug"

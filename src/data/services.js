@@ -8,15 +8,15 @@ export const services = [
     category: "Corporate Essentials",
     image: "/images/corporate-office-printing.png",
     referenceImg: "/images/corporate-office-printing.png",
-    description: "From UV printing and foiling on 350 GSM imported paper to refined letterheads and executive bill books, our corporate stationery sets a high standard for executive communication.",
+    description: "From UV printing and foiling on 350 GSM paper to refined letterheads, bill boxes, and log books, our corporate stationery sets a high standard for professional communication.",
     longDescription: "A great first impression begins with quality corporate stationery. Ganesha Enterprises creates custom business stationery for leading companies, consulting firms, legal practices, and corporate brands. We offer laser-guided cutting, raised spot UV, embossing, metallic foil stamping, and colored edges to give your stationery an executive finish.",
     deliverables: [
-      "Luxury Visiting Cards (Velvet Matte, Metallic Foiled)",
-      "Executive Watermarked Letterheads & Envelopes",
+      "Luxury Visiting Cards (Velvet / Matte, Metallic Foiled)",
+      "Letterheads & Envelopes",
       "Tri-fold & Bi-fold Corporate Presentation Folders",
-      "Carbon Bill Books & Tax Invoices",
+      "Carbonless Bill Books, Boxes & Spiral Pads",
       "Embossed Certificate & Award Folders",
-      "Branded Corporate Desk Planners"
+      "Calendars & Paper Carry Bags"
     ],
     features: [
       "FSC-certified sustainable imported boards up to 600 GSM",
@@ -39,11 +39,13 @@ export const services = [
     description: "High-quality promotional flyers, brochures, product catalogs, and posters designed to support product launches and marketing campaigns across India.",
     longDescription: "Effective marketing materials require sharp colors and premium finishes. Whether you are launching a new automotive brand, real estate project, or retail store, our modern digital and high-speed offset machines deliver vibrant colors and crystal-clear printing.",
     deliverables: [
-      "Perfect-Bound Product Catalogs & Lookbooks",
+      "Perfect Binding Notepads & Books",
       "Premium Gloss / Matte Laminated Promotional Flyers",
       "Marketing Pamphlets",
-      "Point-of-Sale (POS) Danglers, Shelf-Talkers & Tent Cards",
-      "Die-cut Product Specification Sheets"
+      "Point-of-Sale (POS) Danglers & Tent Cards",
+      "Die-Cut Product on Paper",
+      "Standees",
+      "ID Cards, Lanyards, Badges & Stickers"
     ],
     features: [
       "Spot gloss coatings that make visuals jump off the paper",
@@ -63,14 +65,14 @@ export const services = [
     category: "Merchandise & Apparel",
     image: "/images/customized-corporate-merchandise.png",
     referenceImg: "/images/customized-corporate-merchandise.png",
-    description: "Curated welcome kits, embroidered polo shirts, double-wall vacuum flasks, ceramic matte mugs, and engraved brass pens that foster unshakeable brand pride.",
-    longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by aviation pioneers and major airlines, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
+    description: "Curated welcome kits, embroidered polo shirts, double-wall vacuum flasks, ceramic mugs, and engraved brass pens that foster unshakeable brand pride.",
+    longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by industry pioneers and major airlines, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
     deliverables: [
       "Custom Embroidered & Screen-Printed Polo T-Shirts",
       "Executive Onboarding Welcome Kits in Custom Rigid Boxes",
-      "Double-Wall Insulated Vacuum Flasks with Thermal Cups",
+      "Double-Wall Insulated Flasks with Coffee Mugs",
       "Hardbound Debossed Executive Planners & Vegan Leather Diaries",
-      "Heavyweight Organic Canvas Tote Bags & Laptop Sleeves",
+      "Organic Canvas Tote Bags & Laptop Sleeves",
       "Laser-Engraved Metal Ballpoint Pens & USB Drives"
     ],
     features: [
@@ -91,15 +93,14 @@ export const services = [
     category: "Packaging",
     image: "/images/luxury-packaging-service.png",
     referenceImg: "/images/luxury-packaging-service.png",
-    description: "Rigid magnetic gift boxes, branded shipping cartons, metallic labels, security hologram seals, and custom packaging boxes.",
+    description: "Rigid magnetic gift boxes, metallic labels, and custom packaging boxes, along with UV-printed and foil-finished stickers.",
     longDescription: "Premium packaging creates an unforgettable unboxing experience for your clients. At Ganesha Enterprises, we design and produce custom rigid gift boxes, soft-touch matte boxes, and branded cartons with precision cutting to enhance your brand value.",
     deliverables: [
       "Rigid Magnetic-Closure Gift Boxes with Custom Foam Inserts",
-      "E-Commerce Heavy-Duty Corrugated Mailer Boxes",
-      "Waterproof & Oil-Resistant Metallized Roll Labels",
-      "Tamper-Evident Holographic Security Stickers",
-      "Cloth-Lined & Kraft Paper Courier Bags with Adhesive Strips",
-      "Luxury Shopping Bags with Grosgrain & Rope Handles"
+      "Corrugated Boxes",
+      "UV and Foil Paper Carry Bags & Customized Carry Bags",
+      "Cloth-Lined & Kraft Paper Courier Bags",
+      "Playing Cards with Boxes"
     ],
     features: [
       "Precision CNC CAD structural sample cutting before bulk runs",
@@ -122,11 +123,10 @@ export const services = [
     description: "Custom canvas, jute, and polyester bags made for corporate gifting, events, retail packaging, and everyday brand visibility.",
     longDescription: "Create durable, reusable bags that combine practical design with a polished brand presence. We customize canvas totes, natural jute bags, and lightweight polyester bags with screen printing, heat transfer, and other finishing options for corporate campaigns, events, retail packaging, and employee gifting.",
     deliverables: [
-      "Heavyweight Cotton Canvas Tote Bags",
+      "Canvas Tote Bags with Customization",
       "Natural Jute Promotional Bags",
       "Custom Polyester Shopping & Event Bags",
       "Screen-Printed and Heat-Transfer Branding",
-      "Reinforced Handles and Custom Sizes",
       "Reusable Corporate Gift and Welcome Bags"
     ],
     features: [

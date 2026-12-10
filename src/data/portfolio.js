@@ -10,7 +10,7 @@ export const portfolioCategories = [
 export const portfolioItems = [
   {
     id: "airline-cap-branding",
-    title: "Aviation Corporate Caps",
+    title: "Corporate Caps",
     client: "Tata SIA Airlines",
     category: "Apparel & Uniforms",
     year: "2024",
@@ -36,7 +36,7 @@ export const portfolioItems = [
   },
   {
     id: "ntpc-uniform-caps",
-    title: "NTPC Energy Sector Uniform Caps",
+    title: "NTPC Uniform Caps",
     client: "National Thermal Power Corporation (NTPC)",
     category: "Apparel & Uniforms",
     year: "2023",
@@ -62,7 +62,7 @@ export const portfolioItems = [
   },
   {
     id: "trot-hotels-calendar",
-    title: "Trot Hotels Architectural Desk Calendar",
+    title: "Trot Hotels Desk Calendar",
     client: "Trot Hotels & Resorts",
     category: "Calendars & Editorial",
     year: "2024",
@@ -74,8 +74,8 @@ export const portfolioItems = [
     results: "Placed in over 2,000 luxury suites and VIP partner desks."
   },
   {
-    id: "air-india-aviation-badges",
-    title: "Air India Aviation Identity Badges",
+    id: "air-india-identity-badges",
+    title: "Air India Identity Badges",
     client: "Air India / Air India Express",
     category: "Corporate Identity",
     year: "2024",

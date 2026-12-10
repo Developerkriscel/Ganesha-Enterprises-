@@ -15,7 +15,7 @@ const translations = {
 
 const textTranslations = {
   hi: {
-    'Trusted by Over 1,000+ Corporate, Aviation & Enterprise Leaders': '1,000+ कॉर्पोरेट, एविएशन और एंटरप्राइज़ लीडर्स का भरोसा',
+    'Trusted by Over 1,000+ Corporate & Enterprise Leaders': '1,000+ कॉर्पोरेट और एंटरप्राइज़ लीडर्स का भरोसा',
     'Why Leading Enterprises Entrust Their Brand to Us': 'प्रमुख कंपनियाँ अपने ब्रांड का भरोसा हमें क्यों देती हैं',
     'Production Standard': 'उत्पादन मानक',
     'Quality checked': 'गुणवत्ता जाँची गई',

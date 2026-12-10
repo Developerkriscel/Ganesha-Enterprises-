@@ -8,8 +8,8 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     fullName: '',
     email: '',
     phone: '',
-    category: 'Business Essentials',
-    service: 'Corporate & Office Printing',
+    category: 'Printing Requirements',
+    service: '',
     quantity: '250',
     deliveryDate: '',
     message: ''
@@ -22,9 +22,6 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
   useEffect(() => {
     if (initialProduct) {
       setFormData(prev => ({ ...prev, message: `Inquiry regarding: ${initialProduct}` }));
-    }
-    if (initialService) {
-      setFormData(prev => ({ ...prev, service: initialService }));
     }
   }, [initialProduct, initialService]);
 
@@ -263,7 +260,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                   onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                   className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-sm text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
                 >
-                  <option value="Business Essentials">Business Essentials</option>
+                  <option value="Printing Requirements">Printing Requirements</option>
                   <option value="Clothing, Caps & Bags">Clothing, Caps & Bags</option>
                   <option value="Made by You & Stationery">Made by You & Stationery</option>
                   <option value="Home, Drinkware & Gifts">Home, Drinkware & Gifts</option>
@@ -276,20 +273,13 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
                   Required Service
                 </label>
-                <select
+                <input
+                  type="text"
                   value={formData.service}
                   onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                   className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-sm text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
-                >
-                  <option value="Corporate & Office Printing">Corporate & Office Printing</option>
-                  <option value="Marketing & Promotional Printing">Marketing & Promotional Printing</option>
-                  <option value="Customized Corporate Merchandise">Customized Corporate Merchandise</option>
-                  <option value="Luxury Packaging & Custom Labels">Luxury Packaging & Custom Labels</option>
-                  <option value="Large Format & Event Printing">Large Format & Event Printing</option>
-                  <option value="Books, Calendars & Fine Photo">Books, Calendars & Fine Photo</option>
-                  <option value="Premium Finishing & Foil Stamping">Premium Finishing & Foil Stamping</option>
-                  <option value="3D Design & Precision Awards">3D Design & Precision Awards</option>
-                </select>
+                  placeholder="Enter required service"
+                />
               </div>
             </div>
 

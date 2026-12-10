@@ -329,7 +329,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 transition={{ duration: 0.7, delay: 0.6 }}
                 className="text-base sm:text-lg text-white/70 leading-relaxed max-w-xl font-normal"
               >
-                {/* {company.subTagline} Serving corporate pioneers, aviation fleets, and luxury brand houses with masterfully engineered paper, packaging, apparel, and signage. */}
+                {/* {company.subTagline} Serving corporate fleets and luxury brand houses with masterfully engineered paper, packaging, apparel, and signage. */}
               </motion.p>
 
               {/* Primary Call to Actions */}
@@ -925,11 +925,6 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
 
                   {/* Compact Content Body */}
                   <div className="p-4 sm:p-4.5 space-y-1.5 bg-gradient-to-b from-white to-[#fafcff]">
-                    <div className="flex items-center justify-between text-[11px] text-[#1f66a8] font-semibold">
-                      <span>Client: {item.client}</span>
-                      <span className="px-2 py-0.5 rounded-full bg-[#edf3f9] text-[9.5px] font-bold border border-[#dbe4ee]/60">{item.year}</span>
-                    </div>
-
                     <h3
                       onClick={() => onOpenLightbox(item)}
                       className="font-serif text-[15px] sm:text-base font-bold text-[#0f2a4a] group-hover:text-[#1f66a8] transition-colors cursor-pointer line-clamp-1 leading-snug"

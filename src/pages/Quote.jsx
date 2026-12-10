@@ -11,7 +11,6 @@ import {
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import PageHero from '../components/PageHero';
-import { services } from '../data/services';
 import { productCategories } from '../data/products';
 import { company } from '../data/company';
 import { useLanguage } from '../context/LanguageContext';
@@ -23,7 +22,7 @@ export default function Quote() {
     email: '',
     phone: '',
     companyName: '',
-    category: 'Business Essentials',
+    category: 'Printing Requirements',
     service: 'Corporate & Office Printing',
     quantity: '500',
     paperGSM: '350 GSM Art Board',
@@ -262,15 +261,13 @@ export default function Quote() {
                       <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
                         Primary Division
                       </label>
-                      <select
+                      <input
+                        type="text"
                         value={formData.service}
                         onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                         className="w-full px-4 py-2.5 rounded-xl bg-[#f7f9fc] border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
-                      >
-                        {services.map(s => (
-                          <option key={s.id} value={s.title}>{s.title}</option>
-                        ))}
-                      </select>
+                        placeholder="Enter required service"
+                      />
                     </div>
 
                     <div>

@@ -14,7 +14,6 @@ import confetti from 'canvas-confetti';
 import PageHero from '../components/PageHero';
 import { company } from '../data/company';
 import { useLanguage } from '../context/LanguageContext';
-import { services } from '../data/services';
 
 export default function Contact() {
   const { tr } = useLanguage();
@@ -22,7 +21,7 @@ export default function Contact() {
     fullName: '',
     email: '',
     phone: '',
-    category: 'Business Essentials',
+    category: 'Printing Requirements',
     service: 'Corporate & Office Printing',
     quantity: '500',
     deliveryDate: '',
@@ -325,7 +324,7 @@ export default function Contact() {
                           onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
                         >
-                          <option value="Business Essentials">Business Essentials</option>
+                          <option value="Printing Requirements">Printing Requirements</option>
                           <option value="Clothing, Caps & Bags">Clothing, Caps & Bags</option>
                           <option value="Made by You & Stationery">Made by You & Stationery</option>
                           <option value="Home, Drinkware & Gifts">Home, Drinkware & Gifts</option>
@@ -337,15 +336,13 @@ export default function Contact() {
                         <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
                           Required Service
                         </label>
-                        <select
+                        <input
+                          type="text"
                           value={formData.service}
                           onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                           className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
-                        >
-                          {services.map(s => (
-                            <option key={s.id} value={s.title}>{s.title}</option>
-                          ))}
-                        </select>
+                          placeholder="Enter required service"
+                        />
                       </div>
                     </div>
 

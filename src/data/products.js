@@ -329,7 +329,7 @@ export const products = [
     featured: false,
     badge: "Travel",
     shortDesc: "Rigid synthetic luggage and boarding tags with metallic eyelets and genuine leather straps, trusted by airlines.",
-    description: "Supplied to leading aviation and luxury travel networks. Made from tear-proof polypropylene with reinforced brass eyelets and an enclosed privacy flap.",
+    description: "Supplied to leading corporate and luxury travel networks. Made from tear-proof polypropylene with reinforced brass eyelets and an enclosed privacy flap.",
     image: "https://ganeshaenterprises.in/assets/imgs/prodact/Baggage-Tags_Labels-_-Stickers_Category-image_1x1.jpeg",
     backupImage: "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1000&auto=format&fit=crop",
     moq: "100 Units",

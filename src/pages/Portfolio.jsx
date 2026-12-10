@@ -20,7 +20,7 @@ export default function Portfolio({ onOpenLightbox, onOpenQuote }) {
         badge="Client Work & Projects"
         title="Featured Projects for"
         highlight="Leading Brands & Enterprises"
-        subtitle="Explore completed printing and branding projects delivered for Vistara, Air India, NTPC, Radisson, and corporate partners across India."
+        subtitle="Explore completed printing and branding projects delivered for Air India, NTPC, Radisson, and corporate partners across India."
         breadcrumbs={[{ name: 'Portfolio' }]}
       />
 

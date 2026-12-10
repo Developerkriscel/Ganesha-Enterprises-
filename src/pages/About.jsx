@@ -46,7 +46,7 @@ export default function About({ onOpenQuote }) {
                 Founded with a clear mission: high-quality printing should be dependable, beautifully finished, and cost-effective. While on-screen designs can look great, poor quality printing ruins a brand's reputation. Ganesha Enterprises established a modern printing plant in the heart of New Delhi’s industrial district to solve this challenge.
               </p>
               <p className="text-sm sm:text-base text-[#56667a] leading-relaxed">
-                Over the past 15 years, we have grown from high-resolution digital proofing into a complete commercial printing and corporate gifting facility. Today, airlines like Vistara and Air India, major public sector organizations like NTPC, and hospitality leaders rely on our plant for staff uniforms, executive gift kits, and event signage across India.
+                Over the past 15 years, we have grown from high-resolution digital proofing into a complete commercial printing and corporate gifting facility. Today, airlines like Air India, major public sector organizations like NTPC, and hospitality leaders rely on our plant for staff uniforms, executive gift kits, and event signage across India.
               </p>
 
               <div className="pt-2 flex flex-wrap gap-4 text-xs font-semibold text-[#0f2a4a]">

@@ -9,26 +9,26 @@ export const portfolioCategories = [
 
 export const portfolioItems = [
   {
-    id: "vistara-cap-branding",
-    title: "Vistara Aviation Corporate Caps",
-    client: "Vistara (Tata SIA Airlines)",
+    id: "airline-cap-branding",
+    title: "Aviation Corporate Caps",
+    client: "Tata SIA Airlines",
     category: "Apparel & Uniforms",
     year: "2024",
     location: "New Delhi / Pan-India",
-    image: "/images/vistara-corporate-caps.png",
+    image: "/images/airline-corporate-caps.png",
     backupImage: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?q=80&w=1000&auto=format&fit=crop",
     scope: "Precision embroidery on heavy brushed cotton twill with brass buckle adjusters for frontline flight crews and airport ground operations.",
     deliverables: ["Custom 6-panel twill caps", "Embroidered 3D aubergine logo", "Sweat-wicking interior band"],
-    results: "Supplied over 15,000 caps adhering strictly to Vistara's Pantone 518C corporate guidelines."
+    results: "Supplied over 15,000 caps adhering strictly to the airline's Pantone 518C corporate guidelines."
   },
   {
-    id: "vistara-executive-notebooks",
-    title: "Vistara Premium Executive Diaries",
-    client: "Vistara Airlines",
+    id: "airline-executive-notebooks",
+    title: "Premium Executive Diaries",
+    client: "Airline Client",
     category: "Corporate Identity",
     year: "2024",
     location: "Gurugram / New Delhi",
-    image: "/images/vistara-executive-diaries.png",
+    image: "/images/airline-executive-diaries.png",
     backupImage: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1000&auto=format&fit=crop",
     scope: "Custom aubergine PU hardbound executive planners featuring gold foil debossing, customized flight map inserts, and gilded metallic edges.",
     deliverables: ["A5 Thermal debossed PU notebook", "Gold gilded page trims", "Custom tipped-in color pages"],

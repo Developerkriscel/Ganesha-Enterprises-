@@ -195,7 +195,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       backupImage: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=1200&auto=format&fit=crop",
     },
     {
-      title: "Luxury Cotton Visiting Cards",
+      title: "Premium Visiting Cards",
       tag: "Executive Stationery",
       image: "/images/luxury-cotton-visiting-cards.png",
       backupImage: "/images/luxury-cotton-visiting-cards.png",

@@ -92,7 +92,7 @@ export const products = [
   {
     id: "standard-visiting-cards",
     slug: "standard-visiting-cards",
-    name: "Luxury Cotton Visiting Cards",
+    name: "Premium Visiting Cards",
     category: "business-essentials",
     categoryName: "Business Essentials",
     subcategory: "Visiting Cards",

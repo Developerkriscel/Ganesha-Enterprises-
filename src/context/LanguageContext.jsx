@@ -105,7 +105,7 @@ const textTranslations = {
     '3D Design, Prototyping & Trophies': '3D डिज़ाइन, प्रोटोटाइपिंग और ट्रॉफीज़',
     'Executive Employee Welcome Kit': 'एग्जीक्यूटिव एम्प्लॉयी वेलकम किट',
     'Vacuum Flask with 3 Steel Cups Set': '3 स्टील कप वाला वैक्यूम फ्लास्क सेट',
-    'Luxury Cotton Visiting Cards': 'लक्ज़री कॉटन विज़िटिंग कार्ड्स',
+    'Premium Visiting Cards': 'प्रीमियम विज़िटिंग कार्ड्स',
     'Mypaperclip Executive Hardbound Diary': 'मायपेपरक्लिप एग्जीक्यूटिव हार्डबाउंड डायरी',
     'Desktop Acrylic Photo Calendar': 'डेस्कटॉप एक्रिलिक फोटो कैलेंडर',
     "Scott Premium Men's & Unisex Polo": 'स्कॉट प्रीमियम मेन्स और यूनिसेक्स पोलो',

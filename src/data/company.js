@@ -55,7 +55,6 @@ export const company = {
   ],
 
   clientLogos: [
-    { name: "Vistara", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/Vistara_Logo.png", role: "Aviation & Uniform Branding" },
     { name: "NTPC", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/National_Thermal_Power_logo.png", role: "Public Sector Energy Printing" },
     { name: "Air India", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/air_india_new_logo.png", role: "Corporate Badges & Stationery" },
     { name: "Radisson", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/Radisson_logo.png", role: "Luxury Hospitality Collateral" },

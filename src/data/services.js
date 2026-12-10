@@ -11,10 +11,10 @@ export const services = [
     description: "From UV printing and foiling on 350 GSM imported paper to refined letterheads and executive bill books, our corporate stationery sets a high standard for executive communication.",
     longDescription: "A great first impression begins with quality corporate stationery. Ganesha Enterprises creates custom business stationery for leading companies, consulting firms, legal practices, and corporate brands. We offer laser-guided cutting, raised spot UV, embossing, metallic foil stamping, and colored edges to give your stationery an executive finish.",
     deliverables: [
-      "Luxury Visiting Cards (Velvet Matte, Cotton Pulp, Metallic Foiled)",
+      "Luxury Visiting Cards (Velvet Matte, Metallic Foiled)",
       "Executive Watermarked Letterheads & Envelopes",
       "Tri-fold & Bi-fold Corporate Presentation Folders",
-      "Carbonless NCR Bill Books & Tax Invoices",
+      "Carbon Bill Books & Tax Invoices",
       "Embossed Certificate & Award Folders",
       "Branded Corporate Desk Planners"
     ],
@@ -39,10 +39,9 @@ export const services = [
     description: "High-quality promotional flyers, brochures, product catalogs, and posters designed to support product launches and marketing campaigns across India.",
     longDescription: "Effective marketing materials require sharp colors and premium finishes. Whether you are launching a new automotive brand, real estate project, or retail store, our modern digital and high-speed offset machines deliver vibrant colors and crystal-clear printing.",
     deliverables: [
-      "Stitched & Perfect-Bound Product Catalogs & Lookbooks",
+      "Perfect-Bound Product Catalogs & Lookbooks",
       "Premium Gloss / Matte Laminated Promotional Flyers",
-      "Architectural & Event Posters up to 1200 DPI",
-      "Accordian & Gate-fold Marketing Pamphlets",
+      "Marketing Pamphlets",
       "Point-of-Sale (POS) Danglers, Shelf-Talkers & Tent Cards",
       "Die-cut Product Specification Sheets"
     ],
@@ -65,7 +64,7 @@ export const services = [
     image: "/images/customized-corporate-merchandise.png",
     referenceImg: "/images/customized-corporate-merchandise.png",
     description: "Curated welcome kits, embroidered polo shirts, double-wall vacuum flasks, ceramic matte mugs, and engraved brass pens that foster unshakeable brand pride.",
-    longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by aviation pioneers like Vistara and Air India, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
+    longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by aviation pioneers and major airlines, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
     deliverables: [
       "Custom Embroidered & Screen-Printed Polo T-Shirts",
       "Executive Onboarding Welcome Kits in Custom Rigid Boxes",
@@ -155,7 +154,6 @@ export const services = [
       "Recycled Paper Notebooks and Journals",
       "Eco-Friendly Corporate Folders and Envelopes",
       "Recyclable Business Cards and Event Invitations",
-      "Seed-Paper Thank-You Cards and Gift Inserts",
       "Custom Sustainable Stationery Gift Sets"
     ],
     features: [

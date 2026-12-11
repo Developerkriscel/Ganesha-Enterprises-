@@ -201,7 +201,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
       backupImage: "/images/luxury-cotton-visiting-cards.png",
     },
     {
-      title: "Printed T-Shirts and Caps",
+      title: "Printed T-Shirts and Caps2",
       tag: "Corporate Apparel",
       image: "https://ganeshaenterprises.in/assets/imgs/prodact/Men_s-Scott-Polo-T-Shirts_Category-page.jpeg",
       backupImage: "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1200&auto=format&fit=crop",
@@ -637,23 +637,6 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
           ========================================================= */}
       <section className="scroll-mt-24 py-8 sm:py-8 bg-[#f7f9fc] relative">
         <div className="w-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-6">
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: '-20px' }}
-            variants={staggerContainer}
-            className="text-center max-w-5xl mx-auto mb-4 sm:mb-6 space-y-2"
-          >
-            <motion.h2 variants={fadeUp} className="mx-auto max-w-[22rem] sm:max-w-5xl px-2 font-serif text-xl sm:text-3xl lg:text-4xl font-bold text-[#0f2a4a] tracking-tight leading-tight break-words">
-              Trust Is <span className="bg-gradient-to-r from-[#1f66a8] via-[#15b498] to-[#1f66a8] bg-clip-text text-transparent">Never an Issue</span>
-            </motion.h2>
-            <div className="flex items-center justify-center gap-2.5 pt-0.5">
-              <span className="h-px w-12 bg-gradient-to-r from-transparent to-[#15b498]/60"></span>
-              <span className="w-1.5 h-1.5 rounded-full bg-[#15b498]"></span>
-              <span className="h-px w-12 bg-gradient-to-l from-transparent to-[#15b498]/60"></span>
-            </div>
-          </motion.div>
-
           <StandardsInfographic valueProps={company.valueProps} />
         </div>
       </section>

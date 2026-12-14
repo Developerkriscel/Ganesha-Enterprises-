@@ -116,7 +116,7 @@ export default function Quote() {
         breadcrumbs={[{ name: 'Request a Quote' }]}
       />
 
-      <section className="py-20 bg-[#f7f9fc]">
+      <section id="quote-form" className="py-20 bg-[#f7f9fc]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="quote-page-card bg-white rounded-3xl p-4 sm:p-12 border border-[#dbe4ee] shadow-xl">

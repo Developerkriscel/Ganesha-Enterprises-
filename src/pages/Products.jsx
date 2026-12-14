@@ -9,7 +9,7 @@ import { useLanguage } from '../context/LanguageContext';
 export default function Products({ onOpenQuote }) {
   const { tr } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialCategory = searchParams.get('category') || 'all';
+  const initialCategory = searchParams.get('category') || 'home-and-gifts';
   const initialSub = searchParams.get('sub') || '';
 
   const [activeCategory, setActiveCategory] = useState(initialCategory);
@@ -18,7 +18,7 @@ export default function Products({ onOpenQuote }) {
   const [sortBy, setSortBy] = useState('featured');
 
   useEffect(() => {
-    const cat = searchParams.get('category') || 'all';
+    const cat = searchParams.get('category') || 'home-and-gifts';
     const sub = searchParams.get('sub') || '';
     setActiveCategory(cat);
     setActiveSub(sub);
@@ -27,14 +27,14 @@ export default function Products({ onOpenQuote }) {
   const handleCategoryChange = (catId) => {
     setActiveCategory(catId);
     setActiveSub('');
-    setSearchParams(catId === 'all' ? {} : { category: catId });
+    setSearchParams({ category: catId });
   };
 
   const handleSubChange = (sub) => {
     const nextSub = sub === activeSub ? '' : sub;
     setActiveSub(nextSub);
     const params = {};
-    if (activeCategory !== 'all') params.category = activeCategory;
+    params.category = activeCategory;
     if (nextSub) params.sub = nextSub;
     setSearchParams(params);
   };
@@ -89,7 +89,7 @@ export default function Products({ onOpenQuote }) {
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-[#dbe4ee]">
             {/* Category Pills */}
             <div className="flex items-center gap-2 overflow-x-auto pb-2 lg:pb-0 scrollbar-none">
-              {productCategories.map((cat) => (
+              {productCategories.filter((cat) => cat.id !== 'all' && cat.id !== 'business-essentials').map((cat) => (
                 <button
                   key={cat.id}
                   onClick={() => handleCategoryChange(cat.id)}
@@ -167,10 +167,10 @@ export default function Products({ onOpenQuote }) {
             {(activeCategory !== 'all' || activeSub || searchQuery) && (
               <button
                 onClick={() => {
-                  setActiveCategory('all');
+                  setActiveCategory('home-and-gifts');
                   setActiveSub('');
                   setSearchQuery('');
-                  setSearchParams({});
+                  setSearchParams({ category: 'home-and-gifts' });
                 }}
                 className="text-[#1f66a8] font-semibold hover:underline"
               >

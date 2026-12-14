@@ -13,7 +13,6 @@ import { company } from '../data/company';
 import { services } from '../data/services';
 import { productCategories } from '../data/products';
 import { useLanguage } from '../context/LanguageContext';
-import BrandLogo from './BrandLogo';
 
 export default function Footer({ onOpenQuote }) {
   const { tr } = useLanguage();
@@ -64,10 +63,6 @@ export default function Footer({ onOpenQuote }) {
         <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-5 gap-x-3 gap-y-4 sm:gap-6 pb-4 sm:pb-6 border-b border-white/10">
           {/* Column 1: Company Profile */}
           <div className="col-span-2 lg:col-span-2 space-y-2 sm:space-y-4">
-            <Link to="/" className="inline-block hover:scale-105 active:scale-95 transition-transform duration-300" aria-label="Ganesha Enterprises home">
-              <BrandLogo compact />
-            </Link>
-
             <p className="text-xs text-white/70 leading-relaxed max-w-sm">
               Corporate printing, merchandise, packaging, and signage from New Delhi.
             </p>

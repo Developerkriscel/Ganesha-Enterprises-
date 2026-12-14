@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, MessageSquare, X, Sparkles } from 'lucide-react';
+import { ArrowRight, MessageSquare, X, Sparkles } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function ProductCard({ product, onQuoteRequest, priority = false }) {
@@ -40,7 +40,7 @@ export default function ProductCard({ product, onQuoteRequest, priority = false 
           loading={priority ? 'eager' : 'lazy'}
           draggable={false}
           onError={() => setImgSrc(product.backupImage)}
-          className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out select-none pointer-events-none"
+          className={`w-full h-full object-center transition-transform duration-500 ease-out select-none pointer-events-none ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover group-hover:scale-105'}`}
         />
       </Link>
 
@@ -63,19 +63,7 @@ export default function ProductCard({ product, onQuoteRequest, priority = false 
 
         {/* Bottom Actions */}
         <div className="pt-2.5 mt-2.5 border-t border-[#edf3f9] space-y-2.5">
-          <div className="flex items-center justify-between pt-1 relative z-30">
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                setDetailsOpen(true);
-              }}
-              className="text-[11px] font-bold text-[#0f2a4a] hover:text-[#1f66a8] transition-colors inline-flex items-center gap-1 group/link cursor-pointer py-1"
-            >
-              <span>{tr('View Details')}</span>
-              <ArrowUpRight className="w-3 h-3 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform" />
-            </button>
-
+          <div className="flex items-center justify-end pt-1 relative z-30">
             <button
               type="button"
               onClick={(e) => {

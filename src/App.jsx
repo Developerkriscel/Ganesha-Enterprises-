@@ -57,6 +57,12 @@ export default function App() {
     setQuoteModalOpen(true);
   };
 
+  useEffect(() => {
+    const handleQuoteModalEvent = () => handleOpenQuote();
+    window.addEventListener('open-quote-modal', handleQuoteModalEvent);
+    return () => window.removeEventListener('open-quote-modal', handleQuoteModalEvent);
+  }, []);
+
   const handleOpenSearch = () => {
     setSearchModalOpen(true);
   };

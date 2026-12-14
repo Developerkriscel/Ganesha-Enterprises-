@@ -225,7 +225,7 @@ export default function StandardsInfographic({ valueProps = [] }) {
             whileTap={{ scale: 0.98 }}
             transition={{ type: 'spring', stiffness: 380, damping: 24 }}
             onClick={() => setSelectedStandard(item)}
-            className={`relative rounded-2xl p-4 sm:p-5 border border-[#dbe4ee] ${item.bgGradient} ${item.hoverBorder} ${item.hoverShadow} transition-[border-color,box-shadow,background-color] duration-300 overflow-hidden group ${item.cornerClass} ${item.orderClass} min-h-[195px] flex flex-col justify-between shadow-subtle z-10 hover:z-40 cursor-pointer will-change-transform`}
+            className={`relative rounded-2xl p-4 sm:p-5 border border-[#dbe4ee] ${item.bgGradient} ${item.hoverBorder} ${item.hoverShadow} transition-[border-color,box-shadow,background-color] duration-300 overflow-hidden group ${item.cornerClass} ${item.orderClass} min-h-[175px] flex flex-col justify-between shadow-subtle z-10 hover:z-40 cursor-pointer will-change-transform`}
           >
             {/* Top Color Accent Line */}
             <div
@@ -282,18 +282,6 @@ export default function StandardsInfographic({ valueProps = [] }) {
                 </p>
               )}
 
-              {/* Feature Chips */}
-              <div className="flex items-center gap-1.5 flex-wrap">
-                {item.chips.map((chip, cIdx) => (
-                  <span
-                    key={cIdx}
-                    className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#edf3f9]/70 text-[#0f2a4a] text-[9px] font-medium border border-[#dbe4ee]/60 group-hover:border-[#15b498]/30 transition-colors"
-                  >
-                    <span className="w-1 h-1 rounded-full" style={{ backgroundColor: item.themeColor }} />
-                    {chip}
-                  </span>
-                ))}
-              </div>
             </div>
 
             {/* Quality Checked Footer Tag */}

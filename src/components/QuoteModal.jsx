@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, CheckCircle2, AlertCircle, MessageSquare, Send } from 'lucide-react';
+import { X, CheckCircle2, AlertCircle, MessageSquare, Send, UploadCloud } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { company } from '../data/company';
 
@@ -12,12 +12,14 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     service: '',
     quantity: '250',
     deliveryDate: '',
-    message: ''
+    message: '',
+    artworkFileName: ''
   });
 
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedRef, setSubmittedRef] = useState(null);
+  const [isDragging, setIsDragging] = useState(false);
 
   useEffect(() => {
     if (initialProduct) {
@@ -105,6 +107,17 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
       `Hello Ganesha Enterprises,\nI am requesting a quote for:\n• Name: ${formData.fullName || 'Client'}\n• Category: ${formData.category}\n• Service: ${formData.service}\n• Quantity: ${formData.quantity}\n• Details: ${formData.message || 'Custom printing query'}`
     );
     window.open(`https://wa.me/919220905006?text=${text}`, '_blank');
+  };
+
+  const setArtworkFile = (file) => {
+    if (!file) return;
+    setFormData(prev => ({ ...prev, artworkFileName: file.name }));
+  };
+
+  const handleArtworkDrop = (event) => {
+    event.preventDefault();
+    setIsDragging(false);
+    setArtworkFile(event.dataTransfer.files?.[0]);
   };
 
   return (
@@ -262,8 +275,8 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 >
                   <option value="Printing Requirements">Printing Requirements</option>
                   <option value="Clothing, Caps & Bags">Clothing, Caps & Bags</option>
-                  <option value="Made by You & Stationery">Made by You & Stationery</option>
-                  <option value="Home, Drinkware & Gifts">Home, Drinkware & Gifts</option>
+                  <option value="Merchandise">Merchandise</option>
+                  <option value="Hampers">Hampers</option>
                   <option value="Signage, Awards & Large Format">Signage, Awards & Large Format</option>
                   <option value="Other Custom Work">Other Custom Work</option>
                 </select>
@@ -309,6 +322,28 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 }`}
               />
               {errors.message && <p className="text-xs text-red-500 mt-1 flex items-center gap-1"><AlertCircle className="w-3 h-3" />{errors.message}</p>}
+            </div>
+
+            <div
+              onDragOver={(event) => { event.preventDefault(); setIsDragging(true); }}
+              onDragLeave={() => setIsDragging(false)}
+              onDrop={handleArtworkDrop}
+              className={`rounded-2xl border-2 border-dashed px-4 py-5 text-center transition-colors ${isDragging ? 'border-[#15b498] bg-[#15b498]/10' : 'border-[#1f66a8] bg-white hover:bg-[#edf3f9]'}`}
+            >
+              <input
+                id="quote-artwork-upload"
+                type="file"
+                accept=".pdf,.ai,.eps,.psd,.zip"
+                className="sr-only"
+                onChange={(event) => setArtworkFile(event.target.files?.[0])}
+              />
+              <label htmlFor="quote-artwork-upload" className="cursor-pointer flex flex-col items-center gap-1.5">
+                <UploadCloud className="w-8 h-8 text-[#1f66a8]" />
+                <span className="text-sm font-semibold text-[#0f2a4a]">
+                  {formData.artworkFileName || 'Click or drag artwork files here (PDF, AI, EPS, PSD, ZIP)'}
+                </span>
+                <span className="text-xs text-[#56667a]">Up to 50MB. Vector artwork with 3mm bleed recommended.</span>
+              </label>
             </div>
 
             <div className="quote-form-actions pt-2 flex flex-row gap-2 items-center border-t border-[#dbe4ee]">

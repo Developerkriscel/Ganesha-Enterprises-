@@ -70,7 +70,7 @@ export default function ProductDetails({ onOpenQuote }) {
                   src={mainImage || product.image}
                   alt={product.name}
                   onError={(e) => { e.currentTarget.src = product.backupImage; }}
-                  className="w-full h-full object-cover object-center"
+                  className={`w-full h-full object-center ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
                 />
 
                 {product.badge && (
@@ -92,7 +92,7 @@ export default function ProductDetails({ onOpenQuote }) {
                     src={product.image}
                     alt={product.name}
                     onError={(e) => { e.currentTarget.src = product.backupImage; }}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
                   />
                 </button>
                 <button
@@ -104,7 +104,7 @@ export default function ProductDetails({ onOpenQuote }) {
                   <img
                     src={product.backupImage}
                     alt={product.name}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
                   />
                 </button>
               </div>
@@ -136,11 +136,7 @@ export default function ProductDetails({ onOpenQuote }) {
               </div>
 
               {/* Quick Spec Highlights */}
-              <div className="grid grid-cols-2 gap-4 p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee]">
-                <div>
-                  <span className="text-[10px] uppercase tracking-wider text-[#56667a] block">Minimum Order Batch</span>
-                  <span className="font-serif text-lg font-bold text-[#0f2a4a]">{product.moq}</span>
-                </div>
+              <div className="grid grid-cols-1 gap-4 p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee]">
                 <div>
                   <span className="text-[10px] uppercase tracking-wider text-[#56667a] block">Production SLA</span>
                   <span className="font-serif text-lg font-bold text-[#0f2a4a]">{product.turnaround}</span>

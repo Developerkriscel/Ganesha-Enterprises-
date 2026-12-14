@@ -8,13 +8,13 @@ export const services = [
     category: "Corporate Essentials",
     image: "/images/corporate-office-printing.png",
     referenceImg: "/images/corporate-office-printing.png",
-    description: "From UV printing and foiling on 350 GSM paper to refined letterheads, bill boxes, and log books, our corporate stationery sets a high standard for professional communication.",
+    description: "From UV printing and foiling on 350 GSM paper to refined letterheads, bill books, and log books, our corporate stationery sets a high standard for professional communication.",
     longDescription: "A great first impression begins with quality corporate stationery. Ganesha Enterprises creates custom business stationery for leading companies, consulting firms, legal practices, and corporate brands. We offer laser-guided cutting, raised spot UV, embossing, metallic foil stamping, and colored edges to give your stationery an executive finish.",
     deliverables: [
-      "Luxury Visiting Cards (Velvet / Matte, Metallic Foiled)",
+      "Luxury Visiting Cards (Velvet / Matte / Metallic Foiling)",
       "Letterheads & Envelopes",
       "Tri-fold & Bi-fold Corporate Presentation Folders",
-      "Carbonless Bill Books, Boxes & Spiral Pads",
+      "Carbonless Bill Books & Logbooks / Rigid Boxes / Spiral Pads",
       "Embossed Certificate & Award Folders",
       "Calendars & Paper Carry Bags"
     ],
@@ -65,13 +65,13 @@ export const services = [
     category: "Merchandise & Apparel",
     image: "/images/customized-corporate-merchandise.png",
     referenceImg: "/images/customized-corporate-merchandise.png",
-    description: "Curated welcome kits, embroidered polo shirts, double-wall vacuum flasks, ceramic mugs, and engraved brass pens that foster unshakeable brand pride.",
+    description: "Curated welcome kits, embroidered & printed polo shirts, double-wall vacuum flasks, ceramic mugs, and engraved brass pens that foster unshakeable brand pride.",
     longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by industry pioneers and major airlines, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
     deliverables: [
       "Custom Embroidered & Screen-Printed Polo T-Shirts",
       "Executive Onboarding Welcome Kits in Custom Rigid Boxes",
       "Double-Wall Insulated Flasks with Coffee Mugs",
-      "Hardbound Debossed Executive Planners & Vegan Leather Diaries",
+      "Hardbound Executive Planners & Vegan Leather Diaries",
       "Organic Canvas Tote Bags & Laptop Sleeves",
       "Laser-Engraved Metal Ballpoint Pens & USB Drives"
     ],

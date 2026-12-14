@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
 import { 
   Search, 
   Menu, 
@@ -22,6 +22,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
   const headerRef = useRef(null);
   const megaCloseTimer = useRef(null);
   const location = useLocation();
+  const navigate = useNavigate();
   const { t } = useLanguage();
 
   const isHome = location.pathname === '/';
@@ -103,7 +104,7 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
     { name: t('nav', 'home'), path: '/' },
     { name: t('nav', 'corporate'), path: '/services', hasMega: true, menuType: 'corporate' },
     { name: t('nav', 'wedding'), path: '/wedding-printing' },
-    { name: t('nav', 'products'), path: '/products', hasMega: true, menuType: 'products' },
+    { name: t('nav', 'products'), path: '/products?category=home-and-gifts', hasMega: true, menuType: 'products' },
     { name: t('nav', 'portfolio'), path: '/portfolio' },
     { name: t('nav', 'contact'), path: '/contact' },
   ];
@@ -150,9 +151,16 @@ export default function Navbar({ onOpenSearch, onOpenQuote }) {
                 >
                   <NavLink
                     to={link.path}
-                    onClick={link.hasMega && link.menuType !== 'corporate'
-                      ? (event) => handleMegaToggle(event, link.menuType)
-                      : undefined}
+                    onClick={link.menuType === 'products'
+                      ? (event) => {
+                          event.preventDefault();
+                          setMegaMenuOpen(false);
+                          setMegaMenuType(null);
+                          navigate(link.path);
+                        }
+                      : link.hasMega && link.menuType !== 'corporate'
+                        ? (event) => handleMegaToggle(event, link.menuType)
+                        : undefined}
                     className={({ isActive }) =>
                         `px-2 py-2 text-[11px] font-semibold whitespace-nowrap uppercase tracking-[0.08em] transition-all duration-200 inline-flex items-center gap-1 rounded-full cursor-pointer ${
                         isActive || (link.hasMega && megaMenuOpen && megaMenuType === link.menuType)

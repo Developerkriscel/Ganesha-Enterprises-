@@ -36,7 +36,7 @@ export const portfolioItems = [
   },
   {
     id: "ntpc-uniform-caps",
-    title: "NTPC Uniform Caps",
+    title: "Uniform Caps",
     client: "National Thermal Power Corporation (NTPC)",
     category: "Apparel & Uniforms",
     year: "2023",
@@ -75,7 +75,7 @@ export const portfolioItems = [
   },
   {
     id: "air-india-identity-badges",
-    title: "Air India Identity Badges",
+    title: "Identity Badges",
     client: "Air India / Air India Express",
     category: "Corporate Identity",
     year: "2024",

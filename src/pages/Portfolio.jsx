@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Eye, ArrowUpRight, Filter } from 'lucide-react';
+import { Eye, Filter } from 'lucide-react';
 import PageHero from '../components/PageHero';
 import BrandStrip from '../components/BrandStrip';
 import { portfolioItems, portfolioCategories } from '../data/portfolio';
@@ -80,27 +80,16 @@ export default function Portfolio({ onOpenLightbox, onOpenQuote }) {
 
                 {/* Details Area */}
                 <div className="p-4 sm:p-4.5 space-y-1.5 flex-grow flex flex-col justify-between bg-gradient-to-b from-white to-[#fafcff]">
-                  <div className="space-y-1">
+                  <div className="flex items-center justify-between gap-3">
                     <h3 
                       onClick={() => onOpenLightbox(item)}
-                      className="font-serif text-[15px] sm:text-base font-bold text-[#0f2a4a] group-hover:text-[#1f66a8] transition-colors cursor-pointer line-clamp-1 leading-snug"
+                      className="min-w-0 flex-1 font-serif text-[15px] sm:text-base font-bold text-[#0f2a4a] group-hover:text-[#1f66a8] transition-colors cursor-pointer line-clamp-1 leading-snug"
                     >
                       {tr(item.title)}
                     </h3>
-                  </div>
-
-                  <div className="pt-2.5 border-t border-[#edf3f9] flex items-center justify-between">
-                    <button
-                      onClick={() => onOpenLightbox(item)}
-                      className="text-[11px] font-bold text-[#0f2a4a] hover:text-[#1f66a8] inline-flex items-center gap-1 transition-colors cursor-pointer py-1 group/link"
-                    >
-                      <span>{tr('View Details')}</span>
-                      <ArrowUpRight className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform text-[#15b498]" />
-                    </button>
-
                     <button
                       onClick={() => onOpenQuote(item.title)}
-                      className="px-3 py-1 rounded-full bg-gradient-to-r from-[#1f66a8] to-[#15b498] hover:from-[#15b498] hover:to-[#1f66a8] text-white text-[10.5px] font-bold uppercase tracking-wider transition-all duration-300 shadow-xs hover:shadow-md hover:scale-105 active:scale-95 cursor-pointer"
+                      className="shrink-0 px-3 py-1 rounded-full bg-gradient-to-r from-[#1f66a8] to-[#15b498] hover:from-[#15b498] hover:to-[#1f66a8] text-white text-[10.5px] font-bold uppercase tracking-wider transition-all duration-300 shadow-xs hover:shadow-md hover:scale-105 active:scale-95 cursor-pointer"
                     >
                       {tr('Commission Similar')}
                     </button>

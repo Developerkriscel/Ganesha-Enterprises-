@@ -23,14 +23,18 @@ export default function PageHero({
   image = "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop",
   children
 }) {
+  const handleQuickQuote = () => {
+    window.dispatchEvent(new CustomEvent('open-quote-modal'));
+  };
+
   const { tr } = useLanguage();
   return (
     <section className="relative pt-32 pb-16 sm:pb-20 bg-gradient-to-b from-[#edf3f9] via-[#f7f9fc] to-[#f7f9fc] border-b border-[#dbe4ee] overflow-hidden">
       {/* Editorial Atmospheric Background Photo with Cream Gradient Overlay */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-        <img 
-          src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1600&auto=format&fit=crop" 
-          alt="Atelier Background" 
+        <img
+          src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1600&auto=format&fit=crop"
+          alt="Atelier Background"
           className="w-full h-full object-cover object-center opacity-20 filter saturate-50 contrast-125"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#edf3f9]/90 via-[#f7f9fc]/85 to-[#f7f9fc]"></div>
@@ -82,7 +86,7 @@ export default function PageHero({
 
             <div className="flex items-center gap-2.5 pt-1">
               <span className="h-[2px] w-12 bg-[#15b498] rounded-full"></span>
-              <span className="h-px w-6 bg-[#dbe4ee] rounded-full"></span>
+                <span className="h-px w-6 bg-[#dbe4ee] rounded-full"></span>
             </div>
 
             {subtitle && (
@@ -108,12 +112,19 @@ export default function PageHero({
             </div>
 
             {/* Layer 1: Editorial Craftsmanship Photo Peeking Directly Behind the Card */}
-            <div className="absolute -top-3 -right-3 -bottom-3 -left-3 sm:-top-4 sm:-right-4 sm:-bottom-4 sm:-left-4 rounded-[2rem] overflow-hidden -rotate-2 sm:-rotate-3 shadow-2xl border-2 border-[#15b498]/30 bg-[#0f2a4a] transition-all duration-700 ease-out group-hover:rotate-0 group-hover:scale-[1.02]">
-              <img 
-                src={image} 
-                alt="Production Printing Facility" 
-                className="w-full h-full object-cover opacity-80 group-hover:opacity-90 group-hover:scale-105 transition-all duration-700 ease-out"
-              />
+            <div className="absolute -top-4 -right-4 -bottom-4 -left-4 sm:-top-5 sm:-right-5 sm:-bottom-5 sm:-left-5 rounded-[2rem] overflow-hidden -rotate-2 sm:-rotate-3 shadow-2xl border-2 border-[#15b498]/30 bg-[#0f2a4a] transition-all duration-700 ease-out group-hover:rotate-0 group-hover:scale-[1.02]">
+              <video
+                className="w-full h-full object-contain bg-[#0f2a4a] opacity-95 group-hover:opacity-100 transition-opacity duration-700"
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                poster={image}
+                aria-label="Corporate printing studio video"
+              >
+                <source src="/videos/printing-studio-corporate.mp4" type="video/mp4" />
+              </video>
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/20"></div>
               
               {/* Top & Bottom Badges on the Photo Frame */}
@@ -127,7 +138,8 @@ export default function PageHero({
             </div>
 
             {/* Layer 2: Main Glassmorphic Atelier Hub Card in Front */}
-            <div className="relative bg-white/95 backdrop-blur-xl rounded-3xl p-6 sm:p-7 border border-white/80 shadow-2xl hover:border-[#15b498]/60 transition-all duration-500 overflow-hidden">
+            <div className="relative bg-transparent rounded-3xl p-6 sm:p-7 border border-transparent shadow-none transition-all duration-500 overflow-hidden">
+              <div className="relative z-20 lg:w-[52%] lg:ml-auto">
               
               {/* Shimmer sweep effect on hover */}
               <div className="absolute inset-0 pointer-events-none z-10 overflow-hidden">
@@ -135,13 +147,13 @@ export default function PageHero({
               </div>
 
               {/* Card Header: Live Plant Status & Swatch Strip */}
-              <div className="flex items-center justify-between pb-5 border-b border-[#e6edf5]">
+              <div className="hidden">
                 <div className="flex items-center gap-2">
                   <span className="relative flex h-2.5 w-2.5">
                     <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                     <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                   </span>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#0f2a4a]">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-white">
                     Studio Plant Active
                   </span>
                 </div>
@@ -157,64 +169,59 @@ export default function PageHero({
               </div>
 
               {/* Atelier Credentials Matrix */}
-              <div className="grid grid-cols-2 gap-3 py-5">
-                <div className="p-3.5 rounded-2xl bg-[#f7f9fc] border border-[#e6edf5] space-y-1 group/box hover:border-[#15b498]/40 transition-colors">
+              <div className="grid grid-cols-1 gap-2 py-4">
+                <div className="p-3 rounded-2xl bg-white/15 border border-white/30 space-y-1 group/box hover:border-[#15b498]/70 transition-colors">
                   <div className="flex items-center gap-1.5 text-[#1f66a8]">
                     <Palette className="w-4 h-4" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider">Latest Machine</span>
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-white">Latest Machine</span>
                   </div>
-                  <div className="text-xs font-bold text-[#0f2a4a]">Swiss Calibration</div>
-                  <div className="text-[10px] text-[#56667a]">Pantone® Matching</div>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-[#f7f9fc] border border-[#e6edf5] space-y-1 group/box hover:border-[#15b498]/40 transition-colors">
+                <div className="p-3 rounded-2xl bg-white/15 border border-white/30 space-y-1 group/box hover:border-[#15b498]/70 transition-colors">
                   <div className="flex items-center gap-1.5 text-[#1f66a8]">
                     <Clock className="w-4 h-4" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider">Fast Turnaround</span>
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-white">Fast Turnaround</span>
                   </div>
-                  <div className="text-xs font-bold text-[#0f2a4a]">24-48h Expedited</div>
-                  <div className="text-[10px] text-[#56667a]">Pan-India Logistics</div>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-[#f7f9fc] border border-[#e6edf5] space-y-1 group/box hover:border-[#15b498]/40 transition-colors">
+                <div className="p-3 rounded-2xl bg-white/15 border border-white/30 space-y-1 group/box hover:border-[#15b498]/70 transition-colors">
                   <div className="flex items-center gap-1.5 text-[#1f66a8]">
                     <ShieldCheck className="w-4 h-4" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider">Certified</span>
+                    <span className="text-xs font-bold text-white">1,000+ Verified Clients</span>
                   </div>
-                  <div className="text-xs font-bold text-[#0f2a4a]">MSME & ISO Standard</div>
-                  <div className="text-[10px] text-[#56667a]">Strict QA Inspection</div>
                 </div>
 
-                <div className="p-3.5 rounded-2xl bg-[#f7f9fc] border border-[#e6edf5] space-y-1 group/box hover:border-[#15b498]/40 transition-colors">
+                <div className="p-3 rounded-2xl bg-white/15 border border-white/30 space-y-1 group/box hover:border-[#15b498]/70 transition-colors">
                   <div className="flex items-center gap-1.5 text-[#1f66a8]">
                     <Award className="w-4 h-4" />
-                    <span className="text-[10px] font-bold uppercase tracking-wider">Production</span>
+                    <span className="text-xs font-bold text-white">Est. 2014 • Delhi</span>
                   </div>
-                  <div className="text-xs font-bold text-[#0f2a4a]">Est. 2014 • Delhi</div>
-                  <div className="text-[10px] text-[#56667a]">1,000+ Verified Clients</div>
                 </div>
               </div>
 
               {/* Direct Plant Manager Hotline Strip */}
-              <div className="pt-4 border-t border-[#e6edf5] flex items-center justify-between">
+              <div className="pt-3 border-t border-white/25 flex items-center justify-between">
                 <div>
-                  <div className="text-[10px] uppercase tracking-wider text-[#56667a] font-medium">Direct Facility Line:</div>
+                  <div className="text-[10px] uppercase tracking-wider text-white/75 font-medium">Call Now</div>
                   <a 
                     href={`tel:${company.contact.phone.replace(/[^0-9]/g, '')}`} 
-                    className="text-xs font-bold text-[#0f2a4a] hover:text-[#15b498] transition-colors inline-flex items-center gap-1 mt-0.5"
+                    className="text-xs font-bold text-white hover:text-[#15b498] transition-colors inline-flex items-center gap-1 mt-0.5"
                   >
                     <PhoneCall className="w-3 h-3 text-[#15b498]" />
                     <span>{company.contact.phoneDisplay}</span>
                   </a>
                 </div>
 
-                <Link
-                  to="/quote"
+                <button
+                  type="button"
+                  onClick={handleQuickQuote}
                   className="px-4 py-2 rounded-full bg-[#0f2a4a] text-white text-[11px] font-bold uppercase tracking-wider hover:bg-[#15b498] transition-all shadow-md hover:scale-105 active:scale-95 flex items-center gap-1.5 group/btn"
                 >
                   <span>Quick Quote</span>
                   <ArrowRight className="w-3 h-3 group-hover/btn:translate-x-0.5 transition-transform" />
-                </Link>
+                </button>
+              </div>
+
               </div>
 
             </div>

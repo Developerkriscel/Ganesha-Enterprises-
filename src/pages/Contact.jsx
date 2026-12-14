@@ -326,8 +326,8 @@ export default function Contact() {
                         >
                           <option value="Printing Requirements">Printing Requirements</option>
                           <option value="Clothing, Caps & Bags">Clothing, Caps & Bags</option>
-                          <option value="Made by You & Stationery">Made by You & Stationery</option>
-                          <option value="Home, Drinkware & Gifts">Home, Drinkware & Gifts</option>
+                          <option value="Merchandise">Merchandise</option>
+                          <option value="Hampers">Hampers</option>
                           <option value="Signage, Awards & More">Signage, Awards & More</option>
                         </select>
                       </div>

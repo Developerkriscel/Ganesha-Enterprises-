@@ -6,9 +6,27 @@ const corporateSections = [
   {
     title: 'Business Essentials',
     description: 'Corporate stationery, office printing, and everyday brand essentials.',
-    items: ['Visiting Cards', 'Posters & Marketing', 'Letterheads & Notebooks', 'Labels & Packaging', 'Stamps & Ink', 'Office Supplies']
+    items: [
+      'Visiting Cards',
+      'Posters & Marketing',
+      'Letterheads & Notebooks',
+      'Office Supplies',
+      'UV & Foiling Stickers / Cards',
+      'Paper Carry Bags',
+      'Booklets & Catalogues'
+    ]
   }
 ];
+
+const corporateItemPaths = {
+  'Visiting Cards': '/products?category=business-essentials&sub=Visiting%20Cards',
+  'Posters & Marketing': '/products?category=business-essentials&sub=Posters%20%26%20Marketing',
+  'Letterheads & Notebooks': '/products?category=business-essentials&sub=Letterheads%20%26%20Notebooks',
+  'Office Supplies': '/products?category=business-essentials&sub=Office%20Supplies',
+  'UV & Foiling Stickers / Cards': '/services/premium-finishing-embossing',
+  'Paper Carry Bags': '/services/custom-canvas-jute-polyester-bags',
+  'Booklets & Catalogues': '/services/books-photo-products'
+};
 
 export default function MegaMenu({ isOpen, menuType = 'products', onClose, onMouseEnter, onMouseLeave }) {
   if (!isOpen) return null;
@@ -27,7 +45,7 @@ export default function MegaMenu({ isOpen, menuType = 'products', onClose, onMou
           {menuType === 'corporate' ? corporateSections.map((section) => (
             <div key={section.title} className="max-w-[420px] space-y-1">
               <Link
-                to="/services"
+                to="/services/corporate-office-printing"
                 onClick={onClose}
                 className="font-serif text-base font-bold leading-tight text-[#0f2a4a] hover:text-[#1f66a8] hover:underline cursor-pointer transition-colors block border-b border-[#dbe4ee] pb-1"
               >
@@ -37,7 +55,7 @@ export default function MegaMenu({ isOpen, menuType = 'products', onClose, onMou
                 {section.items.map((item) => (
                   <li key={item}>
                     <Link
-                      to="/services/corporate-office-printing"
+                      to={corporateItemPaths[item] || '/services/corporate-office-printing'}
                       onClick={onClose}
                       className="hover:text-[#0f2a4a] hover:translate-x-1 inline-block transition-all"
                     >

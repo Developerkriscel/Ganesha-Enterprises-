@@ -54,7 +54,7 @@ export default function CategoryInfographic() {
     {
       step: '03',
       id: categoriesList[2]?.id || 'made-by-you',
-      name: categoriesList[2]?.name || 'Made by You & Stationery',
+      name: categoriesList[2]?.name || 'Merchandise',
       count: `${categoriesList[2]?.count || 5} Products Available`,
       description: categoriesList[2]?.description || 'Customized desk organizers, fine diaries, engraved pens, photo calendars, and corporate keepsakes.',
       color: '#eab308',
@@ -68,7 +68,7 @@ export default function CategoryInfographic() {
     {
       step: '04',
       id: categoriesList[3]?.id || 'home-and-gifts',
-      name: categoriesList[3]?.name || 'Home, Drinkware & Gifts',
+      name: categoriesList[3]?.name || 'Hampers',
       count: `${categoriesList[3]?.count || 5} Products Available`,
       description: categoriesList[3]?.description || 'Luxury employee welcome hampers, insulated thermal drinkware, ceramic mugs, and curated festive boxes.',
       color: '#65a30d',

@@ -45,7 +45,6 @@ import { Link } from 'react-router-dom';
 import { motion, useInView, useScroll, useTransform } from 'framer-motion';
 import {
   ArrowRight,
-  ArrowUpRight,
   CheckCircle2,
   Palette,
   Award,
@@ -625,7 +624,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                   return <div key={idx} className="group/item flex items-start gap-2.5 p-2 rounded-xl bg-white border border-[#dbe4ee] hover:border-[#15b498] hover:shadow-xs transition-all duration-300"><div className="w-7 h-7 rounded-lg bg-[#edf3f9] text-[#1f66a8] group-hover/item:bg-[#15b498] group-hover/item:text-white flex items-center justify-center shrink-0 transition-colors"><Icon className="w-3.5 h-3.5" /></div><div className="min-w-0"><div className="text-[11.5px] font-bold text-[#0f2a4a] group-hover/item:text-[#1f66a8] transition-colors line-clamp-1">{tr(item.title)}</div><div className="about-feature-desc text-[9.5px] text-[#7a8ba0] line-clamp-1">{tr(item.desc)}</div></div></div>;
                 })}
               </div>
-              <div className="grid grid-cols-3 gap-3 py-2 border-y border-[#edf3f9]"><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">14+ <span className="text-[#15b498] text-xs">Yrs</span></div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Heritage</div></div><div className="text-center sm:text-left border-x border-[#edf3f9] px-2 sm:px-0"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">1,000+</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Enterprises</div></div><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">99.8%</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">On-Time SLA</div></div></div>
+              <div className="grid grid-cols-3 gap-3 py-2 border-y border-[#edf3f9]"><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">12+ <span className="text-[#15b498] text-xs">Yrs</span></div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Heritage</div></div><div className="text-center sm:text-left border-x border-[#edf3f9] px-2 sm:px-0"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">1,000+</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Enterprises</div></div><div className="text-center sm:text-left"><div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">99.8%</div><div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">On-Time SLA</div></div></div>
               <div className="pt-0.5 flex items-center justify-center lg:justify-start gap-3"><Link to="/about" className="px-5 py-2 rounded-full bg-gradient-to-r from-[#0f2a4a] to-[#1f66a8] hover:from-[#15b498] hover:to-[#0f2a4a] text-white text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 shadow-sm inline-flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"><span>{tr('View Details')}</span><ArrowRight className="w-3.5 h-3.5" /></Link></div>
             </motion.div>
           </div>
@@ -760,7 +759,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
               <div className="grid grid-cols-3 gap-3 py-2 border-y border-[#edf3f9]">
                 <div className="text-center sm:text-left">
                   <div className="font-serif text-base sm:text-lg font-bold text-[#0f2a4a]">
-                    14+ <span className="text-[#15b498] text-xs">Yrs</span>
+                    12+ <span className="text-[#15b498] text-xs">Yrs</span>
                   </div>
                   <div className="text-[9.5px] uppercase font-bold tracking-wider text-[#7a8ba0]">Heritage</div>
                 </div>
@@ -908,25 +907,16 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
 
                   {/* Compact Content Body */}
                   <div className="p-4 sm:p-4.5 space-y-1.5 bg-gradient-to-b from-white to-[#fafcff]">
-                    <h3
-                      onClick={() => onOpenLightbox(item)}
-                      className="font-serif text-[15px] sm:text-base font-bold text-[#0f2a4a] group-hover:text-[#1f66a8] transition-colors cursor-pointer line-clamp-1 leading-snug"
-                    >
-                      {item.title}
-                    </h3>
-
-                    <div className="pt-2 border-t border-[#edf3f9] flex items-center justify-between">
-                      <button
-                        type="button"
+                    <div className="flex items-center justify-between gap-3">
+                      <h3
                         onClick={() => onOpenLightbox(item)}
-                        className="text-[11px] font-bold text-[#0f2a4a] hover:text-[#1f66a8] inline-flex items-center gap-1 cursor-pointer py-1 group/link transition-colors"
+                        className="min-w-0 flex-1 font-serif text-[15px] sm:text-base font-bold text-[#0f2a4a] group-hover:text-[#1f66a8] transition-colors cursor-pointer line-clamp-1 leading-snug"
                       >
-                        <span>{tr('View Details')}</span>
-                        <ArrowUpRight className="w-3.5 h-3.5 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 transition-transform text-[#15b498]" />
-                      </button>
+                        {item.title}
+                      </h3>
                       <button
                         onClick={() => onOpenQuote(item.title)}
-                        className="px-3 py-1 rounded-full bg-gradient-to-r from-[#1f66a8] to-[#15b498] hover:from-[#15b498] hover:to-[#1f66a8] text-white text-[10.5px] font-bold uppercase tracking-wider transition-all duration-300 shadow-xs hover:shadow-md hover:scale-105 active:scale-95 cursor-pointer"
+                        className="shrink-0 px-3 py-1 rounded-full bg-gradient-to-r from-[#1f66a8] to-[#15b498] hover:from-[#15b498] hover:to-[#1f66a8] text-white text-[10.5px] font-bold uppercase tracking-wider transition-all duration-300 shadow-xs hover:shadow-md hover:scale-105 active:scale-95 cursor-pointer"
                       >
                         Quote Similar
                       </button>
@@ -1018,107 +1008,18 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                   </p>
                 </div>
 
-                {quickSubmitted ? (
-                  <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    className="p-6 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3"
+                <div className="rounded-2xl border border-[#dbe4ee] bg-white p-6 sm:p-8 text-center">
+                  <p className="text-sm text-[#56667a] leading-relaxed max-w-lg mx-auto">
+                    Open the detailed inquiry form to share your project requirements, delivery details, and artwork files.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => onOpenQuote()}
+                    className="mt-5 inline-flex items-center justify-center px-8 py-3 rounded-xl bg-[#0f2a4a] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#15b498] transition-all shadow-md hover:scale-105 active:scale-95"
                   >
-                    <CheckCircle2 className="w-10 h-10 text-emerald-600 mx-auto" />
-                    <h4 className="font-serif text-xl font-bold text-[#0f2a4a]">Request Submitted Successfully</h4>
-                    <p className="text-xs text-[#56667a]">
-                      Thank you, <strong>{quickContact.name}</strong>. Your inquiry has been stored locally. You can also reach our plant manager directly on WhatsApp.
-                    </p>
-                    <button
-                      onClick={() => setQuickSubmitted(false)}
-                      className="px-5 py-2 rounded-full bg-[#0f2a4a] text-white text-xs font-semibold"
-                    >
-                      Submit Another Query
-                    </button>
-                  </motion.div>
-                ) : (
-                  <form onSubmit={handleQuickSubmit} className="home-quick-form space-y-4">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1">
-                          Full Name *
-                        </label>
-                        <input
-                          type="text"
-                          required
-                          value={quickContact.name}
-                          onChange={(e) => setQuickContact({ ...quickContact, name: e.target.value })}
-                          placeholder="e.g. Vikram Singhania"
-                          className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none transition-colors"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1">
-                          Mobile Number *
-                        </label>
-                        <input
-                          type="tel"
-                          required
-                          value={quickContact.phone}
-                          onChange={(e) => setQuickContact({ ...quickContact, phone: e.target.value })}
-                          placeholder="+91 92209 05006"
-                          className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none transition-colors"
-                        />
-                      </div>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1">
-                          Email Address
-                        </label>
-                        <input
-                          type="email"
-                          value={quickContact.email}
-                          onChange={(e) => setQuickContact({ ...quickContact, email: e.target.value })}
-                          placeholder="contact@company.com"
-                          className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none transition-colors"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1">
-                          Required Service
-                        </label>
-                        <select
-                          value={quickContact.service}
-                          onChange={(e) => setQuickContact({ ...quickContact, service: e.target.value })}
-                          className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none transition-colors"
-                        >
-                          {services.map(s => (
-                            <option key={s.id} value={s.title}>{s.title}</option>
-                          ))}
-                        </select>
-                      </div>
-                    </div>
-
-                    <div>
-                      <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1">
-                        Project Specifications & Quantity
-                      </label>
-                      <textarea
-                        rows={3}
-                        value={quickContact.message}
-                        onChange={(e) => setQuickContact({ ...quickContact, message: e.target.value })}
-                        placeholder="State your required quantity, target date, preferred paper stock, foil color, or custom apparel sizes..."
-                        className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none transition-colors"
-                      />
-                    </div>
-
-                    <div className="pt-2 flex flex-col sm:flex-row gap-3 items-center justify-between">
-                      <button
-                        type="submit"
-                        className="w-full sm:w-auto sm:ml-auto px-8 py-3 rounded-xl bg-[#0f2a4a] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#15b498] transition-all shadow-md hover:scale-105 active:scale-95"
-                      >
-                        Submit Inquiry
-                      </button>
-                    </div>
-                  </form>
-                )}
+                    Open Detailed Quote Form
+                  </button>
+                </div>
               </div>
             </motion.div>
 

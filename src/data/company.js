@@ -13,12 +13,12 @@ export const company = {
     whatsapp: "+919220905006",
     whatsappLink: "https://wa.me/919220905006?text=Hello%20Ganesha%20Enterprises%2C%20I%20would%20like%20to%20inquire%20about%20your%20premium%20printing%20and%20branding%20services.",
     address: {
-      line1: "Ground Floor, B191, Industrial Area Phase I",
-      line2: "Block C, Naraina Industrial Area Phase 1",
+      line1: "Ground Floor, B-191, Block C",
+      line2: "Naraina Industrial Area Phase 1",
       city: "Naraina, New Delhi",
       postalCode: "110028",
       country: "India",
-      full: "Ground Floor, B191, Industrial Area Phase I, Block C, Naraina Industrial Area Phase 1, Naraina, New Delhi, 110028"
+      full: "Ganesha Printing, Ground Floor, B-191, Block C, Naraina Industrial Area Phase 1, Naraina, New Delhi, 110028"
     },
     hours: "Monday – Saturday: 9:30 AM – 7:30 PM IST",
     mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.5029402518683!2d77.1352!3d28.6209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d032230113c23%3A0x6b2b73ec12b5b4!2sNaraina%20Industrial%20Area%20Phase%201%2C%20New%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000"

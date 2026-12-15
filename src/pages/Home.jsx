@@ -284,7 +284,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 className="pt-6 border-t border-white/15 grid grid-cols-3 gap-4 text-xs"
               >
                 <div>
-                  <div className="font-serif font-bold text-lg text-white"><AnimatedCounter target="15" suffix="+ Years" /></div>
+                  <div className="font-serif font-bold text-lg text-white"><AnimatedCounter target="12" suffix="+ Years" /></div>
                   <div className="text-[11px] text-white/50">Production Heritage</div>
                 </div>
                 <div>

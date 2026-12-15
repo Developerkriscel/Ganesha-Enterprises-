@@ -6,17 +6,17 @@ export const services = [
     shortTitle: "Office & Corporate Stationery",
     tagline: "Distinguished stationery that commands authority in every boardroom.",
     category: "Corporate Essentials",
-    image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/About/book-printing-banner-0.jpg",
-    description: "From debossed visiting cards on 450 GSM imported cotton board to gold-foiled letterheads and executive bill books, our corporate stationery sets the gold standard for executive communication.",
-    longDescription: "First impressions are etched in the tactile touch of your corporate identity. Ganesha Enterprises engineers bespoke business stationery for international conglomerates, consulting firms, legal practices, and luxury lifestyle brands. We offer laser-guided cutting, raised spot UV, blind debossing, hot stamping foil in metallic shades, and edge-coloring techniques that transform standard paper into brand artifacts.",
+    image: "/images/corporate-office-printing.png",
+    referenceImg: "/images/corporate-office-printing.png",
+    description: "From UV printing and foiling on 350 GSM paper to refined letterheads, bill books, and log books, our corporate stationery sets a high standard for professional communication.",
+    longDescription: "A great first impression begins with quality corporate stationery. Ganesha Enterprises creates custom business stationery for leading companies, consulting firms, legal practices, and corporate brands. We offer laser-guided cutting, raised spot UV, embossing, metallic foil stamping, and colored edges to give your stationery an executive finish.",
     deliverables: [
-      "Luxury Visiting Cards (Velvet Matte, Cotton Pulp, Metallic Foiled)",
-      "Executive Watermarked Letterheads & Envelopes",
+      "Luxury Visiting Cards (Velvet / Matte / Metallic Foiling)",
+      "Letterheads & Envelopes",
       "Tri-fold & Bi-fold Corporate Presentation Folders",
-      "Carbonless NCR Bill Books & Tax Invoices",
+      "Carbonless Bill Books & Logbooks / Rigid Boxes / Spiral Pads",
       "Embossed Certificate & Award Folders",
-      "Branded Corporate Desk Planners"
+      "Calendars & Paper Carry Bags"
     ],
     features: [
       "FSC-certified sustainable imported boards up to 600 GSM",
@@ -34,17 +34,18 @@ export const services = [
     shortTitle: "Marketing Collateral",
     tagline: "High-impact visual narratives designed to captivate and convert.",
     category: "Marketing",
-    image: "https://images.unsplash.com/photo-1542744094-3a31f272c490?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/About/marketing-strategy-planning-strategy-concept_53876-42950.jpg",
-    description: "Architecting high-converting promotional flyers, luxury brochures, lookbooks, and high-DPI posters that amplify product launches and marketing campaigns across pan-India channels.",
-    longDescription: "Great marketing collateral demands a harmony of chromatic vibrancy and tactile refinement. Whether launching an automobile marquee, an ultra-luxury real estate enclave, or a high-traffic retail showcase, our multi-head digital and high-speed offset lines produce photorealistic color depth, zero banding, and crisp micro-typography.",
+    image: "/images/marketing-promotional-printing.png",
+    referenceImg: "/images/marketing-promotional-printing.png",
+    description: "High-quality promotional flyers, brochures, product catalogs, and posters designed to support product launches and marketing campaigns across India.",
+    longDescription: "Effective marketing materials require sharp colors and premium finishes. Whether you are launching a new automotive brand, real estate project, or retail store, our modern digital and high-speed offset machines deliver vibrant colors and crystal-clear printing.",
     deliverables: [
-      "Stitched & Perfect-Bound Product Catalogs & Lookbooks",
+      "Perfect Binding Notepads & Books",
       "Premium Gloss / Matte Laminated Promotional Flyers",
-      "Architectural & Event Posters up to 1200 DPI",
-      "Accordian & Gate-fold Marketing Pamphlets",
-      "Point-of-Sale (POS) Danglers, Shelf-Talkers & Tent Cards",
-      "Die-cut Product Specification Sheets"
+      "Marketing Pamphlets",
+      "Point-of-Sale (POS) Danglers & Tent Cards",
+      "Die-Cut Product on Paper",
+      "Standees",
+      "ID Cards, Lanyards, Badges & Stickers"
     ],
     features: [
       "Spot gloss coatings that make visuals jump off the paper",
@@ -62,16 +63,16 @@ export const services = [
     shortTitle: "Custom Merchandise",
     tagline: "Wearable elegance and coveted everyday executive gear.",
     category: "Merchandise & Apparel",
-    image: "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/feature-5/Welcome_Kit.jpg",
-    description: "Curated welcome kits, embroidered polo shirts, double-wall vacuum flasks, ceramic matte mugs, and engraved brass pens that foster unshakeable brand pride.",
-    longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by aviation pioneers like Vistara and Air India, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
+    image: "/images/customized-corporate-merchandise.png",
+    referenceImg: "/images/customized-corporate-merchandise.png",
+    description: "Curated welcome kits, embroidered & printed polo shirts, double-wall vacuum flasks, ceramic mugs, and engraved brass pens that foster unshakeable brand pride.",
+    longDescription: "Our merchandise lab combines technical precision with retail-grade aesthetics. Trusted by industry pioneers and major airlines, our apparel uses combed breathable pique cotton, high-density German Madeira embroidery threads, and non-fading screen/DTF technology. For drinkware and accessories, we utilize 304 food-grade stainless steel with precision fiber-laser etching.",
     deliverables: [
       "Custom Embroidered & Screen-Printed Polo T-Shirts",
       "Executive Onboarding Welcome Kits in Custom Rigid Boxes",
-      "Double-Wall Insulated Vacuum Flasks with Thermal Cups",
-      "Hardbound Debossed Executive Planners & Vegan Leather Diaries",
-      "Heavyweight Organic Canvas Tote Bags & Laptop Sleeves",
+      "Double-Wall Insulated Flasks with Coffee Mugs",
+      "Hardbound Executive Planners & Vegan Leather Diaries",
+      "Organic Canvas Tote Bags & Laptop Sleeves",
       "Laser-Engraved Metal Ballpoint Pens & USB Drives"
     ],
     features: [
@@ -90,17 +91,16 @@ export const services = [
     shortTitle: "Packaging & Labels",
     tagline: "Unboxing moments engineered to rival the world's most iconic luxury houses.",
     category: "Packaging",
-    image: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/prodact/Corrugated-Boxes_Labels-_-Stickers_Category-image_1x1.jpeg",
-    description: "Rigid magnetic gift boxes, corrugated branded shipper cartons, metallized labels, hologram security seals, and bespoke cosmetic folding cartons.",
-    longDescription: "The packaging is the prologue of every customer experience. At Ganesha Enterprises, our packaging engineers create custom structural die-lines tailored to millimeter precision. Using rigid European greyboards, soft-touch velvet laminates, selective anti-scratch matte films, and bespoke pull-ribbons, we craft tactile unboxing journeys that enhance product value.",
+    image: "/images/luxury-packaging-service.png",
+    referenceImg: "/images/luxury-packaging-service.png",
+    description: "Rigid magnetic gift boxes, metallic labels, and custom packaging boxes, along with UV-printed and foil-finished stickers.",
+    longDescription: "Premium packaging creates an unforgettable unboxing experience for your clients. At Ganesha Enterprises, we design and produce custom rigid gift boxes, soft-touch matte boxes, and branded cartons with precision cutting to enhance your brand value.",
     deliverables: [
       "Rigid Magnetic-Closure Gift Boxes with Custom Foam Inserts",
-      "E-Commerce Heavy-Duty Corrugated Mailer Boxes",
-      "Waterproof & Oil-Resistant Metallized Roll Labels",
-      "Tamper-Evident Holographic Security Stickers",
-      "Cloth-Lined & Kraft Paper Courier Bags with Adhesive Strips",
-      "Luxury Shopping Bags with Grosgrain & Rope Handles"
+      "Corrugated Boxes",
+      "UV and Foil Paper Carry Bags & Customized Carry Bags",
+      "Cloth-Lined & Kraft Paper Courier Bags",
+      "Playing Cards with Boxes"
     ],
     features: [
       "Precision CNC CAD structural sample cutting before bulk runs",
@@ -112,14 +112,96 @@ export const services = [
     minQuantity: "100 Units"
   },
   {
+    id: "custom-canvas-jute-polyester-bags",
+    slug: "custom-canvas-jute-polyester-bags",
+    title: "Custom Canvas, Jute & Polyester Bags",
+    shortTitle: "Custom Promotional Bags",
+    tagline: "Reusable, practical bags designed to carry your brand everywhere.",
+    category: "Eco-Friendly Merchandise",
+    image: "/images/custom-bags-service.png",
+    referenceImg: "/images/custom-bags-service.png",
+    description: "Custom canvas, jute, and polyester bags made for corporate gifting, events, retail packaging, and everyday brand visibility.",
+    longDescription: "Create durable, reusable bags that combine practical design with a polished brand presence. We customize canvas totes, natural jute bags, and lightweight polyester bags with screen printing, heat transfer, and other finishing options for corporate campaigns, events, retail packaging, and employee gifting.",
+    deliverables: [
+      "Canvas Tote Bags with Customization",
+      "Natural Jute Promotional Bags",
+      "Custom Polyester Shopping & Event Bags",
+      "Screen-Printed and Heat-Transfer Branding",
+      "Reusable Corporate Gift and Welcome Bags"
+    ],
+    features: [
+      "Durable, reusable materials for everyday carrying",
+      "Custom branding in single- and multi-color finishes",
+      "Eco-conscious canvas and jute options",
+      "Production-ready samples before bulk manufacturing"
+    ],
+    turnaround: "5 – 7 Business Days Depending on Quantity",
+    minQuantity: "100 Units"
+  },
+  {
+    id: "plantable-recyclable-stationery",
+    slug: "plantable-recyclable-stationery",
+    title: "Plantable & Recyclable Stationery",
+    shortTitle: "Sustainable Stationery",
+    tagline: "Thoughtful paper products that grow with your brand.",
+    category: "Sustainable Printing",
+    image: "/images/plantable-recyclable-stationery.png",
+    referenceImg: "/images/plantable-recyclable-stationery.png",
+    description: "Plantable seed-paper and recyclable stationery designed for meaningful corporate communication, gifting, and sustainable events.",
+    longDescription: "Make every printed touchpoint more purposeful with plantable seed paper and responsibly sourced recyclable stationery. From notebooks and greeting cards to folders and event kits, we create sustainable paper products with a refined finish and reliable brand reproduction.",
+    deliverables: [
+      "Plantable Seed-Paper Greeting Cards and Tags",
+      "Recycled Paper Notebooks and Journals",
+      "Eco-Friendly Corporate Folders and Envelopes",
+      "Recyclable Business Cards and Event Invitations",
+      "Custom Sustainable Stationery Gift Sets"
+    ],
+    features: [
+      "Recycled and responsibly sourced paper options",
+      "Plantable paper embedded with seasonal seeds",
+      "Soy-based and water-based ink options",
+      "Custom sizes, finishes, and corporate branding"
+    ],
+    turnaround: "5-7 Business Days Depending on Quantity",
+    minQuantity: "100 Units"
+  },
+  {
+    id: "pharmaceutical-merchandise",
+    slug: "pharmaceutical-merchandise",
+    title: "Pharmaceutical Merchandise",
+    shortTitle: "Healthcare Merchandise",
+    tagline: "Professional promotional merchandise for healthcare brands and teams.",
+    category: "Healthcare Merchandise",
+    image: "/images/pharmaceutical-merchandise.png",
+    referenceImg: "/images/pharmaceutical-merchandise.png",
+    description: "Professional promotional merchandise for pharmaceutical companies, hospitals, clinics, medical conferences, and healthcare teams.",
+    longDescription: "Support healthcare communications with polished, practical merchandise designed for pharmaceutical and medical organizations. We produce branded lab coats, notebooks, tumblers, pens, ID holders, and conference kits with consistent color, durable materials, and professional finishing.",
+    deliverables: [
+      "Branded Lab Coats and Healthcare Apparel",
+      "Medical Conference Notebooks and Folders",
+      "Insulated Tumblers and Executive Pens",
+      "Custom ID Card Holders and Lanyards",
+      "Pharmaceutical Conference Gift Sets",
+      "Healthcare Team Welcome and Training Kits"
+    ],
+    features: [
+      "Professional healthcare-focused product selection",
+      "Consistent branding across multiple merchandise types",
+      "Durable materials for daily use and conferences",
+      "Quality checks for print, embroidery, and finishing"
+    ],
+    turnaround: "5-7 Business Days Depending on Quantity",
+    minQuantity: "50 Units"
+  },
+  {
     id: "large-format-event-printing",
     slug: "large-format-event-printing",
-    title: "Large Format & Event Printing",
-    shortTitle: "Large Format & Signage",
+    title: "Event Printing",
+    shortTitle: "Canvas & Jute Bags",
     tagline: "Colossal visual presence built for expo pavilions and architectural spaces.",
     category: "Signage & Display",
-    image: "https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/About/flex-printing-services-1696244803-7104957.jpg",
+    image: "/images/event-printing-service.png",
+    referenceImg: "/images/event-printing-service.png",
     description: "Transform public corridors, corporate headquarters, and high-stakes trade expos with seamless roll-up standees, backlit LED fabric lightboxes, and UV banners.",
     longDescription: "Visibility on a grand scale requires flawless structural stability and color permanence. Our wide-format facility operates high-capacity eco-solvent and UV flatbed plotters capable of printing up to 10-foot seamless widths. We deliver weather-proof, UV-resistant graphics on Korean vinyl, non-tear poly-canvas, and architectural acrylics.",
     deliverables: [
@@ -146,17 +228,14 @@ export const services = [
     shortTitle: "Books & Calendars",
     tagline: "Editorial storytelling preserved through heirloom-quality print craft.",
     category: "Editorial & Keepsakes",
-    image: "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/prodact/IN_Acrylic-photo-Calendar_Overview_01.jpeg",
-    description: "Hardbound coffee table books, executive desktop acrylic calendars, bespoke annual reports, and personalized photo albums crafted with archival fidelity.",
+    image: "/images/books-calendars-photo-products.png",
+    referenceImg: "/images/books-calendars-photo-products.png",
+    description: "Hardbound coffee table books, executive desktop acrylic calendars, custom corporate annual reports, and personalized photo albums with long-lasting print quality.",
     longDescription: "From corporate annual retrospectives to luxury hotel room compendiums, our bookbinding atelier treats print as timeless literature. We offer Swiss-bound layflat bindings, section-sewn hardcover binding, gold-gilded edges, and archival lustre paper stocks that render skin tones and architectural photography with photographic brilliance.",
     deliverables: [
-      "Hardcover Layflat Coffee Table Books & Retrospectives",
-      "Custom Acrylic & Wooden Stand Desk Calendars",
-      "Tri-Monthly Executive Wall Calendars with Spiral Binding",
-      "Annual Financial Reports with Thread-Sewn Perfect Binding",
-      "Commemorative Heritage Books for Institutions",
-      "Museum-Grade Canvas Gallery Wraps"
+      "Coffee Table Books",
+      "Custom Paper-Based & Wooden Desk Calendars",
+      "Wall Calendars with Spiral Binding"
     ],
     features: [
       "100% layflat 180° panoramic page spreads with no gutter cut",
@@ -171,26 +250,25 @@ export const services = [
     id: "premium-finishing-embossing",
     slug: "premium-finishing-embossing",
     title: "Premium Finishing & Special Effects",
-    shortTitle: "Finishing & Foiling",
+    shortTitle: "UV & Foiling",
     tagline: "The decisive micro-details that separate common prints from works of art.",
     category: "Specialized Craft",
-    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/prodact/IN_Standard-Visiting-Cards_Overview.jpeg",
-    description: "Tactile foil stamping, registered spot UV, multi-level 3D embossing, die-cutting, duplex and triplex paper bonding, and iridescent laser varnishing.",
+    image: "/images/premium-finishing-effects.png",
+    referenceImg: "/images/premium-finishing-effects.png",
+    description: "Gold and silver foil stamping, spot UV, 3D embossing, custom die-cutting, thick multi-layer paper bonding, and premium gloss coatings.",
     longDescription: "When an ordinary print won't suffice, our specialized finishing laboratory introduces multi-sensory dimension. By combining heat, pressure, and precision-etched brass dies, we create sculptural depths and gleaming metallic highlights that demand to be touched.",
     deliverables: [
-      "Hot Foil Stamping in Gold, Rose Gold, Silver, Holographic & Copper",
-      "Sculpted 3D Multi-Level Embossing and Debossing",
+      "Foil Finishing in Gold, Rose Gold, Silver & Copper",
+      "Sculpted Embossing and Debossing",
       "High-Build Raised Polymer Spot UV Varnishing",
-      "Triplex Edge-Colored Luxury Invitation Suites",
-      "Intricate Laser-Die Cutting for Lace & Geometric Patterns",
-      "Soft-Touch Velvet & Thermal Anti-Scratch Lamination"
+      "Laser-Die Cutting",
+      "Soft-Touch Velvet & Thermal Lamination"
     ],
     features: [
       "German-made brass embossing dies for micro-fine hairline details",
       "Registration precision accurate to within 0.1 millimeters",
       "Compatible across paper, leatherette, wood veneer, and acrylic",
-      "Instant tactile differentiation against mass-produced competitors"
+      "Instant visual impact and premium feel that stands out from competitors"
     ],
     turnaround: "2 – 3 Days Additional to Base Print",
     minQuantity: "100 Units"
@@ -198,21 +276,20 @@ export const services = [
   {
     id: "3d-design-and-printing",
     slug: "3d-design-and-printing",
-    title: "3D Design, Prototyping & Trophies",
-    shortTitle: "3D Design & Awards",
-    tagline: "Three-dimensional brand sculptures, prestige awards, and bespoke mementos.",
+    title: "Customized Mementos, Trophies & Medals",
+    shortTitle: "Custom Awards",
+    tagline: "Custom corporate trophies, prestige awards, and mementos.",
     category: "Architectural & 3D",
-    image: "https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop",
-    referenceImg: "https://ganeshaenterprises.in/assets/imgs/prodact/Awards_Photo-gifts_Category-image_1x1.jpeg",
-    description: "Crystal, acrylic, metal, and wooden corporate awards, 3D packaging prototypes, customized brand insignias, and bespoke executive mementos.",
+    image: "/images/custom-awards-2026.png",
+    referenceImg: "/images/custom-awards-2026.png",
+    description: "Crystal, acrylic, metal, and wooden corporate awards, 3D packaging samples, customized logos, and premium executive mementos.",
     longDescription: "Recognizing achievement and creating physical brand prototypes requires industrial artistry. Our 3D design studio handles end-to-end CAD rendering, precision laser cutting, CNC acrylic milling, and dimensional UV direct printing to build show-stopping trophies and spatial brand icons.",
     deliverables: [
-      "Custom Cut Optical Crystal & High-Transparency Acrylic Awards",
-      "Laser-Etched Natural Teakwood & Brass Corporate Plaques",
-      "Dimensional 3D Prototype Models for Packaging Validation",
-      "Custom Sculptural Medals with Branded Woven Ribbons",
-      "Architectural 3D Logo Crests for Executive Boardrooms",
-      "Custom Geometric Mementos for Annual Conclaves"
+      "Custom Crystal & Acrylic Awards",
+      "Laser-Etched Merchandise",
+      "Custom Medals with Branded Woven Ribbons",
+      "Custom Acrylic Stands & Mementos",
+      "Custom Trophies"
     ],
     features: [
       "Diamond-polished edges on imported virgin cast acrylic",

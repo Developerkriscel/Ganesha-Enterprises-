@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { 
-  Sparkles, 
   CheckCircle2, 
   Clock, 
   Package, 
@@ -71,7 +70,7 @@ export default function ProductDetails({ onOpenQuote }) {
                   src={mainImage || product.image}
                   alt={product.name}
                   onError={(e) => { e.currentTarget.src = product.backupImage; }}
-                  className="w-full h-full object-cover object-center"
+                  className={`w-full h-full object-center ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
                 />
 
                 {product.badge && (
@@ -93,7 +92,7 @@ export default function ProductDetails({ onOpenQuote }) {
                     src={product.image}
                     alt={product.name}
                     onError={(e) => { e.currentTarget.src = product.backupImage; }}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
                   />
                 </button>
                 <button
@@ -105,7 +104,7 @@ export default function ProductDetails({ onOpenQuote }) {
                   <img
                     src={product.backupImage}
                     alt={product.name}
-                    className="w-full h-full object-cover"
+                    className={`w-full h-full ${product.imageFit === 'contain' ? 'object-contain' : 'object-cover'}`}
                   />
                 </button>
               </div>
@@ -137,11 +136,7 @@ export default function ProductDetails({ onOpenQuote }) {
               </div>
 
               {/* Quick Spec Highlights */}
-              <div className="grid grid-cols-2 gap-4 p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee]">
-                <div>
-                  <span className="text-[10px] uppercase tracking-wider text-[#56667a] block">Minimum Order Batch</span>
-                  <span className="font-serif text-lg font-bold text-[#0f2a4a]">{product.moq}</span>
-                </div>
+              <div className="grid grid-cols-1 gap-4 p-5 rounded-2xl bg-[#f7f9fc] border border-[#dbe4ee]">
                 <div>
                   <span className="text-[10px] uppercase tracking-wider text-[#56667a] block">Production SLA</span>
                   <span className="font-serif text-lg font-bold text-[#0f2a4a]">{product.turnaround}</span>
@@ -163,11 +158,11 @@ export default function ProductDetails({ onOpenQuote }) {
                 </div>
               </div>
 
-              {/* Tactile Finishes Available */}
+              {/* Premium Finishes Available */}
               {product.finishes && (
                 <div className="space-y-3">
                   <h4 className="font-serif text-lg font-bold text-[#0f2a4a]">
-                    Available Tactile Finishes
+                    Available Premium Finishes
                   </h4>
                   <div className="flex flex-wrap gap-2">
                     {product.finishes.map((f, i) => (
@@ -188,18 +183,17 @@ export default function ProductDetails({ onOpenQuote }) {
                   onClick={() => onOpenQuote(product.name)}
                   className="flex-1 py-4 rounded-full bg-[#0f2a4a] hover:bg-[#15b498] text-white font-bold text-xs uppercase tracking-wider transition-all duration-300 shadow-md flex items-center justify-center gap-2"
                 >
-                  <Sparkles className="w-4 h-4" />
                   <span>Request Custom Quote</span>
                 </button>
 
                 <a
-                  href={`https://wa.me/919650044234?text=Hello%20Ganesha%20Enterprises%2C%20I%20want%20to%20inquire%20about%20${encodeURIComponent(product.name)}`}
+                  href={`https://wa.me/919220905006?text=Hello%20Ganesha%20Enterprises%2C%20I%20want%20to%20inquire%20about%20${encodeURIComponent(product.name)}`}
                   target="_blank"
                   rel="noreferrer"
                   className="py-4 px-6 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white font-semibold text-xs flex items-center justify-center gap-2 shadow-sm transition-colors"
                 >
                   <MessageSquare className="w-4 h-4" />
-                  <span>WhatsApp Query</span>
+                  <span>WhatsApp Us</span>
                 </a>
               </div>
             </div>

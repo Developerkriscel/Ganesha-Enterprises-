@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, CheckCircle2, AlertCircle, MessageSquare, Send, Sparkles } from 'lucide-react';
+import { X, CheckCircle2, AlertCircle, MessageSquare, Send, UploadCloud } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { company } from '../data/company';
 
@@ -8,23 +8,22 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     fullName: '',
     email: '',
     phone: '',
-    category: 'Business Essentials',
-    service: 'Corporate & Office Printing',
+    category: 'Printing Requirements',
+    service: '',
     quantity: '250',
     deliveryDate: '',
-    message: ''
+    message: '',
+    artworkFileName: ''
   });
 
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedRef, setSubmittedRef] = useState(null);
+  const [isDragging, setIsDragging] = useState(false);
 
   useEffect(() => {
     if (initialProduct) {
       setFormData(prev => ({ ...prev, message: `Inquiry regarding: ${initialProduct}` }));
-    }
-    if (initialService) {
-      setFormData(prev => ({ ...prev, service: initialService }));
     }
   }, [initialProduct, initialService]);
 
@@ -58,7 +57,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     } else {
       const cleanPhone = formData.phone.replace(/[^0-9]/g, '');
       if (cleanPhone.length < 10 || !/^[6-9]\d{9}$/.test(cleanPhone.slice(-10))) {
-        newErrors.phone = 'Please enter a valid 10-digit Indian mobile number (e.g., 9650044234).';
+        newErrors.phone = 'Please enter a valid 10-digit Indian mobile number (e.g., 9220905006).';
       }
     }
     if (!formData.message.trim()) {
@@ -107,35 +106,45 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
     const text = encodeURIComponent(
       `Hello Ganesha Enterprises,\nI am requesting a quote for:\n• Name: ${formData.fullName || 'Client'}\n• Category: ${formData.category}\n• Service: ${formData.service}\n• Quantity: ${formData.quantity}\n• Details: ${formData.message || 'Custom printing query'}`
     );
-    window.open(`https://wa.me/919650044234?text=${text}`, '_blank');
+    window.open(`https://wa.me/919220905006?text=${text}`, '_blank');
+  };
+
+  const setArtworkFile = (file) => {
+    if (!file) return;
+    setFormData(prev => ({ ...prev, artworkFileName: file.name }));
+  };
+
+  const handleArtworkDrop = (event) => {
+    event.preventDefault();
+    setIsDragging(false);
+    setArtworkFile(event.dataTransfer.files?.[0]);
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-md overflow-y-auto animate-fadeIn">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-2 sm:p-4 bg-black/60 backdrop-blur-md overflow-y-auto animate-fadeIn">
       <div 
-        className="w-full max-w-2xl bg-[#f7f9fc] rounded-3xl shadow-2xl border border-[#dbe4ee] overflow-hidden my-8"
+        className="quote-modal-shell w-[calc(100vw-2rem)] max-w-2xl max-h-[calc(100dvh-2rem)] sm:w-full sm:max-h-[90vh] bg-[#f7f9fc] rounded-2xl sm:rounded-3xl shadow-2xl border border-[#dbe4ee] overflow-y-auto my-5 sm:my-8"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-center justify-between px-8 py-6 bg-white border-b border-[#dbe4ee]">
+        <div className="quote-modal-header flex items-start justify-between gap-2 px-3 py-3 sm:gap-3 sm:px-8 sm:py-6 bg-white border-b border-[#dbe4ee]">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#edf3f9] text-[#1f66a8] text-xs font-semibold uppercase tracking-wider mb-1">
-              <Sparkles className="w-3.5 h-3.5" />
+            <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#edf3f9] text-[#1f66a8] text-[10px] sm:text-xs font-semibold uppercase tracking-wider mb-1">
               Direct Studio Inquiries
             </div>
-            <h3 className="font-serif text-2xl font-bold text-[#0f2a4a]">Request an Executive Proposal</h3>
+            <h3 className="font-serif text-lg sm:text-2xl font-bold text-[#0f2a4a] leading-tight">Request an Executive Proposal</h3>
             <p className="text-xs text-[#56667a] mt-0.5">Custom specifications • Rapid proofing • Pan-India logistics</p>
           </div>
           <button
             onClick={onClose}
             className="p-2 text-[#56667a] hover:text-[#0f2a4a] hover:bg-[#edf3f9] rounded-full transition-colors"
           >
-            <X className="w-5 h-5" />
+            <X className="w-4 h-4 sm:w-5 sm:h-5" />
           </button>
         </div>
 
         {submittedRef ? (
-          <div className="p-8 text-center space-y-6 bg-white">
+          <div className="p-4 sm:p-8 text-center space-y-6 bg-white">
             <div className="w-16 h-16 mx-auto rounded-full bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600">
               <CheckCircle2 className="w-9 h-9" />
             </div>
@@ -143,7 +152,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
               <span className="text-xs uppercase tracking-widest font-semibold text-[#1f66a8]">Reference #{submittedRef}</span>
               <h4 className="font-serif text-2xl font-bold text-[#0f2a4a]">Proposal Request Recorded</h4>
               <p className="text-sm text-[#56667a] max-w-md mx-auto">
-                Thank you, <strong>{formData.fullName}</strong>. Your project specifications have been logged securely. Our senior print architect at the Naraina plant will review your substrate and color specifications.
+                Thank you, <strong>{formData.fullName}</strong>. Your project inquiry has been received. Our printing team at the Naraina plant will review your material and color specifications.
               </p>
             </div>
 
@@ -173,7 +182,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#25D366] text-white font-semibold text-sm hover:bg-[#20ba5a] transition-all shadow-md"
               >
                 <MessageSquare className="w-4 h-4" />
-                Fast-Track on WhatsApp (+91 96500 44234)
+                WhatsApp Us
               </button>
               <button
                 type="button"
@@ -185,7 +194,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
             </div>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className="p-8 space-y-5">
+          <form onSubmit={handleSubmit} className="quote-form p-3 sm:p-8 space-y-3 sm:space-y-5">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
@@ -231,7 +240,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                     type="tel"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="96500 44234"
+                placeholder="92209 05006"
                     className={`w-full pl-12 pr-4 py-2.5 rounded-xl bg-white border text-sm text-[#0f2a4a] focus:outline-none transition-colors ${
                       errors.phone ? 'border-red-400 focus:border-red-500' : 'border-[#dbe4ee] focus:border-[#1f66a8]'
                     }`}
@@ -264,12 +273,12 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                   onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                   className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-sm text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
                 >
-                  <option value="Business Essentials">Business Essentials</option>
+                  <option value="Printing Requirements">Printing Requirements</option>
                   <option value="Clothing, Caps & Bags">Clothing, Caps & Bags</option>
-                  <option value="Made by You & Stationery">Made by You & Stationery</option>
-                  <option value="Home, Drinkware & Gifts">Home, Drinkware & Gifts</option>
+                  <option value="Merchandise">Merchandise</option>
+                  <option value="Hampers">Hampers</option>
                   <option value="Signage, Awards & Large Format">Signage, Awards & Large Format</option>
-                  <option value="Other Bespoke Work">Other Bespoke Work</option>
+                  <option value="Other Custom Work">Other Custom Work</option>
                 </select>
               </div>
 
@@ -277,20 +286,13 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
                 <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
                   Required Service
                 </label>
-                <select
+                <input
+                  type="text"
                   value={formData.service}
                   onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                   className="w-full px-4 py-2.5 rounded-xl bg-white border border-[#dbe4ee] text-sm text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
-                >
-                  <option value="Corporate & Office Printing">Corporate & Office Printing</option>
-                  <option value="Marketing & Promotional Printing">Marketing & Promotional Printing</option>
-                  <option value="Customized Corporate Merchandise">Customized Corporate Merchandise</option>
-                  <option value="Luxury Packaging & Custom Labels">Luxury Packaging & Custom Labels</option>
-                  <option value="Large Format & Event Printing">Large Format & Event Printing</option>
-                  <option value="Books, Calendars & Fine Photo">Books, Calendars & Fine Photo</option>
-                  <option value="Premium Finishing & Foil Stamping">Premium Finishing & Foil Stamping</option>
-                  <option value="3D Design & Precision Awards">3D Design & Precision Awards</option>
-                </select>
+                  placeholder="Enter required service"
+                />
               </div>
             </div>
 
@@ -308,7 +310,7 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
 
             <div>
               <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
-                Project Details & Substrate Notes <span className="text-red-500">*</span>
+                Project Details & Material Notes <span className="text-red-500">*</span>
               </label>
               <textarea
                 rows={3}
@@ -322,20 +324,42 @@ export default function QuoteModal({ isOpen, onClose, initialProduct = '', initi
               {errors.message && <p className="text-xs text-red-500 mt-1 flex items-center gap-1"><AlertCircle className="w-3 h-3" />{errors.message}</p>}
             </div>
 
-            <div className="pt-2 flex flex-col sm:flex-row gap-3 items-center justify-between border-t border-[#dbe4ee]">
+            <div
+              onDragOver={(event) => { event.preventDefault(); setIsDragging(true); }}
+              onDragLeave={() => setIsDragging(false)}
+              onDrop={handleArtworkDrop}
+              className={`rounded-2xl border-2 border-dashed px-4 py-5 text-center transition-colors ${isDragging ? 'border-[#15b498] bg-[#15b498]/10' : 'border-[#1f66a8] bg-white hover:bg-[#edf3f9]'}`}
+            >
+              <input
+                id="quote-artwork-upload"
+                type="file"
+                accept=".pdf,.ai,.eps,.psd,.zip"
+                className="sr-only"
+                onChange={(event) => setArtworkFile(event.target.files?.[0])}
+              />
+              <label htmlFor="quote-artwork-upload" className="cursor-pointer flex flex-col items-center gap-1.5">
+                <UploadCloud className="w-8 h-8 text-[#1f66a8]" />
+                <span className="text-sm font-semibold text-[#0f2a4a]">
+                  {formData.artworkFileName || 'Click or drag artwork files here (PDF, AI, EPS, PSD, ZIP)'}
+                </span>
+                <span className="text-xs text-[#56667a]">Up to 50MB. Vector artwork with 3mm bleed recommended.</span>
+              </label>
+            </div>
+
+            <div className="quote-form-actions pt-2 flex flex-row gap-2 items-center border-t border-[#dbe4ee]">
               <button
                 type="button"
                 onClick={handleWhatsAppRedirect}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-[#25D366]/40 text-[#128C7E] bg-white hover:bg-[#25D366]/10 text-xs font-semibold transition-all"
+                className="flex-1 min-w-0 inline-flex items-center justify-center gap-1 px-2 py-2 rounded-xl border border-[#25D366]/40 text-[#128C7E] bg-white hover:bg-[#25D366]/10 text-[10px] sm:text-xs font-semibold transition-all"
               >
                 <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                WhatsApp Inquiry (+91 96500 44234)
+                <span>WhatsApp Us</span>
               </button>
 
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-[#0f2a4a] text-white hover:bg-[#15b498] text-xs font-semibold uppercase tracking-wider transition-all duration-300 disabled:opacity-50"
+                className="flex-1 min-w-0 inline-flex items-center justify-center gap-1 px-2 py-2 rounded-xl bg-[#0f2a4a] text-white hover:bg-[#15b498] text-[10px] sm:text-xs font-semibold uppercase tracking-wider transition-all duration-300 disabled:opacity-50"
               >
                 {isSubmitting ? (
                   <span>Processing...</span>

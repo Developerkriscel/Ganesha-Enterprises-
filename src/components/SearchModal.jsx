@@ -105,7 +105,7 @@ export default function SearchModal({ isOpen, onClose }) {
             <div className="text-center py-10 space-y-3">
               <p className="text-sm font-medium text-[#56667a] tracking-wide uppercase">Quick Suggestions</p>
               <div className="flex flex-wrap gap-2 justify-center max-w-md mx-auto">
-                {['Visiting Cards', 'Employee Welcome Kit', 'Polo T-Shirts', 'Acrylic Calendars', 'Luxury Packaging', 'Vistara Uniforms'].map((term) => (
+                {['Visiting Cards', 'Employee Welcome Kit', 'Polo T-Shirts', 'Acrylic Calendars', 'Luxury Packaging', 'Corporate Uniforms'].map((term) => (
                   <button
                     key={term}
                     onClick={() => setQuery(term)}

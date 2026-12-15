@@ -22,7 +22,7 @@ src/
 │   ├── Footer.jsx       # Editorial luxury footer with authentic contacts
 │   ├── MegaMenu.jsx     # Dropdown category navigation & featured preview
 │   ├── PageHero.jsx     # Dynamic editorial page hero banner
-│   ├── BrandStrip.jsx   # Infinite marquee of real brand partners (Vistara, NTPC, Air India, etc.)
+│   ├── BrandStrip.jsx   # Infinite marquee of real brand partners (NTPC, Air India, etc.)
 │   ├── ProductCard.jsx  # High-end product card with quote/specs trigger
 │   ├── ServiceCard.jsx  # Interactive capability card with deliverables list
 │   ├── QuoteModal.jsx   # Validated RFQ modal with localStorage persistence
@@ -36,7 +36,7 @@ src/
 │   ├── ServiceDetails.jsx# Dynamic service specifications & capabilities
 │   ├── Products.jsx     # Filterable catalog (5 categories, live search, sort)
 │   ├── ProductDetails.jsx# Zoomable imagery, specs table & finish options
-│   ├── Portfolio.jsx    # Real client case files (Vistara, NTPC, Radisson, Awfis)
+│   ├── Portfolio.jsx    # Real client case files (NTPC, Radisson, Awfis)
 │   ├── Blogs.jsx        # Master print journal & editorial essays
 │   ├── BlogDetails.jsx  # Long-form article with key takeaways & author bio
 │   ├── Contact.jsx      # Plant location, hotline, validated form & Google Map

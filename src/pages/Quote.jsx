@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { 
-  Sparkles, 
   Send, 
   CheckCircle2, 
   AlertCircle, 
@@ -12,17 +11,18 @@ import {
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import PageHero from '../components/PageHero';
-import { services } from '../data/services';
 import { productCategories } from '../data/products';
 import { company } from '../data/company';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function Quote() {
+  const { tr } = useLanguage();
   const [formData, setFormData] = useState({
     fullName: '',
     email: '',
     phone: '',
     companyName: '',
-    category: 'Business Essentials',
+    category: 'Printing Requirements',
     service: 'Corporate & Office Printing',
     quantity: '500',
     paperGSM: '350 GSM Art Board',
@@ -96,7 +96,7 @@ export default function Quote() {
     const text = encodeURIComponent(
       `Hello Ganesha Enterprises,\nI am requesting a formal quote from your quote calculator:\n• Client: ${formData.fullName}\n• Company: ${formData.companyName || 'Corporate Client'}\n• Service: ${formData.service}\n• Substrate: ${formData.paperGSM} (${formData.finish})\n• Quantity: ${formData.quantity}\n• Notes: ${formData.message}`
     );
-    window.open(`https://wa.me/919650044234?text=${text}`, '_blank');
+    window.open(`https://wa.me/919220905006?text=${text}`, '_blank');
   };
 
   const handleFileChange = (e) => {
@@ -109,17 +109,17 @@ export default function Quote() {
   return (
     <div>
       <PageHero
-        badge="Executive RFQ"
+        badge="Get a Quote"
         title="Request a Detailed"
         highlight="Project Estimation"
-        subtitle="Specify paper substrates, tactile foil finishes, apparel embroidery, or large-format installations with our senior print estimators."
+        subtitle="Specify your paper choices, gold/silver foil finishes, t-shirt embroidery, or signage requirements to get a quick quote from our team."
         breadcrumbs={[{ name: 'Request a Quote' }]}
       />
 
-      <section className="py-20 bg-[#f7f9fc]">
+      <section id="quote-form" className="py-20 bg-[#f7f9fc]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="bg-white rounded-3xl p-8 sm:p-12 border border-[#dbe4ee] shadow-xl">
+          <div className="quote-page-card bg-white rounded-3xl p-4 sm:p-12 border border-[#dbe4ee] shadow-xl">
             {submittedId ? (
               <div className="text-center py-10 space-y-6">
                 <CheckCircle2 className="w-16 h-16 text-emerald-600 mx-auto" />
@@ -145,7 +145,7 @@ export default function Quote() {
                     <span className="font-semibold">{formData.service}</span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-[#56667a]">Substrate & Finish:</span>
+                    <span className="text-[#56667a]">Paper & Finish:</span>
                     <span className="font-semibold">{formData.paperGSM} • {formData.finish}</span>
                   </div>
                   <div className="flex justify-between">
@@ -166,7 +166,7 @@ export default function Quote() {
                     className="px-8 py-3.5 rounded-full bg-[#25D366] text-white font-semibold text-xs uppercase tracking-wider flex items-center justify-center gap-2 hover:bg-[#20ba5a] transition-all"
                   >
                     <MessageSquare className="w-4 h-4" />
-                    <span>Inquire via WhatsApp</span>
+                    <span>WhatsApp Us</span>
                   </button>
                   <button
                     onClick={() => setSubmittedId(null)}
@@ -177,7 +177,7 @@ export default function Quote() {
                 </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-8">
+              <form onSubmit={handleSubmit} className="quote-page-form space-y-8">
                 
                 {/* Step 1: Client Information */}
                 <div>
@@ -240,7 +240,7 @@ export default function Quote() {
                           type="tel"
                           value={formData.phone}
                           onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                          placeholder="96500 44234"
+                          placeholder="92209 05006"
                           className={`w-full pl-12 pr-4 py-2.5 rounded-xl bg-[#f7f9fc] border text-xs text-[#0f2a4a] focus:outline-none ${
                             errors.phone ? 'border-red-400' : 'border-[#dbe4ee] focus:border-[#1f66a8]'
                           }`}
@@ -261,20 +261,18 @@ export default function Quote() {
                       <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
                         Primary Division
                       </label>
-                      <select
+                      <input
+                        type="text"
                         value={formData.service}
                         onChange={(e) => setFormData({ ...formData, service: e.target.value })}
                         className="w-full px-4 py-2.5 rounded-xl bg-[#f7f9fc] border border-[#dbe4ee] text-xs text-[#0f2a4a] focus:border-[#1f66a8] focus:outline-none"
-                      >
-                        {services.map(s => (
-                          <option key={s.id} value={s.title}>{s.title}</option>
-                        ))}
-                      </select>
+                        placeholder="Enter required service"
+                      />
                     </div>
 
                     <div>
                       <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
-                        Preferred Paper / Substrate
+                        Preferred Paper / Material
                       </label>
                       <select
                         value={formData.paperGSM}
@@ -293,7 +291,7 @@ export default function Quote() {
 
                     <div>
                       <label className="block text-xs font-semibold uppercase tracking-wider text-[#0f2a4a] mb-1.5">
-                        Artisanal Finish
+                        Special Finish
                       </label>
                       <select
                         value={formData.finish}
@@ -390,7 +388,7 @@ export default function Quote() {
                       className="flex-1 sm:flex-none px-5 py-3.5 rounded-xl bg-white border border-[#25D366] text-[#128C7E] font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-[#25D366]/10 transition-colors"
                     >
                       <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                      <span>WhatsApp RFQ</span>
+                      <span>WhatsApp Us</span>
                     </button>
 
                     <button
@@ -400,7 +398,7 @@ export default function Quote() {
                     >
                       {isSubmitting ? <span>Calculating...</span> : <>
                         <Send className="w-3.5 h-3.5" />
-                        <span>Submit Project RFQ</span>
+                        <span>{tr('Submit Project RFQ')}</span>
                       </>}
                     </button>
                   </div>

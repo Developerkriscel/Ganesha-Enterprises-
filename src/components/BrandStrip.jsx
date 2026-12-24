@@ -31,11 +31,11 @@ export default function BrandStrip({ title = "Trusted by Over 1,000+ Corporate &
 
       {/* Infinite Horizontal Marquee */}
       <div className="relative w-full overflow-hidden mask-gradient1-x py-2">
-        <div className="flex w-max items-center gap-14 sm:gap-18 animate-marquee hover:[animation-play-state:paused] py-2">
+        <div className="flex w-max items-center gap-6 sm:gap-8 animate-marquee hover:[animation-play-state:paused] py-2">
           {logos.map((client, index) => (
             <div
               key={`${client.name}-${index}`}
-              className="flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer px-3 relative hover:z-20"
+              className="flex flex-col items-center justify-center transition-all duration-300 group cursor-pointer px-1.5 sm:px-2 relative hover:z-20"
             >
               <div className="h-12 sm:h-14 px-3 sm:px-4 flex items-center justify-center rounded-xl bg-[#f7f9fc] border border-[#e6edf5] group-hover:bg-white group-hover:border-[#15b498] group-hover:shadow-[0_14px_28px_-6px_rgba(21,180,152,0.32),0_6px_12px_-4px_rgba(31,102,168,0.18)] group-hover:scale-115 sm:group-hover:scale-120 group-hover:-translate-y-1.5 transition-all duration-300 ease-out">
                 <img

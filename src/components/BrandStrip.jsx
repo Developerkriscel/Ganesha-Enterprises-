@@ -63,7 +63,7 @@ export default function BrandStrip({ title = "Trusted by Over 1,000+ Corporate &
           100% { transform: translateX(-50%); }
         }
         .animate-marquee {
-          animation: marquee 20s linear infinite;
+          animation: marquee 32s linear infinite;
         }
         .mask-gradient-x {
           mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);

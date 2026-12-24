@@ -62,7 +62,12 @@ export const company = {
     { name: "Air India Express", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/Air_India_Express-Logo.png", role: "Merchandise & Collateral" },
     { name: "Khan Academy", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/Khan_Academy_logo.png", role: "Educational Media & Materials" },
     { name: "Netcracker", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/Netcracker_Technology_logo.png", role: "Tech Welcome Kits & Kits" },
-    { name: "SIG Holding", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/SIG_Holding_logo.png", role: "Executive Packaging" }
+    { name: "SIG Holding", logo: "https://ganeshaenterprises.in/assets/imgs/Our%20Clients/SIG_Holding_logo.png", role: "Executive Packaging" },
+    { name: "Orbit", logo: "/images/clients/orbit.png", role: "Corporate Partner" },
+    { name: "Sitarra & Co", logo: "/images/clients/sitarra-and-co.png", role: "Corporate Partner" },
+    { name: "Vishal Jewels", logo: "/images/clients/vishal-jewels.png", role: "Corporate Partner" },
+    { name: "Keystone Building Concepts", logo: "/images/clients/keystone-building-concepts.png", role: "Corporate Partner" },
+    { name: "The Gift Academy", logo: "/images/clients/the-gift-academy.png", role: "Corporate Partner" }
   ]
 };
 

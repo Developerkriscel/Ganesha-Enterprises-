@@ -9,7 +9,7 @@ export const blogs = [
     readTime: "6 min read",
     category: "Brand Strategy",
     author: {
-      name: "Vineet Sharma",
+      name: "Vineet Gupta",
       role: "Founder & Creative Director",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },
@@ -32,7 +32,7 @@ export const blogs = [
       {
         type: "quote",
         text: "Weight in the hand equals substance in the mind. If your collateral feels disposable, your client subconsciously views your offering as disposable.",
-        author: "Vineet Sharma, Ganesha Enterprises"
+        author: "Vineet Gupta, Ganesha Enterprises"
       },
       {
         type: "heading",
@@ -62,7 +62,7 @@ export const blogs = [
     readTime: "7 min read",
     category: "Merchandise & Gifting",
     author: {
-      name: "Vineet Sharma",
+      name: "Vineet Gupta",
       role: "Founder & Creative Director",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },
@@ -110,7 +110,7 @@ export const blogs = [
     readTime: "5 min read",
     category: "Sustainability",
     author: {
-      name: "Vineet Sharma",
+      name: "Vineet Gupta",
       role: "Founder & Creative Director",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },
@@ -166,7 +166,7 @@ export const blogs = [
     readTime: "8 min read",
     category: "Color Theory & Craft",
     author: {
-      name: "Vineet Sharma",
+      name: "Vineet Gupta",
       role: "Founder & Creative Director",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },
@@ -206,7 +206,7 @@ export const blogs = [
     readTime: "6 min read",
     category: "Technical Production",
     author: {
-      name: "Vineet Sharma",
+      name: "Vineet Gupta",
       role: "Founder & Creative Director",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },
@@ -246,7 +246,7 @@ export const blogs = [
     readTime: "5 min read",
     category: "E-Commerce & Packaging",
     author: {
-      name: "Vineet Sharma",
+      name: "Vineet Gupta",
       role: "Founder & Creative Director",
       avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
     },

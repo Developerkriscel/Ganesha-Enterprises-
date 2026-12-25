@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { company } from '../data/company';
 
 function WhatsAppIcon({ className }) {
@@ -27,18 +27,17 @@ export default function FloatingWhatsApp() {
         aria-hidden={isOpen}
         aria-label="Open WhatsApp button"
         title="WhatsApp"
-        className={`flex flex-col items-center justify-center gap-0.5 w-7 h-11 sm:w-8 sm:h-12 rounded-l-xl bg-gradient-to-b from-[#25D366] to-[#18b957] text-white border border-r-0 border-white/25 shadow-[-4px_6px_16px_rgba(37,211,102,0.32)] hover:w-8 sm:hover:w-9 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] ${
+        className={`flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 pl-0.5 rounded-l-full bg-gradient-to-b from-[#25D366] to-[#18b957] text-white border border-r-0 border-white/25 shadow-[-4px_6px_16px_rgba(37,211,102,0.32)] hover:w-10 sm:hover:w-11 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] ${
           isOpen
             ? 'absolute right-0 translate-x-full opacity-0 pointer-events-none'
             : 'relative translate-x-0 opacity-100 pointer-events-auto'
         }`}
       >
-        <span className="absolute -top-0.5 -left-0.5 flex h-2 w-2" aria-hidden="true">
+        <span className="absolute -top-0.5 left-0 flex h-2 w-2" aria-hidden="true">
           <span className="absolute inline-flex h-full w-full rounded-full bg-white/80 animate-ping" />
           <span className="relative inline-flex h-2 w-2 rounded-full bg-white" />
         </span>
-        <ChevronLeft className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-        <WhatsAppIcon className="h-3.5 w-3.5 shrink-0" />
+        <WhatsAppIcon className="h-5 w-5 shrink-0" />
       </button>
 
       {/* Compact WhatsApp button drawer when open */}

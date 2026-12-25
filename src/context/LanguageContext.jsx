@@ -130,7 +130,6 @@ const textTranslations = {
     'Safe doorstep delivery across India': 'पूरे भारत में सुरक्षित डोरस्टेप डिलीवरी',
     'The Naraina Facility': 'नारायणा प्रिंटिंग फैसिलिटी',
     'Pantone® Ink Calibration': 'Pantone® इंक कैलिब्रेशन',
-    'PantoneÂ® Ink Calibration': 'Pantone® इंक कैलिब्रेशन',
     'Sculpted Brass Foil Embossing': 'स्कल्प्टेड ब्रास फ़ॉइल एम्बॉसिंग',
     'High-DPI Japanese UV Flatbeds': 'हाई-DPI जापानी UV फ्लैटबेड',
     'Doorstep Pan-India Logistics': 'पूरे भारत में डोरस्टेप लॉजिस्टिक्स',

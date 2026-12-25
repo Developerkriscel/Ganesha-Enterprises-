@@ -607,7 +607,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 <div className="absolute inset-0 pointer-events-none z-20 overflow-hidden"><div className="w-[120%] h-full bg-gradient-to-r from-transparent via-white/15 to-transparent -translate-x-[150%] skew-x-12 group-hover:translate-x-[200%] transition-transform duration-1000 ease-out"></div></div>
                 <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=1200&auto=format&fit=crop" alt="Ganesha Enterprises Workshop" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0f2a4a]/90 via-[#0f2a4a]/20 to-transparent"></div>
-                <div className="relative z-20 p-4 sm:p-5"><div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#dbe4ee] shadow-md text-[11px] font-bold text-[#0f2a4a]"><span className="w-2 h-2 rounded-full bg-[#15b498]"></span><span>Since 2014 · Naraina, New Delhi</span></div></div>
+                <div className="relative z-20 p-4 sm:p-5"><div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#dbe4ee] shadow-md text-[11px] font-bold text-[#0f2a4a]"><span className="w-2 h-2 rounded-full bg-[#15b498]"></span><span>Since 2014 A · Naraina, New Delhi</span></div></div>
                 <div className="relative z-20 p-5 sm:p-6 text-white"><h3 className="font-serif text-lg sm:text-xl font-bold leading-snug drop-shadow-sm group-hover:text-white transition-colors">Advanced Printing Technology with Precision Quality</h3></div>
               </div>
             </motion.div>
@@ -673,7 +673,7 @@ export default function Home({ onOpenQuote, onOpenLightbox }) {
                 <div className="relative z-20 p-4 sm:p-5">
                   <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md border border-[#dbe4ee] shadow-md text-[11px] font-bold text-[#0f2a4a]">
                     <span className="w-2 h-2 rounded-full bg-[#15b498]"></span>
-                    <span>Since 2014 · Naraina, New Delhi</span>
+                    <span>Since 2014 A · Naraina, New Delhi</span>
                   </div>
                 </div>
 
